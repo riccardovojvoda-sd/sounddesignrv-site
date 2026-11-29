@@ -90,7 +90,7 @@
     "imdb": "https://www.imdb.com/name/nm5092564/",
     "cromo": "https://cromostudio.it/"
   },
-  "clienti": "Alfa Romeo, Maserati, Fiat, Lancia, Abarth, Azimut Yachts, Renault Trucks, Diadora, The North Face, Everli, CMP, Ballantyne, Lane Rossi, Calligaris, Connubia, Valcucine, Nero Cucine, Arrital, Copat Life, Arblu, Laufen, Oasis, Pulkra, Varaschin, Lainox, Friulinox, Fitt Industrial, Casagrande, Savio, Goriziane, Benincà, Alpi Woods, Federlegno, Roxa, Zilo, Hausbrandt, Ponte 1948, Pitars, LaMarca, Fantini Wines, Sacchetto Vini, Weldan, Moroder, Mr.Bio, Arcadia Earth, H-Farm, IUAV, University of Chichester, SOS Chirurgia (RealTime), SIGEP, HOST",
+  "clienti": "Alfa Romeo, Maserati, Fiat, Lancia, Abarth, Azimut Yachts, Renault Trucks, Diadora, The North Face, Everli, CMP, Ballantyne, Lane Rossi, Calligaris, Connubia, Valcucine, Nero Cucine, Arrital, Copat Life, Arblu, Laufen, Oasis, Pulkra, Media Profili, Varaschin, Lainox, Friulinox, Fitt Industrial, Casagrande, Savio, Goriziane, Benincà, Alpi Woods, Federlegno, Roxa, Zilo, Hausbrandt, Ponte 1948, Pitars, LaMarca, Fantini Wines, Sacchetto Vini, Weldan, Moroder, Mr.Bio, Arcadia Earth, H-Farm, IUAV, University of Chichester, SOS Chirurgia (RealTime), SIGEP, HOST",
   "loghiHome": ["Maserati", "Alfa Romeo", "The North Face", "Diadora", "Fiat", "Lancia", "Abarth", "Arcadia Earth", "Everli", "CMP", "Lainox", "Valcucine"],
   "loghi": [
     [
@@ -237,6 +237,14 @@
     [
       "iuav.png",
       "IUAV"
+    ],
+    [
+      "mediaprofili.png",
+      "Media Profili"
+    ],
+    [
+      "pulkra.png",
+      "Pulkra"
     ],
     [
       "cromo.png",
