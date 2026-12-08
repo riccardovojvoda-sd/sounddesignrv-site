@@ -332,6 +332,7 @@ p{margin:0 0 1em}
 .episodi-lista{display:grid;gap:2rem 1.75rem;grid-template-columns:1fr}
 @media(min-width:48em){.episodi-lista{grid-template-columns:1fr 1fr}}
 @media(min-width:80em){.episodi-lista{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:80em){.episodi-quattro .episodi-lista{grid-template-columns:1fr 1fr}}
 .episodio .video{box-shadow:var(--ombra)}
 .video-verticale{aspect-ratio:9/16}
 .video-43{aspect-ratio:4/3}

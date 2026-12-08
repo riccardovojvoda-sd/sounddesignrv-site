@@ -2,7 +2,7 @@
 ordine: 19
 brand: CMP
 titolo: Real People
-frase: "Il vento sulla cresta. Il fiato in salita. Le parole di chi vive la montagna."
+frase: "Real People, Real Products, True Stories"
 crediti: "Serie di ritratti | Produzione: Cromo Studio | Soggetto e direzione creativa: [PM2](https://www.pm2.com/)"
 categoria: Serie branded
 ruolo: "Presa diretta delle interviste - dialog editing - sound design - mix stereo, per tutti gli episodi."
@@ -18,7 +18,7 @@ video:
     immagine: cmp-real-people-geronazzo.jpg
     pubblicato: 2016-06-24T10:55:11Z
     durata: 183
-    titolo: CMP Real People - Ivan Geronazzo
+    titolo: REAL PEOPLE - Ivan Geronazzo for CMP
   - youtube: BuphBL8znoQ
     immagine: cmp-real-people-monico.jpg
     pubblicato: 2016-06-30T15:38:53Z
