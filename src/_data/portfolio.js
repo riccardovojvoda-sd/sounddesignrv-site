@@ -47,7 +47,9 @@ module.exports = {
     "weldan": { genere: "corporate", ruoli: ["presa-diretta", "dialoghi"] },
     "sottopelle": { genere: "film", ruoli: ["presa-diretta", "dialoghi", "foley"] },
     "the-missing-head": { genere: "film", ruoli: ["dialoghi"] },
-    "arcadia-earth": { genere: "film", ruoli: ["selezione", "voce"] }
+    "arcadia-earth": { genere: "film", ruoli: ["selezione", "voce"] },
+    "cmp-real-people": { genere: "branded", ruoli: ["presa-diretta", "dialoghi"] },
+    "murano-sottovuoto": { genere: "film", ruoli: ["composizione", "voce"] }
   },
   // I sei progetti in home, in quest'ordine (scelto da Riccardo il 19/10/2026). `tema` è il colore della copertina solo in home,
   // scelto per alternare la palette nella griglia; nel portfolio e nella scheda resta il tema del progetto.
