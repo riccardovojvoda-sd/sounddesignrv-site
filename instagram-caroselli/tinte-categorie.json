@@ -127,6 +127,7 @@
     "foley-spot-corporate": "S11",
     "preventivo-sound-design-spot": "S21",
     "presa-diretta-fiction": "S15",
-    "sound-logo-pmi": "S14"
+    "sound-logo-pmi": "S14",
+    "rumore-denoise": "S19"
   }
 }
