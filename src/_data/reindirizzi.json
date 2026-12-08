@@ -228,5 +228,9 @@
   {
     "da": "/biglietto/portfolio/",
     "a": "/portfolio/?utm_source=biglietto&utm_medium=qr&utm_campaign=biglietto-digitale"
+  },
+  {
+    "da": "/guida/rumore/",
+    "a": "/guide/quanto-rumore-si-puo-togliere-da-un-audio-denoise/?utm_source=linkedin&utm_medium=social&utm_campaign=guide-s19"
   }
 ]
