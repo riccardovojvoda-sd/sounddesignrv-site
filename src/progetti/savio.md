@@ -4,7 +4,7 @@ ordine: 100
 brand: "SAVIO"
 titolo: "Video istituzionale"
 frase: "Un filo che unisce tecnologia, arte, azienda e clienti."
-crediti: "Video istituzionale | Agenzia: D&Co | Produzione: CROMO"
+crediti: "Video istituzionale | Agenzia: D&Co | Realizzazione e produzione: CROMO"
 categoria: "Video istituzionale"
 ruolo: "Tutto l'audio del video istituzionale, dalla presa diretta al mix."
 tema: "verdigris"
