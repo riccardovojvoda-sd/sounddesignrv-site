@@ -1,5 +1,4 @@
 ---
-soloServizi: true
 ordine: 20
 brand: MURANO
 titolo: "Sottovuoto"
