@@ -55,6 +55,7 @@ module.exports = {
     // Fuori dal portfolio (soloServizi): servono solo a "Lavori simili"
     "fca-heritage": { genere: "branded", anche: "film", // anche = secondo genere, compare in tutti e due i filtri
       ruoli: ["presa-diretta", "composizione"] },
+    "lainox-oracle": { genere: "branded", ruoli: [] },
     "valcucine-new-logica": { genere: "branded", ruoli: [] },
     "dvo-sitland": { genere: "corporate", ruoli: [] },
     "federlegno-fla-plus": { genere: "corporate", ruoli: [] },

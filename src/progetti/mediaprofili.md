@@ -10,7 +10,7 @@ ruolo: "Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla t
 tema: "flax"
 immagine: "mediaprofili.jpg"
 video:
-  - mp4: "https://www.mediaprofili.com/media/Mediaprofili_Corporate.mp4"
+  - youtube: 3zIFfNY5JSY
     immagine: "mediaprofili.jpg"
     titolo: "Mediaprofili Corporate"
     durata: 373
