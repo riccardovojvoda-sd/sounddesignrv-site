@@ -14,4 +14,4 @@ video:
     immagine: "emmegi-zincature.jpg"
     titolo: "Emmegi Zincature | Video aziendale"
 ---
-Un video corporate dal taglio cinematografico, girato in fabbrica: segue le parti in metallo lungo tutto il processo di zincatura. Ho curato la post-produzione audio.
+Un video corporate stiloso, girato in fabbrica: segue le parti in metallo lungo tutto il processo di zincatura. Qui il sound design è protagonista: gli effetti sonori accompagnano e danno forza a ogni fase della lavorazione, dal metallo grezzo al pezzo zincato. Ho curato tutta la post-produzione audio.
