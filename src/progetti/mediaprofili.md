@@ -4,7 +4,7 @@ ordine: 100
 brand: "MEDIAPROFILI"
 titolo: "Technology beyond the surface"
 frase: "La tecnologia dietro le superfici dei mobili."
-crediti: "Video aziendale | Produzione: CROMO"
+crediti: "Video aziendale | Agenzia e realizzazione: CROMO"
 categoria: "Video corporate"
 ruolo: "Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla tecnologia dei componenti per l'arredamento."
 tema: "flax"
