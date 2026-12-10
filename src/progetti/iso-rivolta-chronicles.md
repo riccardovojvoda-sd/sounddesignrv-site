@@ -1,5 +1,5 @@
 ---
-ordine: 2.5
+ordine: 15.5
 brand: "ISO RIVOLTA"
 titolo: "The Iso Rivolta Chronicles"
 frase: "Il V8 che si avvia, le voci in officina, la strada sotto le ruote."

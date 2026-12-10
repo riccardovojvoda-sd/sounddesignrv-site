@@ -731,3 +731,5 @@ html:not(.scuro) :is(.tema-apricot,.tema-flax,.tema-verdigris,.tema-snow){--test
 .servizi-dettaglio a:hover::after,.servizi-dettaglio a:focus-visible::after{transform:translateX(.3rem)}
 .pagina ul.servizi-dettaglio,.prosa ul.servizi-dettaglio,ul.servizi-dettaglio{padding-left:0;margin-left:0}
 .pagina ul.servizi-dettaglio li,.prosa ul.servizi-dettaglio li{padding-left:0;list-style:none}
+
+.prosa .carta-progetto strong,.scuro .prosa .carta-progetto strong{background:none}

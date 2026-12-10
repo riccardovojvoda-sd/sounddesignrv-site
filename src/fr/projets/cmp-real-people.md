@@ -7,7 +7,7 @@ crediti: "Série de portraits | Production : Cromo Studio | Concept et direction
 categoria: "Branded content"
 ruolo: "Son direct des interviews - montage des dialogues - sound design - mixage stéréo, pour chaque épisode."
 tema: flax
-immagine: cmp-real-people.jpg
+immagine: cmp-real-people-copertina.jpg
 video:
   - youtube: hgDpHkFy9Vw
     immagine: cmp-real-people.jpg

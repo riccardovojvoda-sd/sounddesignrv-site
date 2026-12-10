@@ -38,7 +38,7 @@ layout: layouts/base.njk
       <li>{% if w.url %}<a href="{{ w.url }}" target="_blank" rel="noopener"><strong>{{ w.nome }}</strong></a>{% else %}<strong>{{ w.nome }}</strong>{% endif %}{% if w.ruolo %}: {{ w.ruolo }}{% endif %}</li>
       {%- endif %}{% endfor %}
     </ul>
-    <p><a href="/portfolio/">Tutto il portfolio</a></p>
+    <p><a href="/portfolio/">Vai al portfolio</a></p>
     {%- if kit %}
     <h2>Il kit</h2>
     {%- for k in kit %}<p>{{ k }}</p>{% endfor %}

@@ -8,7 +8,7 @@ crediti: "Serie di ritratti | Produzione: Cromo Studio | Soggetto e direzione cr
 categoria: Serie branded
 ruolo: "Presa diretta delle interviste - dialog editing - sound design - mix stereo, per tutti gli episodi."
 tema: flax
-immagine: cmp-real-people.jpg
+immagine: cmp-real-people-copertina.jpg
 video:
   - youtube: hgDpHkFy9Vw
     immagine: cmp-real-people.jpg
