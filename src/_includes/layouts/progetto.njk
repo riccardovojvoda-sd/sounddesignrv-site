@@ -17,7 +17,8 @@ og_type: article
 {%- set serv = ["post-produzione"] %}
 {%- for r in (ruoli_portfolio or infoP.ruoli or []) %}{% if rimandi.ruoloServizio[r] and not (rimandi.ruoloServizio[r] in serv) %}{% set _x = serv.push(rimandi.ruoloServizio[r]) %}{% endif %}{% endfor %}
 {%- if rimandi.progettoServizio[page.fileSlug] %}{% set _x = serv.push(rimandi.progettoServizio[page.fileSlug]) %}{% endif %}
-{%- set simili = lista | simili(page.url, gen, portfolio.progetti, 3) %}
+{%- set perSimili = collections.progetti_tutti if l == "it" else lista %}
+{%- set simili = perSimili | simili(page.url, gen, portfolio.progetti, 3) %}
 {%- set puntate = collections.video_reel | perSerie(serie) %}
 {%- if fuoriPortfolio %}
   {%- set prossimo = (puntate | vicini(page.url)).succ if puntate.length > 1 else simili[0] %}
@@ -33,7 +34,7 @@ og_type: article
       {%- if fuoriPortfolio %}
       <p class="briciole"><a href="/video/">{{ tr.video }}</a> / {{ categoria }}</p>
       {%- elif soloServizi %}
-      <p class="briciole"><a href="/servizi/">Servizi</a> / {{ categoria }}</p>
+      <p class="briciole"><a href="{{ t.url.servizi }}">{{ t.menu.servizi }}</a> / {{ categoria }}</p>
       {%- else %}
       {%- set genereScheda = false %}{% for gg in portfolio.generi %}{% if infoP.genere == gg.chiave %}{% set genereScheda = gg %}{% endif %}{% endfor %}
       <p class="briciole"><a href="{{ t.url.portfolio }}">{{ t.scheda.portfolio }}</a>{% if genereScheda %} / <a href="{{ t.url.portfolio }}{{ genereScheda[l].slug }}/">{{ genereScheda[l].nome }}</a>{% endif %}{% if not genereScheda or categoria != genereScheda[l].nome %} / {{ categoria }}{% endif %}</p>

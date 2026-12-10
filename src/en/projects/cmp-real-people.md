@@ -1,4 +1,5 @@
 ---
+soloServizi: true
 ordine: 19
 brand: CMP
 titolo: "Real People"

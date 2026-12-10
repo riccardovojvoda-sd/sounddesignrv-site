@@ -2,8 +2,8 @@
 soloServizi: true
 ordine: 100
 brand: "SAVIO"
-titolo: "Savio Corporate - Italiano"
-frase: ""
+titolo: "Video istituzionale"
+frase: "Un filo che unisce tecnologia, arte, azienda e clienti."
 crediti: ""
 categoria: "Video istituzionale"
 ruolo: "Tutto l'audio del video istituzionale, dalla presa diretta al mix."
@@ -14,4 +14,4 @@ video:
     immagine: "savio.jpg"
     titolo: "Savio Corporate - Italiano"
 ---
-Tutto l'audio del video istituzionale, dalla presa diretta al mix.
+Il video istituzionale di Savio Macchine Tessili, attiva dal 1911. Il racconto segue un filo, quello che lega la storia dell'azienda alla ricerca di oggi. Ho seguito tutto l'audio, dalla presa diretta al mix.

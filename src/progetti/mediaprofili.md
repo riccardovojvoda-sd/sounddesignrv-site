@@ -2,8 +2,8 @@
 soloServizi: true
 ordine: 100
 brand: "MEDIAPROFILI"
-titolo: "Video corporate"
-frase: ""
+titolo: "Technology beyond the surface"
+frase: "La tecnologia dietro le superfici dei mobili."
 crediti: ""
 categoria: "Video corporate"
 ruolo: "Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla tecnologia dei componenti per l'arredamento."
@@ -15,4 +15,4 @@ video:
     titolo: "Mediaprofili Corporate"
     durata: 373
 ---
-Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla tecnologia dei componenti per l'arredamento.
+Il video aziendale di Mediaprofili, che progetta e produce frontali, componenti e soluzioni pronte da assemblare per l'industria dell'arredamento. Ho seguito tutto l'audio, dalla presa diretta al mix.

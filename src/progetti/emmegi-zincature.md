@@ -2,7 +2,7 @@
 soloServizi: true
 ordine: 100
 brand: "EMMEGI ZINCATURE"
-titolo: "Emmegi Zincature | Video aziendale"
+titolo: "Video aziendale"
 frase: ""
 crediti: "Riprese e montaggio: Mattia D'Andrea"
 categoria: "Video corporate"
@@ -14,4 +14,4 @@ video:
     immagine: "emmegi-zincature.jpg"
     titolo: "Emmegi Zincature | Video aziendale"
 ---
-Post-produzione audio di un video aziendale.
+Il video aziendale di Emmegi Zincature. Ho curato la post-produzione audio.

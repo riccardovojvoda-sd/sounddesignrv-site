@@ -49,7 +49,19 @@ module.exports = {
     "the-missing-head": { genere: "film", ruoli: ["dialoghi"] },
     "arcadia-earth": { genere: "film", ruoli: ["selezione", "voce"] },
     "cmp-real-people": { genere: "branded", ruoli: ["presa-diretta", "dialoghi"] },
-    "murano-sottovuoto": { genere: "film", ruoli: ["composizione", "voce"] }
+    "murano-sottovuoto": { genere: "film", ruoli: ["composizione", "voce"] },
+    "iso-rivolta-chronicles": { genere: "film", ruoli: ["presa-diretta", "composizione"] },
+    "casa-della-comunita": { genere: "spot", ruoli: ["voce"] },
+    // Fuori dal portfolio (soloServizi): servono solo a "Lavori simili"
+    "fca-heritage": { genere: "branded", ruoli: ["presa-diretta", "composizione"] },
+    "valcucine-new-logica": { genere: "branded", ruoli: [] },
+    "dvo-sitland": { genere: "corporate", ruoli: [] },
+    "federlegno-fla-plus": { genere: "corporate", ruoli: [] },
+    "mediaprofili": { genere: "corporate", ruoli: ["presa-diretta"] },
+    "emmegi-zincature": { genere: "corporate", ruoli: [] },
+    "savio": { genere: "corporate", ruoli: ["presa-diretta"] },
+    "hotel-turismo": { genere: "film", ruoli: [] },
+    "popenguine": { genere: "film", ruoli: [] }
   },
   // I sei progetti in home, in quest'ordine (scelto da Riccardo il 19/10/2026). `tema` è il colore della copertina solo in home,
   // scelto per alternare la palette nella griglia; nel portfolio e nella scheda resta il tema del progetto.

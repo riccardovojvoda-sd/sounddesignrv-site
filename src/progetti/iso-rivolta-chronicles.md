@@ -1,5 +1,4 @@
 ---
-soloServizi: true
 ordine: 2.5
 brand: "ISO RIVOLTA"
 titolo: "The Iso Rivolta Chronicles"

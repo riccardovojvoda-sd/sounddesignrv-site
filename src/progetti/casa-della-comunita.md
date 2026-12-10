@@ -1,10 +1,9 @@
 ---
-soloServizi: true
-ordine: 100
+ordine: 21
 brand: "CASA DELLA COMUNITÀ"
-titolo: "Casa della Comunità - La salute trova casa | Spot TV 30\""
-frase: ""
-crediti: ""
+titolo: "La salute trova casa"
+frase: "La salute trova casa: i servizi sanitari vicino a dove si vive."
+crediti: "Agenzia: Giotto Enterprise | Autore: Massimo Giotto | Animazione: Giacomo Bompan"
 categoria: "Spot TV"
 ruolo: "Casting della voce, sound design e mix dello spot TV."
 tema: "snow"
@@ -14,4 +13,4 @@ video:
     immagine: "casa-della-comunita.jpg"
     titolo: "Casa della Comunità - La salute trova casa | Spot TV 30\""
 ---
-Casting della voce, sound design e mix dello spot TV.
+Uno spot TV animato da trenta secondi per presentare le Case della Comunità in Friuli Venezia Giulia. Ho curato il casting della voce, il sound design e il mix.
