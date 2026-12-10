@@ -28,6 +28,6 @@ def applica(lavori):
             w['slug'], w['url'] = NOME_A_SLUG[w['nome']], ''
         out.append(w)
     if fca is not None:
-        fca['ruolo'] = 'Presa diretta in sette video. Per Piero Pelù e Miki Biasion anche interviste registrate sul posto, musica originale, montaggio audio e mix.'
+        fca['ruolo'] = 'Presa diretta e post-produzione audio completa in tutti e sette i video, musica originale in sei su sette.'
         del fca['_r']
     return out
