@@ -195,6 +195,25 @@ module.exports = function (eleventyConfig) {
     }))
   );
 
+  // Regola di Riccardo (10/12/2026): ogni riferimento a CROMO nel testo rimanda al suo sito (si apre in un'altra scheda per la regola sotto)
+  eleventyConfig.addTransform("link-cromo", function (contenuto) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return contenuto;
+    const saltano = new Set(["a", "script", "style", "title", "head", "button", "svg", "noscript", "textarea", "option", "label"]);
+    const aperti = [];
+    return contenuto.split(/(<[^>]+>)/).map((pezzo) => {
+      const tag = pezzo.match(/^<(\/?)([a-z0-9]+)/i);
+      if (tag) {
+        const nome = tag[2].toLowerCase();
+        if (saltano.has(nome) && !/\/>$/.test(pezzo)) {
+          if (tag[1]) { const i = aperti.lastIndexOf(nome); if (i >= 0) aperti.length = i; } else aperti.push(nome);
+        }
+        return pezzo;
+      }
+      if (aperti.length || !/CROMO|Cromo Studio/.test(pezzo)) return pezzo;
+      return pezzo.replace(/\b(CROMO|Cromo Studio)\b/g, '<a href="https://cromostudio.it/">$1</a>');
+    }).join("");
+  });
+
   // Regola di Riccardo: ogni link che esce dal sito si apre in un'altra scheda
   eleventyConfig.addTransform("link-esterni-nuova-scheda", function (contenuto) {
     if (!(this.page.outputPath || "").endsWith(".html")) return contenuto;
