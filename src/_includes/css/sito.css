@@ -721,3 +721,13 @@ html:not(.scuro) :is(.tema-apricot,.tema-flax,.tema-verdigris,.tema-snow){--test
 .prosa .faq-elenco summary{font-size:1.02rem}
 .pagina-servizio .etichetta a{text-underline-offset:.3em}
 .video-file video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:inherit}.servizi-gruppi{display:grid;grid-template-columns:1fr;gap:0 3rem}@media (min-width:48em){.video-file video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:inherit}.servizi-gruppi{grid-template-columns:1fr 1fr}}.servizio-altri-lavori{margin:1rem 0}.servizio-altri-lavori:empty{display:none}.servizio-altri-lavori li{margin:.4rem 0}
+
+/* Elenchi di servizi come righe con freccia, senza sottolineatura (Riccardo, 10/12/2026) */
+.servizi-dettaglio{list-style:none;margin:0 0 1.5rem;padding:0}
+.servizi-dettaglio li{margin:0;border-bottom:1px solid var(--jet-15)}
+.servizi-dettaglio li:first-child{border-top:1px solid var(--jet-15)}
+.servizi-dettaglio a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3rem;padding:.8rem .25rem;text-decoration:none;font-weight:500;line-height:1.35}
+.servizi-dettaglio a::after{content:"\2192";flex:none;transition:transform .15s}
+.servizi-dettaglio a:hover::after,.servizi-dettaglio a:focus-visible::after{transform:translateX(.3rem)}
+.pagina ul.servizi-dettaglio,.prosa ul.servizi-dettaglio,ul.servizi-dettaglio{padding-left:0;margin-left:0}
+.pagina ul.servizi-dettaglio li,.prosa ul.servizi-dettaglio li{padding-left:0;list-style:none}
