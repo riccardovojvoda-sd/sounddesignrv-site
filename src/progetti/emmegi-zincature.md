@@ -3,7 +3,7 @@ soloServizi: true
 ordine: 100
 brand: "EMMEGI ZINCATURE"
 titolo: "Video aziendale"
-frase: ""
+frase: "Il metallo grezzo entra in fabbrica e ne esce zincato."
 crediti: "Riprese e montaggio: Mattia D'Andrea"
 categoria: "Video corporate"
 ruolo: "Post-produzione audio di un video aziendale."
@@ -14,4 +14,4 @@ video:
     immagine: "emmegi-zincature.jpg"
     titolo: "Emmegi Zincature | Video aziendale"
 ---
-Il video aziendale di Emmegi Zincature. Ho curato la post-produzione audio.
+Un video corporate dal taglio cinematografico, girato in fabbrica: segue le parti in metallo lungo tutto il processo di zincatura. Ho curato la post-produzione audio.
