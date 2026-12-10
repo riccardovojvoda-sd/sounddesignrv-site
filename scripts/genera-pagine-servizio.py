@@ -1,4 +1,6 @@
-import json, re, os, glob, unicodedata
+import json, re, os, glob, unicodedata, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import slug_lavori
 W = '/Users/riccardovojvoda/sdrv-pagine-servizio'
 TSV = '/private/tmp/claude-501/s/642530928130/scratchpad/doc.tsv'
 righe = [l.split('\t', 2) for l in open(TSV).read().split('\n')]
@@ -95,6 +97,7 @@ for n in range(len(pagine) - 1):
                 if not slug and not url:
                     avvisi.append((d['titolo'], 'lavoro senza link: ' + nome))
                 d['lavori'].append({'nome': nome, 'ruolo': ruolo, 'slug': slug, 'url': url})
+            d['lavori'] = slug_lavori.applica(d['lavori'])
         elif h == 'Il kit':
             d['kit'] = [t for st, b, t in items]
         elif h == 'Cosa ricevi':

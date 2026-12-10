@@ -720,4 +720,4 @@ html:not(.scuro) :is(.tema-apricot,.tema-flax,.tema-verdigris,.tema-snow){--test
 .servizio-ruolo{font-size:.92rem;margin:.6rem 0 0}
 .prosa .faq-elenco summary{font-size:1.02rem}
 .pagina-servizio .etichetta a{text-underline-offset:.3em}
-.servizio-altri-lavori{margin:1rem 0}.servizio-altri-lavori:empty{display:none}.servizio-altri-lavori li{margin:.4rem 0}
+.video-file video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:inherit}.servizi-gruppi{display:grid;grid-template-columns:1fr;gap:0 3rem}@media (min-width:48em){.video-file video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:inherit}.servizi-gruppi{grid-template-columns:1fr 1fr}}.servizio-altri-lavori{margin:1rem 0}.servizio-altri-lavori:empty{display:none}.servizio-altri-lavori li{margin:.4rem 0}

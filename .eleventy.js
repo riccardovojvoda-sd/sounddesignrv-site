@@ -28,8 +28,11 @@ module.exports = function (eleventyConfig) {
 
   // Collezione progetti ordinata per campo "ordine"
   const perOrdine = (a, b) => a.data.ordine - b.data.ordine;
-  eleventyConfig.addCollection("progetti", (api) => api.getFilteredByTag("progetti").sort(perOrdine));
-  eleventyConfig.addCollection("progetti_it", (api) => api.getFilteredByTag("progetti").sort(perOrdine));
+  // soloServizi: true nel front matter = pagina progetto generata (e in sitemap) ma fuori da portfolio, home e precedente/successivo; resta in progetti_tutti per le card delle pagine di servizio
+  const inPortfolio = (p) => !p.data.soloServizi;
+  eleventyConfig.addCollection("progetti_tutti", (api) => api.getFilteredByTag("progetti").sort(perOrdine));
+  eleventyConfig.addCollection("progetti", (api) => api.getFilteredByTag("progetti").filter(inPortfolio).sort(perOrdine));
+  eleventyConfig.addCollection("progetti_it", (api) => api.getFilteredByTag("progetti").filter(inPortfolio).sort(perOrdine));
   for (const l of ["en", "fr", "es"]) eleventyConfig.addCollection("progetti_" + l, (api) => api.getFilteredByTag("progetti_" + l).sort(perOrdine));
   // Pagine dei video completi dei reel (src/video/, fuori dal portfolio): in ordine di serie e puntata
   eleventyConfig.addCollection("video_reel", (api) => api.getFilteredByTag("video_reel").sort(perOrdine));

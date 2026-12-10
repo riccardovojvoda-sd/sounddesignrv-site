@@ -35,20 +35,20 @@
   {
    "nome": "Mediaprofili",
    "ruolo": "Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla tecnologia dei componenti per l'arredamento.",
-   "slug": "",
+   "slug": "mediaprofili",
    "url": ""
   },
   {
    "nome": "Emmegi Zincature",
    "ruolo": "Post-produzione audio di un video aziendale.",
-   "slug": "",
-   "url": "https://www.youtube.com/watch?v=vEH0sYZ8MPo"
+   "slug": "emmegi-zincature",
+   "url": ""
   },
   {
    "nome": "Savio",
    "ruolo": "Tutto l'audio del video istituzionale, dalla presa diretta al mix.",
-   "slug": "",
-   "url": "https://www.youtube.com/watch?v=Vszf8RWybHg"
+   "slug": "savio",
+   "url": ""
   }
  ],
  "consegne": [

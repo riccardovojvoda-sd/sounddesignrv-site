@@ -19,7 +19,7 @@ testaTema: apricot
 </div>
 <div class="scheda-box" id="presa-diretta">
 <h3>Fonica di presa diretta</h3>
-<p>Registrazione audio sul campo per documentari, interviste, reportage, branded content, spot e corporate. Disponibile per riprese in Italia e all'estero, in autonomia o integrato nel team di produzione. Kit completo, fino a 6 canali wireless simultanei.</p>
+<p>Registrazione audio sul campo per documentari, interviste, reportage, branded content, spot e corporate. Disponibile per riprese in Italia e all'estero, in autonomia o integrato nel team di produzione. Kit completo, fino a 6 ingressi.</p>
 </div>
 <div class="scheda-box" id="installazioni">
 <h3>Sound design per installazioni e planetari</h3>
@@ -37,6 +37,9 @@ testaTema: apricot
 
 ## Nel dettaglio
 
+<div class="servizi-gruppi">
+<div>
+
 ### Per progetto
 
 <ul class="servizi-dettaglio">
@@ -48,6 +51,9 @@ testaTema: apricot
 <li><a href="/servizi/post-produzione-audio-per-film/">Post-produzione audio per cortometraggi, film e serie</a></li>
 <li><a href="/servizi/audio-immersivo-per-installazioni-musei-e-planetari/">Sound design per installazioni, musei e planetari</a></li>
 </ul>
+
+</div>
+<div>
 
 ### Per lavorazione
 
@@ -61,6 +67,9 @@ testaTema: apricot
 <li><a href="/servizi/mix-surround-5-1-e-7-1/">Mix 5.1 e 7.1</a></li>
 <li><a href="/servizi/musica-originale-per-spot-e-video-aziendali/">Musica originale per spot e video aziendali</a></li>
 </ul>
+
+</div>
+</div>
 
 ## Con chi lavoro
 

@@ -32,6 +32,8 @@ og_type: article
   {%- set testata %}
       {%- if fuoriPortfolio %}
       <p class="briciole"><a href="/video/">{{ tr.video }}</a> / {{ categoria }}</p>
+      {%- elif soloServizi %}
+      <p class="briciole"><a href="/servizi/">Servizi</a> / {{ categoria }}</p>
       {%- else %}
       {%- set genereScheda = false %}{% for gg in portfolio.generi %}{% if infoP.genere == gg.chiave %}{% set genereScheda = gg %}{% endif %}{% endfor %}
       <p class="briciole"><a href="{{ t.url.portfolio }}">{{ t.scheda.portfolio }}</a>{% if genereScheda %} / <a href="{{ t.url.portfolio }}{{ genereScheda[l].slug }}/">{{ genereScheda[l].nome }}</a>{% endif %}{% if not genereScheda or categoria != genereScheda[l].nome %} / {{ categoria }}{% endif %}</p>
@@ -154,8 +156,8 @@ og_type: article
   "thumbnailUrl": sito.url + (("progetti/" + (video[0].immagine or immagine)) | imgUrlSync),
   "uploadDate": (video[0].pubblicato or page.date) | dataOraIso,
   "duration": ("PT" + video[0].durata + "S") if video[0].durata else undefined,
-  "embedUrl": "https://www.youtube-nocookie.com/embed/" + video[0].youtube,
-  "contentUrl": "https://www.youtube.com/watch?v=" + video[0].youtube,
+  "embedUrl": ("https://www.youtube-nocookie.com/embed/" + video[0].youtube) if video[0].youtube else undefined,
+  "contentUrl": ("https://www.youtube.com/watch?v=" + video[0].youtube) if video[0].youtube else video[0].mp4,
   "genre": categoria,
   "inLanguage": l,
   "contributor": { "@type": "Person", "name": sito.titolare, "jobTitle": "Sound Designer", "url": sito.url },

@@ -25,7 +25,7 @@ layout: layouts/base.njk
       {%- asyncEach w in lavori %}
       {%- ifAsync w.slug %}
       <li>
-        {%- set p = collections.progetti_it | perSlug(w.slug) %}
+        {%- set p = collections.progetti_tutti | perSlug(w.slug) %}
         {% include "parti/carta-progetto.njk" %}
         <p class="servizio-ruolo"><strong>{{ w.nome }}</strong>{% if w.ruolo %}: {{ w.ruolo }}{% endif %}</p>
       </li>

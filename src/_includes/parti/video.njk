@@ -14,4 +14,8 @@
   {%- if v.durata %}<span class="video-durata" aria-label="{{ tv.durata }} {{ v.durata | tempo }}">{{ v.durata | tempo }}</span>{% endif %}
   <noscript><a href="https://www.youtube.com/watch?v={{ v.youtube }}">{{ tv.suYoutube }}: {{ v.titolo }}</a></noscript>
 </div>
+{%- elif v.mp4 -%}
+<div class="video video-file">
+  <video controls preload="none" playsinline poster="{% imgUrl posterPath, 1280 %}" src="{{ v.mp4 }}" title="{{ v.titolo }}"></video>
+</div>
 {%- endif -%}
