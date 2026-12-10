@@ -16,7 +16,7 @@
   var stato = { genere: box.dataset.genere || "", ruolo: "" };
 
   function haRuolo(li, r) { return !r || (" " + li.dataset.ruoli + " ").indexOf(" " + r + " ") >= 0; }
-  function haGenere(li, g) { return !g || li.dataset.genere === g; }
+  function haGenere(li, g) { return !g || (" " + li.dataset.genere + " ").indexOf(" " + g + " ") > -1; }
 
   function applica(cambiaGenere) {
     var n = 0;

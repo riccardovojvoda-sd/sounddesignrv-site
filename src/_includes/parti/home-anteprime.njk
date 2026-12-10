@@ -7,7 +7,7 @@
 {%- set tutti = collections["progetti_" + l] %}
 {%- set scelti = [] %}
 {%- for s in portfolio.evidenza %}{% for p in tutti %}{% if p.fileSlug == s.progetto %}{% set scelti = (scelti.push({ p: p, tema: s.tema }), scelti) %}{% endif %}{% endfor %}{% endfor %}
-{%- set contaGenere = {} %}{% for p in tutti %}{% set contaGenere = contaGenere | conta((portfolio.progetti[p.fileSlug] or {}).genere) %}{% endfor %}
+{%- set contaGenere = {} %}{% for p in tutti %}{% set contaGenere = contaGenere | conta((portfolio.progetti[p.fileSlug] or {}).genere) %}{% if (portfolio.progetti[p.fileSlug] or {}).anche %}{% set contaGenere = contaGenere | conta(portfolio.progetti[p.fileSlug].anche) %}{% endif %}{% endfor %}
 <section id="{{ ta.ancora }}" class="anteprima anteprima-portfolio" aria-labelledby="anteprima-portfolio-titolo">
   <div class="contenitore">
     <div class="anteprima-testa">

@@ -10,10 +10,10 @@ layout: layouts/base.njk
 {%- set contaGenere = {} %}{% set contaRuolo = {} %}{% set inPagina = 0 %}
 {%- for p in lista %}
   {%- set info = portfolio.progetti[p.fileSlug] or { ruoli: [] } %}
-  {%- if not g.chiave or info.genere == g.chiave %}{% set inPagina = inPagina + 1 %}
+  {%- if not g.chiave or info.genere == g.chiave or info.anche == g.chiave %}{% set inPagina = inPagina + 1 %}
     {%- for r in info.ruoli %}{% set contaRuolo = contaRuolo | conta(r) %}{% endfor %}
   {%- endif %}
-  {%- set contaGenere = contaGenere | conta(info.genere) %}
+  {%- set contaGenere = contaGenere | conta(info.genere) %}{% if info.anche %}{% set contaGenere = contaGenere | conta(info.anche) %}{% endif %}
 {%- endfor %}
 <article class="pagina portfolio tema-snow">
   <header class="pagina-testa">
@@ -45,7 +45,7 @@ layout: layouts/base.njk
     <ul class="griglia-progetti" data-griglia>
       {%- asyncEach p in lista %}
       {%- set info = portfolio.progetti[p.fileSlug] or { ruoli: [] } %}
-      <li data-genere="{{ info.genere }}" data-ruoli="{{ info.ruoli | join(' ') }}"{% if g.chiave and info.genere != g.chiave %} hidden{% endif %}>
+      <li data-genere="{{ info.genere }}{% if info.anche %} {{ info.anche }}{% endif %}" data-ruoli="{{ info.ruoli | join(' ') }}"{% if g.chiave and info.genere != g.chiave and info.anche != g.chiave %} hidden{% endif %}>
         {% include "parti/carta-progetto.njk" %}
       </li>
       {%- endeach %}

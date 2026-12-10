@@ -1,11 +1,10 @@
 ---
-soloServizi: true
-ordine: 100
+ordine: 22
 brand: "FCA HERITAGE"
 titolo: "Le auto storiche e chi le racconta"
 frase: "Motori d'epoca, officine e voci di chi li ha guidati."
 crediti: "Committente: FCA Heritage | Realizzazione: CROMO"
-categoria: "Interviste"
+categoria: "Documentario e branded content"
 ruolo: "Presa diretta in tutti e sette i video. Per Piero Pelù e Miki Biasion anche interviste registrate sul posto, musica originale, montaggio audio e mix."
 tema: "apricot"
 immagine: "fca-heritage-pelu.jpg"

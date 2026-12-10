@@ -53,7 +53,8 @@ module.exports = {
     "iso-rivolta-chronicles": { genere: "film", ruoli: ["presa-diretta", "composizione"] },
     "casa-della-comunita": { genere: "spot", ruoli: ["voce"] },
     // Fuori dal portfolio (soloServizi): servono solo a "Lavori simili"
-    "fca-heritage": { genere: "branded", ruoli: ["presa-diretta", "composizione"] },
+    "fca-heritage": { genere: "branded", anche: "film", // anche = secondo genere, compare in tutti e due i filtri
+      ruoli: ["presa-diretta", "composizione"] },
     "valcucine-new-logica": { genere: "branded", ruoli: [] },
     "dvo-sitland": { genere: "corporate", ruoli: [] },
     "federlegno-fla-plus": { genere: "corporate", ruoli: [] },
