@@ -4,7 +4,7 @@ layout: layouts/base.njk
 {#- Pagina di un servizio (solo italiano). I dati stanno in src/pagine-servizio/<nome>.json, generati dal Google Doc dei testi
     con scripts/genera-pagine-servizio.py: cosa comprende, lavori, consegne, come si lavora, domande frequenti (anche come dati strutturati). -#}
 {%- set l = "it" %}
-<script>if(!location.hash){document.documentElement.style.scrollBehavior="auto";history.scrollRestoration="manual";window.scrollTo(0,0)}</script>
+<script>if(!location.hash){var d=document.documentElement;d.style.scrollBehavior="auto";history.scrollRestoration="manual";var su=function(){window.scrollTo(0,0)};su();document.addEventListener("DOMContentLoaded",su);window.addEventListener("load",function(){su();setTimeout(function(){su();d.style.scrollBehavior=""},150)});window.addEventListener("pageshow",su)}</script>
 <article class="pagina pagina-servizio tema-snow">
   <header class="pagina-testa {{ testaTema | slugTema }}">
     <div class="contenitore">

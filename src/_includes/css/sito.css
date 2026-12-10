@@ -727,7 +727,7 @@ html:not(.scuro) :is(.tema-apricot,.tema-flax,.tema-verdigris,.tema-snow){--test
 .servizi-dettaglio li{margin:0;border-bottom:1px solid var(--jet-15)}
 .servizi-dettaglio li:first-child{border-top:1px solid var(--jet-15)}
 .servizi-dettaglio a{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:3rem;padding:.8rem .25rem;text-decoration:none;font-weight:500;line-height:1.35}
-.servizi-dettaglio a::after{content:"\2192";flex:none;transition:transform .15s}
+.servizi-dettaglio a::after{content:"";flex:none;width:1.25rem;height:1.25rem;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='square' stroke-linejoin='miter'%3E%3Cpath d='M3 12h17M13 5l7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .15s}
 .servizi-dettaglio a:hover::after,.servizi-dettaglio a:focus-visible::after{transform:translateX(.3rem)}
 .pagina ul.servizi-dettaglio,.prosa ul.servizi-dettaglio,ul.servizi-dettaglio{padding-left:0;margin-left:0}
 .pagina ul.servizi-dettaglio li,.prosa ul.servizi-dettaglio li{padding-left:0;list-style:none}
