@@ -1,0 +1,73 @@
+{
+ "titolo": "Editing dei dialoghi",
+ "indirizzo": "/servizi/editing-dei-dialoghi",
+ "titolo_seo": "Editing dei dialoghi e pulizia del parlato | Riccardo Vojvoda",
+ "descrizione_seo": "Dialogue editing per film, documentari e video aziendali: scelta delle take, sincronizzazione, pulizia del parlato, continuità di tono e ambiente tra le inquadrature.",
+ "sottotitolo": "Le voci sono il centro di quasi ogni video: vanno capite, e il passaggio da un'inquadratura all'altra non si deve sentire.",
+ "permalink": "/servizi/editing-dei-dialoghi/",
+ "chiave": "servizio-editing-dei-dialoghi",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Organizzazione della presa diretta",
+   "d": "Sincronizzazione e scelta del microfono migliore per ogni battuta, boom o radiomicrofono."
+  },
+  {
+   "t": "Scelta delle take",
+   "d": "Le battute rovinate da un rumore si sostituiscono con quelle di un'altra ripresa."
+  },
+  {
+   "t": "Continuità",
+   "d": "Tono e ambiente uniformi tra le inquadrature, con i tappeti d'ambiente sotto i tagli."
+  },
+  {
+   "t": "Pulizia",
+   "d": "Rumori, schiocchi, respiri e riverbero ridotti con iZotope RX."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Sottopelle",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design, ADR e foley.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Iso Rivolta Chronicles",
+   "ruolo": "Presa diretta e sound design della docu-serie An Italian Garage.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide",
+   "ruolo": "Montaggio della presa diretta del cortometraggio di Frédéric Carpentier, Palmier d'Or al Festival di Hyères.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La sessione Pro Tools con i dialoghi organizzati per il mix, oppure i dialoghi già mixati sul video, se è previsto anche il mix."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il montato, definiamo l'intervento e ti mando il preventivo. La riduzione del rumore di fondo a banda larga di norma spetta al mix.",
+  "Ricevo l'AAF con almeno 5 secondi di margine per clip, tutta la presa diretta e il bollettino sonoro.",
+  "Monto i dialoghi, tolgo clic e altri difetti, rendo fluidi i passaggi e ti mando la versione da ascoltare.",
+  "Consegno la sessione, o il mix se previsto."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Serve tutta la presa diretta?",
+   "risposta": [
+    "Sì: con le take alternative e gli altri microfoni si sostituiscono le battute rovinate."
+   ]
+  },
+  {
+   "domanda": "Quanto margine serve nell'AAF?",
+   "risposta": [
+    "Almeno 5 secondi di handles per clip, per lavorare su ambienti e dissolvenze."
+   ]
+  }
+ ]
+}

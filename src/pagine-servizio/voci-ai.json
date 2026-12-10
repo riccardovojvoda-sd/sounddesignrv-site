@@ -1,0 +1,74 @@
+{
+ "titolo": "Voci con l'intelligenza artificiale",
+ "indirizzo": "/servizi/voci-ai",
+ "titolo_seo": "Voci AI per video aziendali e formazione | Riccardo Vojvoda",
+ "descrizione_seo": "Voice over con voci sintetiche AI per video aziendali, e-learning e contenuti istituzionali: scelta e progettazione della voce, pronuncia, intonazione e mix sul video.",
+ "sottotitolo": "Una voce sintetica suona bene quando qualcuno la dirige: scelgo la voce, ne curo pronuncia e intonazione e la mixo come una voce registrata.",
+ "permalink": "/servizi/voci-ai/",
+ "chiave": "servizio-voci-ai",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Voice design",
+   "d": "Scelta o progettazione della voce adatta al marchio e al contenuto."
+  },
+  {
+   "t": "Direzione",
+   "d": "Pronuncia, pause e intonazione corrette frase per frase."
+  },
+  {
+   "t": "Versioni in più lingue",
+   "d": "La stessa voce in italiano, inglese, francese e altre lingue."
+  },
+  {
+   "t": "Mix",
+   "d": "La voce mixata con musica ed effetti, con il volume giusto per la destinazione."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Adria were ready",
+   "ruolo": "Voce AI, scelta musicale, montaggio del suono e mix per il web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  },
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Voice over AI per un film immersivo per planetari.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Casa della Comunità",
+   "ruolo": "Casting della voce, sound design e mix dello spot TV.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=Arlo0E0dAo4"
+  }
+ ],
+ "consegne": [
+  "La voce mixata sul video, in WAV 48 kHz 24 bit.",
+  "Su richiesta, la voce separata e le versioni in altre lingue."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il testo, il video e qualche riferimento.",
+  "Ti propongo 2-3 voci sul tuo testo.",
+  "Dirigo la voce scelta e la mixo sul video.",
+  "Raccolgo le correzioni e consegno."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Per quali contenuti la consigli?",
+   "risposta": [
+    "Video aziendali, formazione e contenuti istituzionali, soprattutto con molte lingue o aggiornamenti frequenti."
+   ]
+  },
+  {
+   "domanda": "Si può usare il timbro di voce di una persona reale?",
+   "risposta": [
+    "Sì, ma solo col suo consenso scritto."
+   ]
+  }
+ ]
+}

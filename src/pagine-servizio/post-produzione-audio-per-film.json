@@ -1,0 +1,107 @@
+{
+ "titolo": "Post-produzione audio per cortometraggi, film e serie",
+ "indirizzo": "/servizi/post-produzione-audio-per-film",
+ "titolo_seo": "Post-produzione audio per cortometraggi e film | Riccardo Vojvoda",
+ "descrizione_seo": "Post-produzione audio per cortometraggi, film e serie: montaggio dei dialoghi, ADR, foley, sound design, mix stereo, 5.1 e 7.1, M&E per la distribuzione.",
+ "sottotitolo": "Dal montato chiuso alla copia per la sala o per la piattaforma: dialoghi, effetti, ambienti, foley e mix costruiti sul racconto.",
+ "permalink": "/servizi/post-produzione-audio-per-film/",
+ "chiave": "servizio-post-produzione-audio-per-film",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialoghi",
+   "d": "Montaggio della presa diretta, scelta delle take, pulizia e continuità tra le inquadrature. ADR per le battute da rifare."
+  },
+  {
+   "t": "Foley ed effetti",
+   "d": "Passi, tessuti, oggetti e ambienti registrati e montati scena per scena."
+  },
+  {
+   "t": "Sound design",
+   "d": "Il suono che costruisce lo spazio e la tensione della storia."
+  },
+  {
+   "t": "Mix e consegne",
+   "d": "Mix stereo, 5.1 o 7.1, M&E per le versioni doppiate, file per festival, sala e piattaforme."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Sottopelle",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design, ADR e foley, dal set alla post-produzione.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Silvia (2017, cortometraggio)",
+   "ruolo": "Montaggio del suono e mix.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La fille de Baltimore (2014, cortometraggio)",
+   "ruolo": "Mix.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "Remembering the Fallen (2014, cortometraggio)",
+   "ruolo": "Montaggio della presa diretta e sound design.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide (2013, cortometraggio)",
+   "ruolo": "Montaggio della presa diretta.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La petite mort (2012, cortometraggio)",
+   "ruolo": "Montaggio del suono e mix.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "The Condition (2012, cortometraggio)",
+   "ruolo": "Montaggio del suono e mix.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Mix stereo e, se previsto, 5.1 o 7.1, in WAV 48 kHz 24 bit.",
+  "M&E (musiche ed effetti senza voci) e le tracce separate (stem) per dialoghi, musica ed effetti.",
+  "I file nei formati richiesti da festival, distributore o piattaforma."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Guardiamo il montato e parliamo del suono che ha in mente la regia. Poi ti mando il preventivo.",
+  "Ricevo il montato chiuso, l'AAF con tutte le tracce audio di ogni clip e almeno 5 secondi di margine, gli effetti sonori provvisori, tutta la presa diretta e il bollettino sonoro (rapporto di edizione).",
+  "Lavoro per scene e ti mando le versioni da commentare.",
+  "Chiudiamo il mix, da remoto, in studio o in sala, e preparo le consegne."
+ ],
+ "note": [
+  "I tempi si definiscono con regia e produzione."
+ ],
+ "domande": [
+  {
+   "domanda": "Da che fase lavori al progetto?",
+   "risposta": [
+    "Anche da prima delle riprese, per impostare la presa diretta in funzione della post-produzione."
+   ]
+  },
+  {
+   "domanda": "Prepari l'M&E?",
+   "risposta": [
+    "Sì, per il doppiaggio e la vendita all'estero. Va previsto dall'inizio: ricavarlo a posteriori è complicato."
+   ]
+  },
+  {
+   "domanda": "Fai anche la presa diretta?",
+   "risposta": [
+    "Sì, con il mio kit: Sound Devices MixPre-6 II, Sennheiser MKH 416 e Rode NTG3 su asta, radiomicrofoni Sennheiser e lavalier DPA 4060."
+   ]
+  }
+ ]
+}

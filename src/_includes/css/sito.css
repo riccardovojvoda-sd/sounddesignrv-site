@@ -713,3 +713,11 @@ main>section.tema-snow,.pagina-testa.tema-snow,article.pagina.tema-snow,article.
 .scuro .dietro.tema-jet,.scuro article.scheda.tema-jet{background:linear-gradient(180deg,#1E1F1C 0%,color-mix(in srgb,#2D2D2A 80%,#E6E2DC) 100%)}
 /* in chiaro, le card colorate dentro una pagina nera (Lavori simili) ereditavano il testo chiaro della pagina: testo scuro come altrove */
 html:not(.scuro) :is(.tema-apricot,.tema-flax,.tema-verdigris,.tema-snow){--testo:var(--jet);--jet-15:rgba(45,45,42,.15)}
+/* Pagine di servizio */
+.prosa .griglia-progetti{max-width:none;padding:0;margin:1.5rem 0}
+.servizio-lavori>li{display:flex;flex-direction:column;margin:0}
+.servizio-lavori .carta-progetto{height:auto;flex:1}
+.servizio-ruolo{font-size:.92rem;margin:.6rem 0 0}
+.prosa .faq-elenco summary{font-size:1.02rem}
+.pagina-servizio .etichetta a{text-underline-offset:.3em}
+.servizio-altri-lavori{margin:1rem 0}.servizio-altri-lavori:empty{display:none}.servizio-altri-lavori li{margin:.4rem 0}

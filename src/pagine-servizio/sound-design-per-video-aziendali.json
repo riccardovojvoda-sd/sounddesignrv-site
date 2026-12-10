@@ -1,0 +1,74 @@
+{
+ "titolo": "Sound design per video aziendali e corporate",
+ "indirizzo": "/servizi/sound-design-per-video-aziendali",
+ "titolo_seo": "Sound design per video aziendali e corporate | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design per video aziendali, corporate e di prodotto: macchinari, materiali e lavorazioni raccontati col suono, foley, effetti, voce e mix per web, fiere ed eventi.",
+ "sottotitolo": "Macchine, materiali e persone al lavoro: il suono rende concreto quello che il video mostra, anche quando le riprese sono mute.",
+ "permalink": "/servizi/sound-design-per-video-aziendali/",
+ "chiave": "servizio-sound-design-per-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Sound design dei processi",
+   "d": "Ogni passaggio di lavorazione ha il suo suono, ricostruito con effetti e foley a tempo con le immagini."
+  },
+  {
+   "t": "Riprese mute",
+   "d": "Video girati senza audio, o con l'audio inutilizzabile, sonorizzati per intero in post-produzione."
+  },
+  {
+   "t": "Voce e musica",
+   "d": "Voce fuori campo, registrata o sintetica, e musica di libreria o originale, montate sui tempi del montaggio."
+  },
+  {
+   "t": "Mix per ogni uscita",
+   "d": "Sito, social, fiera, evento o presentazione: il volume giusto per ogni destinazione."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Fitt industrial",
+   "ruolo": "Sound design, foley, effetti e mix stereo di un racconto industriale.",
+   "slug": "fitt-industrial",
+   "url": ""
+  },
+  {
+   "nome": "Mediaprofili",
+   "ruolo": "Tutto l'audio, dalla presa diretta al mix, di un video aziendale sulla tecnologia dei componenti per l'arredamento.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "Emmegi Zincature",
+   "ruolo": "Post-produzione audio di un video aziendale.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=vEH0sYZ8MPo"
+  },
+  {
+   "nome": "Savio",
+   "ruolo": "Tutto l'audio del video istituzionale, dalla presa diretta al mix.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=Vszf8RWybHg"
+  }
+ ],
+ "consegne": [
+  "Il mix finale in WAV 48 kHz 24 bit, con il volume allineato alla destinazione.",
+  "Su richiesta, le tracce separate (stem) e la versione senza voce per le altre lingue."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il materiale, o un'anteprima, e ci sentiamo per una breve call. Poi ti mando il preventivo.",
+  "Ricevo via cloud il montato in .mov H.264 e l'AAF.",
+  "Ti mando la prima versione sul video e raccogli i commenti dell'azienda.",
+  "Chiudo il mix e consegno i file."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Lavori anche su riprese mute?",
+   "risposta": [
+    "Sì: movimenti, macchinari e ambienti si ricostruiscono con effetti e foley."
+   ]
+  }
+ ]
+}

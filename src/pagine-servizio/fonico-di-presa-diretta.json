@@ -1,0 +1,113 @@
+{
+ "titolo": "Fonico di presa diretta",
+ "indirizzo": "/servizi/fonico-di-presa-diretta",
+ "titolo_seo": "Fonico di presa diretta per documentari, fiction, interviste e spot | Riccardo Vojvoda",
+ "descrizione_seo": "Fonico di presa diretta con kit completo per documentari, fiction, interviste, branded content, spot e video aziendali, in Italia e all'estero, fino a 6 ingressi.",
+ "sottotitolo": "Una buona presa diretta fa risparmiare tempo e soldi in post-produzione: le voci si registrano bene sul set.",
+ "permalink": "/servizi/fonico-di-presa-diretta/",
+ "chiave": "servizio-fonico-di-presa-diretta",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Registrazione sul set",
+   "d": "Boom e radiomicrofoni, fino a 6 ingressi simultanei."
+  },
+  {
+   "t": "Interviste",
+   "d": "Microfoni nascosti o a vista, secondo necessità."
+  },
+  {
+   "t": "Ambienti e wild takes",
+   "d": "Tappeti d'ambiente e suoni del luogo, utili per il montaggio e il sound design."
+  },
+  {
+   "t": "Bollettino sonoro",
+   "d": "Il registro di scene, ciak e tracce, per ritrovare tutto in post-produzione."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Sottopelle",
+   "ruolo": "Presa diretta sul set di un lungometraggio, fino alla post-produzione.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "An Italian Garage, The Iso Rivolta Chronicles",
+   "ruolo": "Presa diretta di interviste e motori per una docu-serie in otto episodi.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "FCA Heritage, Piero Pelù e la Giulietta Sprint",
+   "ruolo": "Interviste registrate sul posto, musica originale, montaggio audio e mix.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=kBk28_yrfdo"
+  },
+  {
+   "nome": "FCA Heritage, Miki Biasion e la Lancia Fulvia Safari",
+   "ruolo": "Interviste registrate sul posto, musica originale, montaggio audio e mix.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=M2l5S1jOnOQ"
+  },
+  {
+   "nome": "FCA Heritage, Guy Berryman e l'Alfa Romeo",
+   "ruolo": "Presa diretta.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=OsN24WAlSO8"
+  },
+  {
+   "nome": "FCA Heritage, Lancia Collection",
+   "ruolo": "Presa diretta.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=FTJsZRA6YQw"
+  },
+  {
+   "nome": "FCA Heritage, Lancia Rally 037",
+   "ruolo": "Presa diretta.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=vFffWC6Byuw"
+  },
+  {
+   "nome": "FCA Heritage, Lancia Aurelia B20",
+   "ruolo": "Presa diretta.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=xGyHEV9aWOk"
+  },
+  {
+   "nome": "FCA Heritage, Fiat S61",
+   "ruolo": "Presa diretta.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=q5Cucdo4sIM"
+  }
+ ],
+ "kit": [
+  "Sound Devices MixPre-6 II, Sennheiser MKH 416 e Rode NTG3 su asta Gitzo da 3,5 m con Rycote Blimp, 3 Sennheiser EW100 G3, lavalier DPA 4060 e Rode, Zoom F2 BT per i plant mic, cuffie Sony MDR-7506 e Sennheiser HD-25."
+ ],
+ "consegne": [
+  "I file della presa diretta in WAV 48 kHz 24 bit, con il bollettino sonoro.",
+  "Su richiesta, il montaggio dei dialoghi e il mix."
+ ],
+ "titoloPassi": "Come si lavora",
+ "passi": [
+  "Mi mandi date, luoghi e tipo di riprese. Ti mando il preventivo.",
+  "Sopralluogo o call per capire ambienti e inquadrature.",
+  "Registro sul set, in autonomia o dentro la troupe, in Italia e all'estero.",
+  "Consegno i file alla fine di ogni giornata."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Registri in autonomia?",
+   "risposta": [
+    "Sì, in autonomia o dentro la troupe, con boom e radiomicrofoni vicini alla voce."
+   ]
+  },
+  {
+   "domanda": "Lavori anche all'estero?",
+   "risposta": [
+    "Sì, in Italia e all'estero."
+   ]
+  }
+ ]
+}

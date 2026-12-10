@@ -1,0 +1,61 @@
+{
+ "titolo": "Sound design per installazioni, musei e planetari",
+ "indirizzo": "/servizi/audio-immersivo-per-installazioni-musei-e-planetari",
+ "titolo_seo": "Audio immersivo per planetari, musei e installazioni | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design e mix multicanale per planetari, musei, spazi espositivi e installazioni: paesaggi sonori su misura per lo spazio, dalla ricerca timbrica al delivery tecnico.",
+ "sottotitolo": "Il suono di uno spazio: paesaggi sonori pensati per la sala, la cupola o il percorso, mixati sui diffusori che ci sono davvero.",
+ "permalink": "/servizi/audio-immersivo-per-installazioni-musei-e-planetari/",
+ "chiave": "servizio-audio-immersivo-per-installazioni-musei-e-planetari",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Paesaggi sonori",
+   "d": "Suoni multistrato costruiti sul racconto e sul percorso del visitatore."
+  },
+  {
+   "t": "Mix multicanale",
+   "d": "5.1, 7.1 o il formato dell'impianto, adattato all'acustica dello spazio."
+  },
+  {
+   "t": "Voce e musica",
+   "d": "Voce narrante, registrata o sintetica, e musica scelta o composta."
+  },
+  {
+   "t": "Delivery tecnico",
+   "d": "I file nel formato richiesto da planetario, museo o allestitore."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Selezione musicale, voice over AI, sound design 5.1, mix 5.1 e 7.1 di un film immersivo per planetari, distribuito negli Stati Uniti e in Cina.",
+   "slug": "arcadia-earth",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix nel formato dell'impianto, in WAV 48 kHz 24 bit, con le versioni stereo per comunicazione e anteprime."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il progetto, la pianta dello spazio e le specifiche dell'impianto audio. Ti mando il preventivo.",
+  "Costruisco il paesaggio sonoro e te lo faccio ascoltare in studio o in una riduzione stereo.",
+  "Mixo nel formato dell'impianto.",
+  "Dove serve, rifinisco il mix sul posto."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Cosa serve sapere dell'impianto?",
+   "risposta": [
+    "Numero e posizione dei diffusori, formato dei file e specifiche tecniche."
+   ]
+  },
+  {
+   "domanda": "Il suono si adatta a uno spazio già allestito?",
+   "risposta": [
+    "Il mix tiene conto dell'acustica del luogo, e dove si può si rifinisce sul posto."
+   ]
+  }
+ ]
+}

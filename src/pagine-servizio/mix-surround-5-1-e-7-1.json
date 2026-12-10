@@ -1,0 +1,64 @@
+{
+ "titolo": "Mix 5.1 e 7.1",
+ "indirizzo": "/servizi/mix-surround-5-1-e-7-1",
+ "titolo_seo": "Mix 5.1 e 7.1 per cinema, TV e streaming | Riccardo Vojvoda",
+ "descrizione_seo": "Mix surround 5.1 e 7.1 per film, documentari, serie, installazioni, musei e planetari, in uno studio calibrato, con le consegne richieste da sale, emittenti e piattaforme.",
+ "sottotitolo": "Il suono intorno allo spettatore: dialoghi al centro, ambienti ed effetti nello spazio, con le consegne richieste da sala, TV o piattaforma.",
+ "permalink": "/servizi/mix-surround-5-1-e-7-1/",
+ "chiave": "servizio-mix-surround-5-1-e-7-1",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Mix surround",
+   "d": "5.1 e 7.1, in uno studio con ascolto calibrato. \u000bSpazio sonoro: Ambienti, musica ed effetti distribuiti intorno a chi guarda, con i dialoghi sempre comprensibili."
+  },
+  {
+   "t": "Versioni",
+   "d": "Riduzione stereo dal mix surround, M&E e stem."
+  },
+  {
+   "t": "Standard",
+   "d": "Volume e formati allineati alle specifiche di sala, emittente o piattaforma."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Sound design 5.1, mix 5.1 e 7.1 di un film immersivo per planetari, distribuito negli Stati Uniti e in Cina.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Sottopelle",
+   "ruolo": "Presa diretta, montaggio dei dialoghi e sound design di un lungometraggio in 5.1.",
+   "slug": "sottopelle",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix multicanale in WAV 48 kHz 24 bit, con la riduzione stereo.",
+  "Su richiesta, M&E e stem."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il capitolato tecnico della destinazione, se c'è, e il materiale. Ti mando il preventivo.",
+  "Ricevo la sessione o l'AAF.",
+  "Mixo e ti mando le versioni da ascoltare, anche in stereo.",
+  "Per l'ascolto finale sono disponibile in sala."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Puoi ricavare un 5.1 da un mix stereo?",
+   "risposta": [
+    "Sì, al meglio partendo dalle tracce separate. Dal solo stereo si lavora con l'upmix, con risultati sorprendenti."
+   ]
+  },
+  {
+   "domanda": "Per quali uscite consigli il surround?",
+   "risposta": [
+    "Sala, home theater, installazioni e alcune piattaforme. Per web e social lavoro in stereo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "titolo": "Sound design per spot e pubblicità",
+ "indirizzo": "/servizi/sound-design-per-spot",
+ "titolo_seo": "Sound design per spot e pubblicità | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design per spot e pubblicità web e social, radio e TV: effetti, foley, suono sulle grafiche, musica, voce e mix con il volume corretto per ogni canale.",
+ "sottotitolo": "Il suono di uno spot di 15, 30 o 60 secondi: ogni movimento, grafica e stacco ha il suo, con musica e voce montate per stare nei tempi.",
+ "permalink": "/servizi/sound-design-per-spot/",
+ "chiave": "servizio-sound-design-per-spot",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Movimenti e oggetti",
+   "d": "Sonorizzazione dei movimenti di camera e del soggetto, foley ed effetti, anche partendo da un montato muto."
+  },
+  {
+   "t": "Grafiche e transizioni",
+   "d": "Effetti scelti sul tema dello spot, a tempo con testi, loghi e stacchi."
+  },
+  {
+   "t": "Musica",
+   "d": "Selezione e montaggio di brani d'archivio su licenza, tagliati sulla durata. Quando serve, musica originale."
+  },
+  {
+   "t": "Voce",
+   "d": "Preventivo e casting dello speaker, registrazione e montaggio. Voci AI dove hanno senso."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Ponte 1948 fast food series",
+   "ruolo": "Tre spot: selezione musicale, sound design e mix stereo, con un'identità sonora per ogni episodio.",
+   "slug": "ponte-1948-fast-food-series",
+   "url": ""
+  },
+  {
+   "nome": "Adria were ready",
+   "ruolo": "Voce AI, scelta musicale, montaggio del suono e mix per il web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  },
+  {
+   "nome": "Lainox naboo",
+   "ruolo": "Scelta musicale, sound design, mix della voce e mix stereo.",
+   "slug": "lainox-naboo",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix finale in WAV 48 kHz 24 bit, con il volume allineato a web, radio o televisione.",
+  "Su richiesta, le tracce separate (stem)."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il montato, o l'idea se lo spot è ancora da girare, con il brief e qualche riferimento. Ci sentiamo per una breve call e preparo il preventivo.",
+  "Ricevo via cloud il montato in .mov H.264, muto o con l'audio provvisorio, e l'AAF.",
+  "Ti mando la prima versione sul video: la commenti per mail, in chat o in call.",
+  "Chiudo il mix e consegno i file."
+ ],
+ "note": [
+  "Tempi indicativi: 1-3 giorni a video, secondo disponibilità, durata e complessità."
+ ],
+ "domande": [
+  {
+   "domanda": "Si può chiedere un preventivo prima di avere il montaggio?",
+   "risposta": [
+    "Sì: bastano il brief, la durata e qualche progetto simile come riferimento. La sonorizzazione parte poi sul montato chiuso."
+   ]
+  },
+  {
+   "domanda": "A che loudness consegni?",
+   "risposta": [
+    "Secondo il canale: di riferimento, -23 LUFS per la televisione e -14 LUFS per lo streaming, con un file per ogni destinazione."
+   ]
+  },
+  {
+   "domanda": "Lavori anche con voci AI?",
+   "risposta": [
+    "Sì. Rendono meglio nei contenuti aziendali e istituzionali, soprattutto in inglese. Per gli spot consiglio uno/a speaker professionista."
+   ]
+  },
+  {
+   "domanda": "Cosa serve per un preventivo?",
+   "risposta": [
+    "Il materiale o un'anteprima, un brief, qualche riferimento, la durata, i canali di diffusione e la data di consegna."
+   ]
+  }
+ ]
+}

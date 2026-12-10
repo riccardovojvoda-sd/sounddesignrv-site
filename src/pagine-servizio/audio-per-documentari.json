@@ -1,0 +1,107 @@
+{
+ "titolo": "Audio per documentari",
+ "indirizzo": "/servizi/audio-per-documentari",
+ "titolo_seo": "Audio per documentari: presa diretta e mix | Riccardo Vojvoda",
+ "descrizione_seo": "Audio per documentari e doc series: presa diretta, pulizia e montaggio delle interviste, sound design, musiche, mix stereo e surround, M&E.",
+ "sottotitolo": "Dalle interviste sul campo al mix finale: voci comprensibili, ambienti credibili e un suono che tiene insieme riprese, archivi e grafiche.",
+ "permalink": "/servizi/audio-per-documentari/",
+ "chiave": "servizio-audio-per-documentari",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Presa diretta",
+   "d": "Registrazione di interviste e riprese sul campo, in Italia e all'estero, fino a 6 ingressi."
+  },
+  {
+   "t": "Dialoghi",
+   "d": "Montaggio, pulizia e restauro del parlato, anche con materiali di origine diversa, archivi compresi."
+  },
+  {
+   "t": "Sound design",
+   "d": "Ambienti, effetti e foley in stereo o surround, montaggio delle musiche e voce narrante."
+  },
+  {
+   "t": "Mix e versioni",
+   "d": "Mix stereo, 5.1 o 7.1 per web, streaming, televisione o cinema, con M&E per il doppiaggio."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Cda 50 il viaggio",
+   "ruolo": "Presa diretta in azienda e in cabina di guida, montaggio dei dialoghi, sound design e mix stereo.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "CMP Real People",
+   "ruolo": "Tutto l'audio della serie di ritratti per CMP, dalla presa diretta delle interviste alla post-produzione e al mix.",
+   "slug": "cmp-real-people",
+   "url": ""
+  },
+  {
+   "nome": "Murano sottovuoto",
+   "ruolo": "Documentario sul vetro di Murano: musiche originali, sound design, casting e montaggio della voce narrante, mix stereo.",
+   "slug": "murano-sottovuoto",
+   "url": ""
+  },
+  {
+   "nome": "Hotel Turismo",
+   "ruolo": "Montaggio del suono e mix del documentario.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=eDUP-qiiTTU"
+  },
+  {
+   "nome": "Popenguine",
+   "ruolo": "Post-produzione audio e mix del documentario.",
+   "slug": "",
+   "url": "https://www.youtube.com/watch?v=ezPjrWSDWzU"
+  },
+  {
+   "nome": "Autarcie Tiger's II",
+   "ruolo": "Montaggio del suono del documentario.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Mix stereo e, se previsto, 5.1 o 7.1, in WAV 48 kHz 24 bit.",
+  "M&E (musiche ed effetti senza voci) per le versioni doppiate.",
+  "Il volume allineato alla destinazione: web, streaming, televisione o cinema."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Guardiamo insieme il materiale, o progetti simili se il documentario è ancora da girare, e preparo il preventivo.",
+  "Mi mandi il montato chiuso, l'AAF con almeno 5 secondi di margine per clip, tutta la presa diretta, il bollettino sonoro (il rapporto di edizione), la voce provvisoria e le musiche.",
+  "Pulisco i dialoghi, costruisco il suono e ti mando le versioni da commentare.",
+  "Chiudo il mix e le consegne."
+ ],
+ "note": [
+  "I tempi si definiscono con regia e produzione."
+ ],
+ "domande": [
+  {
+   "domanda": "La pulizia dei dialoghi è compresa?",
+   "risposta": [
+    "Sì: vento, clic e gli altri difetti tipici della presa diretta si sistemano in post-produzione."
+   ]
+  },
+  {
+   "domanda": "Puoi registrare tu la presa diretta?",
+   "risposta": [
+    "Sì, con il mio kit: registratore Sound Devices MixPre-6 II, microfoni a fucile Sennheiser e Rode, radiomicrofoni e lavalier. In autonomia o dentro la troupe."
+   ]
+  },
+  {
+   "domanda": "Fornisci il bollettino sonoro?",
+   "risposta": [
+    "Sì, quando curo la presa diretta: scene, ciak, tracce e note del fonico, per ritrovare velocemente le riprese alternative in post-produzione."
+   ]
+  },
+  {
+   "domanda": "Segui i capitolati di TV e piattaforme?",
+   "risposta": [
+    "Sì, mandami il capitolato. Senza indicazioni, i riferimenti sono -23 LUFS per la televisione e -14 LUFS per lo streaming."
+   ]
+  }
+ ]
+}

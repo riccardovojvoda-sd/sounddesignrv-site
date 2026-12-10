@@ -1,0 +1,91 @@
+{
+ "titolo": "Post-produzione audio per video, film e spot",
+ "indirizzo": "/servizi/post-produzione-audio",
+ "titolo_seo": "Post produzione audio per video, spot e film | Riccardo Vojvoda",
+ "descrizione_seo": "Post-produzione audio per spot, branded content, corporate, documentari e film: dialoghi, sound design, foley, mix stereo e surround. Da remoto o in presenza.",
+ "sottotitolo": "Prendo il montato e lo porto al master finale: dialoghi puliti, effetti, musica e mix, con le consegne nei formati richiesti dalla piattaforma.",
+ "permalink": "/servizi/post-produzione-audio/",
+ "chiave": "servizio-post-produzione-audio",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialoghi",
+   "d": "Montaggio della presa diretta, sincronizzazione, pulizia e restauro del parlato con iZotope RX. ADR quando una battuta va rifatta."
+  },
+  {
+   "t": "Sound design e foley",
+   "d": "Ambienti, effetti e rumori rifatti a tempo con le immagini: passi, tessuti, oggetti, grafiche e transizioni."
+  },
+  {
+   "t": "Musica e voce",
+   "d": "Scelta di brani su licenza o composizione originale. Per la voce fuori campo: provino, casting, registrazione e montaggio."
+  },
+  {
+   "t": "Mix e consegna",
+   "d": "Mix stereo, 5.1 o 7.1, con il volume allineato alla destinazione: per esempio -14 LUFS per lo streaming e -23 LUFS per la televisione."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Sottopelle",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design, ADR e foley, dal set alla post-produzione.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Cda 50 il viaggio",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design e mix stereo.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "Weldan",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design e mix web, con le voci della famiglia come filo conduttore.",
+   "slug": "weldan",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix finale in WAV 48 kHz 24 bit.",
+  "Su richiesta, le tracce separate (stem), la versione senza voci per il doppiaggio (M&E) e il mix 5.1 o 7.1.",
+  "I file nei formati richiesti da web, televisione, cinema, streaming o planetario."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi fai vedere il materiale, o un'anteprima, e ci sentiamo per una breve call. Poi ti mando il preventivo.",
+  "Mi mandi via cloud il montato in .mov H.264, l'AAF della sessione di montaggio, le musiche e le eventuali reference.",
+  "Lavoro nel mio studio in Pro Tools, con ascolto calibrato stereo e surround.",
+  "Mi scrivi le correzioni per mail o in chat, oppure ne parliamo in call. I giri di revisione si concordano nel preventivo.",
+  "Ricevi i file finali."
+ ],
+ "note": [
+  "Per presa diretta, mix in sala e ADR sono disponibile in presenza, in Italia e all'estero.",
+  "Tempi indicativi: 1-2 giorni a video per uno spot, circa una settimana per un branded content, 1-2 settimane per un video aziendale. Per documentari e film si definiscono con regia e produzione."
+ ],
+ "domande": [
+  {
+   "domanda": "Sound design o post-produzione completa?",
+   "risposta": [
+    "Posso curare tutto l'audio, dai dialoghi al mix, oppure solo il sound design: ambienti, effetti e foley."
+   ]
+  },
+  {
+   "domanda": "Quali materiali servono?",
+   "risposta": [
+    "Montato in .mov H.264 con l'audio provvisorio, AAF con i media incorporati o in una cartella, musiche già scelte. Per documentari e fiction anche tutta la presa diretta, il bollettino sonoro (o il rapporto di edizione) e almeno 5 secondi di handles per clip."
+   ]
+  },
+  {
+   "domanda": "Posso modificare il montaggio a lavoro iniziato?",
+   "risposta": [
+    "Sì. Il riallineamento della sessione audio incide su tempi e costi."
+   ]
+  },
+  {
+   "domanda": "In che lingue lavori?",
+   "risposta": [
+    "In italiano, inglese e francese, con piena padronanza del testo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "titolo": "Musica originale per spot e video aziendali",
+ "indirizzo": "/servizi/musica-originale-per-spot-e-video-aziendali",
+ "titolo_seo": "Musica originale per spot e video aziendali | Riccardo Vojvoda",
+ "descrizione_seo": "Musica originale composta sul montato per spot, video aziendali e branded content. In alternativa, brani di libreria con licenza. Sound design e mix su preventivo.",
+ "sottotitolo": "Composta sul montato, a tempo con le immagini. Sound design e mix si aggiungono su preventivo.",
+ "permalink": "/servizi/musica-originale-per-spot-e-video-aziendali/",
+ "chiave": "servizio-musica-originale-per-spot-e-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Composizione sul montato",
+   "d": "La musica segue gli stacchi, il ritmo e la durata del tuo video."
+  },
+  {
+   "t": "Sound design su preventivo",
+   "d": "Se previsto, effetti e mix nascono nella stessa sessione del brano, così ognuno lascia spazio all'altro."
+  },
+  {
+   "t": "Collaborazioni",
+   "d": "Quando il progetto lo richiede, coinvolgo musicisti con cui collaboro."
+  },
+  {
+   "t": "Libreria su licenza",
+   "d": "Se per il progetto funziona meglio un brano esistente, lo cerco e lo monto, con la licenza adatta ai canali previsti."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Pitars",
+   "ruolo": "Sound design, composizione musicale e mix per il web di un video aziendale senza voce.",
+   "slug": "pitars",
+   "url": ""
+  },
+  {
+   "nome": "Alfa romeo quadrifoglio",
+   "ruolo": "Composizione musicale, sound design e mix per il web.",
+   "slug": "alfa-romeo-quadrifoglio",
+   "url": ""
+  },
+  {
+   "nome": "Maserati mc20",
+   "ruolo": "Sound design, composizione musicale e mix per il web.",
+   "slug": "maserati-mc20",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La musica montata sul video, in WAV 48 kHz 24 bit.",
+  "Se previsti nel preventivo, il sound design e il mix con effetti e voce.",
+  "Su richiesta, dietro accordi, la musica separata da effetti e voce."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Ci sentiamo per definire tono, durata, canali di diffusione e riferimenti musicali. Poi ti mando il preventivo.",
+  "Ricevo il montato, anche provvisorio, e le reference.",
+  "Ti propongo la direzione musicale sul video e la sviluppiamo con i tuoi commenti.",
+  "Chiudo il brano sul montato definitivo, lo mixo e consegno."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Musica originale o di libreria?",
+   "risposta": [
+    "La libreria è più rapida e la qualità resta alta. La musica originale ha senso quando il brano deve seguire il montaggio da vicino o diventare riconoscibile per il marchio."
+   ]
+  },
+  {
+   "domanda": "Come si gestiscono le licenze dei brani?",
+   "risposta": [
+    "Cerco io il brano con la licenza adatta ai canali previsti: sito, social, pubblicità o televisione. Nelle guide qui sotto trovi il confronto tra libreria, royalty free e commissione."
+   ]
+  },
+  {
+   "domanda": "Come si regolano i diritti della musica originale?",
+   "risposta": [
+    "Canali, territori e durata d'uso si scrivono nel preventivo, prima di iniziare."
+   ]
+  }
+ ]
+}

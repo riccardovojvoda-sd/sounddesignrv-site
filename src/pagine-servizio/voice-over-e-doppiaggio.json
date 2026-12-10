@@ -1,0 +1,74 @@
+{
+ "titolo": "Voice over e doppiaggio",
+ "indirizzo": "/servizi/voice-over-e-doppiaggio",
+ "titolo_seo": "Voice over, speaker e doppiaggio per video | Riccardo Vojvoda",
+ "descrizione_seo": "Voice over e doppiaggio per spot, video aziendali, documentari e film: casting dello speaker, registrazione, ADR, montaggio e mix delle voci in italiano, inglese e francese.",
+ "sottotitolo": "La voce giusta per il tuo video: dal provino al mix, con speaker professionisti con cui lavoro da anni.",
+ "permalink": "/servizi/voice-over-e-doppiaggio/",
+ "chiave": "servizio-voice-over-e-doppiaggio",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Voce provvisoria",
+   "d": "Una voce provvisoria sul testo approvato, per sentire tempi e tono prima di registrare."
+  },
+  {
+   "t": "Casting",
+   "d": "3-4 profili di speaker tra cui scegliere, ognuno col suo preventivo."
+  },
+  {
+   "t": "Registrazione e montaggio",
+   "d": "Registrazione diretta o a distanza, montaggio e mix della voce sul video."
+  },
+  {
+   "t": "ADR e doppiaggio",
+   "d": "Battute rifatte in sincrono con il labiale, versioni in altre lingue sull'M&E."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, foley, montaggio e mix della voce narrante.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "Lainox naboo",
+   "ruolo": "Scelta musicale, sound design, mix della voce e mix stereo.",
+   "slug": "lainox-naboo",
+   "url": ""
+  },
+  {
+   "nome": "Razaball",
+   "ruolo": "Tutto l'audio dello spot per la campagna Kickstarter.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La voce montata e mixata sul video, in WAV 48 kHz 24 bit.",
+  "Su richiesta, la voce separata e le versioni in altre lingue."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il testo, il video e qualche riferimento di voce.",
+  "Ti preparo la voce provvisoria e la proposta di casting.",
+  "Registriamo con lo speaker scelto.",
+  "Monto, mixo e consegno."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "In che lingue?",
+   "risposta": [
+    "Italiano, inglese e francese, con piena padronanza del testo. Per altre lingue serve la supervisione di un madrelingua."
+   ]
+  },
+  {
+   "domanda": "Speaker o voce AI?",
+   "risposta": [
+    "Per gli spot consiglio uno/a speaker. Nei contenuti aziendali e formativi la voce AI può funzionare bene."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "titolo": "Mix audio per video",
+ "indirizzo": "/servizi/mix-audio-per-video",
+ "titolo_seo": "Mix audio per video: stereo, 5.1 e 7.1 | Riccardo Vojvoda",
+ "descrizione_seo": "Mix audio per video, spot, film e contenuti social: voce chiara, musica ed effetti in equilibrio, volume corretto per web e TV, stereo, 5.1 e 7.1.",
+ "sottotitolo": "Voce, musica ed effetti in equilibrio, con il volume giusto per il canale su cui il video uscirà.",
+ "permalink": "/servizi/mix-audio-per-video/",
+ "chiave": "servizio-mix-audio-per-video",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Pulizia del parlato",
+   "d": "Montaggio dei dialoghi e riduzione di rumori e riverbero prima del mix."
+  },
+  {
+   "t": "Equilibrio",
+   "d": "La voce resta comprensibile, musica ed effetti hanno il loro spazio."
+  },
+  {
+   "t": "Loudness",
+   "d": "Il volume percepito, misurato e allineato allo standard della destinazione: per esempio -14 LUFS per lo streaming e -23 LUFS per la televisione."
+  },
+  {
+   "t": "Stereo e surround",
+   "d": "Mix stereo, 5.1 e 7.1, con ascolto calibrato nel mio studio."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Weldan",
+   "ruolo": "Presa diretta, montaggio dei dialoghi, sound design e mix web.",
+   "slug": "weldan",
+   "url": ""
+  },
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, foley, montaggio e mix della voce narrante, mix stereo.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "The missing head",
+   "ruolo": "Montaggio dei dialoghi, sound design e mix stereo del trailer.",
+   "slug": "the-missing-head",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix finale in WAV 48 kHz 24 bit.",
+  "Su richiesta, tracce separate (stem), M&E e mix multicanale."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi il video e mi dici dove uscirà. Ti preparo il preventivo.",
+  "Ricevo il montato in .mov H.264 e l'AAF, con i file originali delle musiche.",
+  "Faccio il mix e ti mando una versione da ascoltare.",
+  "Raccolgo le correzioni e consegno i file."
+ ],
+ "note": [
+  "Per il mix in sala sono disponibile in presenza."
+ ],
+ "domande": [
+  {
+   "domanda": "A quanti LUFS consegni?",
+   "risposta": [
+    "Secondo la destinazione: di riferimento, -14 LUFS per lo streaming e -23 LUFS per la televisione. Nella guida qui sotto trovi il confronto tra Instagram, YouTube, TV e cinema."
+   ]
+  },
+  {
+   "domanda": "Si può lavorare dal solo video esportato?",
+   "risposta": [
+    "Sì, con meno margine di intervento rispetto all'AAF con le tracce separate."
+   ]
+  },
+  {
+   "domanda": "E se il montaggio cambia?",
+   "risposta": [
+    "La sessione audio si riallinea, con un effetto su tempi e costi."
+   ]
+  }
+ ]
+}

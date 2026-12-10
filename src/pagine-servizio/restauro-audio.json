@@ -1,0 +1,68 @@
+{
+ "titolo": "Restauro e pulizia audio",
+ "indirizzo": "/servizi/restauro-audio",
+ "titolo_seo": "Restauro audio e pulizia della voce: denoise e ricostruzione | Riccardo Vojvoda",
+ "descrizione_seo": "Restauro audio di interviste, presa diretta e registrazioni rumorose: riduzione di rumore, ronzii e riverbero, interventi spettrali, ricostruzione della voce con l'intelligenza artificiale.",
+ "sottotitolo": "Rumore di fondo, ronzii, riverbero, colpi, voci sotto il traffico. I processi automatici da soli non bastano: analizzo il materiale, ti dico cosa è fattibile e lavoro a mano dove serve.",
+ "permalink": "/servizi/restauro-audio/",
+ "chiave": "servizio-restauro-audio",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Riduzione del rumore",
+   "d": "Fruscio, ventole, condizionatori e ronzii elettrici, attenuati fino al limite oltre il quale la voce si rovina."
+  },
+  {
+   "t": "Riverbero",
+   "d": "L'eco della stanza abbassato per riportare la voce in primo piano."
+  },
+  {
+   "t": "Interventi spettrali",
+   "d": "Colpi, squilli, passi e voci di altre persone tolti suono per suono."
+  },
+  {
+   "t": "Ricostruzione della voce",
+   "d": "Quando la pulizia non basta, la voce si ricostruisce con l'intelligenza artificiale, col consenso della persona, mantenendo timbro, accento e cadenza."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Il materiale da restaurare è riservato e non compare nel portfolio.",
+   "ruolo": "",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Una prova su un estratto, con la spiegazione del risultato ottenibile.",
+  "L'audio restaurato in WAV 48 kHz 24 bit, pronto per il mix o già mixato sul video."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi un estratto della registrazione.",
+  "Analizzo il materiale e faccio una prova a pagamento sull'estratto.",
+  "Se la prova ti convince, ti mando il preventivo per tutto il lavoro, con il risultato che si può ottenere.",
+  "Restauro tutto il materiale e consegno i file."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "La prova si paga?",
+   "risposta": [
+    "Sì: comprende analisi e restauro dell'estratto e definisce il risultato ottenibile prima del preventivo."
+   ]
+  },
+  {
+   "domanda": "Fin dove si può ridurre il rumore?",
+   "risposta": [
+    "Fin dove la voce resta naturale. Nella guida qui sotto spiego dove sta il limite."
+   ]
+  },
+  {
+   "domanda": "E se la voce è coperta dal rumore?",
+   "risposta": [
+    "Si valuta la ricostruzione con l'intelligenza artificiale, se si conosce il testo o esistono altre registrazioni della stessa voce."
+   ]
+  }
+ ]
+}

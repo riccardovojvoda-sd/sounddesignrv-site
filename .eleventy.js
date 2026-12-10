@@ -183,11 +183,12 @@ module.exports = function (eleventyConfig) {
       .map((p) => ({ lang: p.data.lang || "it", url: p.url }))
       .sort((a, b) => ORDINE_LINGUE.indexOf(a.lang) - ORDINE_LINGUE.indexOf(b.lang));
   });
+  eleventyConfig.addFilter("perSlug", (lista, slug) => (lista || []).find((p) => p.fileSlug === slug));
   eleventyConfig.addFilter("faqSchema", (faq) =>
     faq.map((f) => ({
       "@type": "Question",
       name: f.domanda,
-      acceptedAnswer: { "@type": "Answer", text: f.risposta.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim() },
+      acceptedAnswer: { "@type": "Answer", text: [].concat(f.risposta).join(" ").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim() },
     }))
   );
 

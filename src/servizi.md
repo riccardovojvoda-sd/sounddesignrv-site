@@ -35,6 +35,33 @@ testaTema: apricot
 </div>
 </div>
 
+## Nel dettaglio
+
+### Per progetto
+
+<ul class="servizi-dettaglio">
+<li><a href="/servizi/post-produzione-audio/">Post-produzione audio per video, film e spot</a></li>
+<li><a href="/servizi/sound-design-per-spot/">Sound design per spot e pubblicità</a></li>
+<li><a href="/servizi/sound-design-per-video-aziendali/">Sound design per video aziendali e corporate</a></li>
+<li><a href="/servizi/audio-per-social/">Audio per social e reel</a></li>
+<li><a href="/servizi/audio-per-documentari/">Audio per documentari</a></li>
+<li><a href="/servizi/post-produzione-audio-per-film/">Post-produzione audio per cortometraggi, film e serie</a></li>
+<li><a href="/servizi/audio-immersivo-per-installazioni-musei-e-planetari/">Sound design per installazioni, musei e planetari</a></li>
+</ul>
+
+### Per lavorazione
+
+<ul class="servizi-dettaglio">
+<li><a href="/servizi/fonico-di-presa-diretta/">Fonico di presa diretta</a></li>
+<li><a href="/servizi/editing-dei-dialoghi/">Editing dei dialoghi</a></li>
+<li><a href="/servizi/restauro-audio/">Restauro e pulizia audio</a></li>
+<li><a href="/servizi/voice-over-e-doppiaggio/">Voice over e doppiaggio</a></li>
+<li><a href="/servizi/voci-ai/">Voci con l'intelligenza artificiale</a></li>
+<li><a href="/servizi/mix-audio-per-video/">Mix audio per video</a></li>
+<li><a href="/servizi/mix-surround-5-1-e-7-1/">Mix 5.1 e 7.1</a></li>
+<li><a href="/servizi/musica-originale-per-spot-e-video-aziendali/">Musica originale per spot e video aziendali</a></li>
+</ul>
+
 ## Con chi lavoro
 
 Lavoro a fianco di registi, produzioni video, agenzie di comunicazione e videomaker che hanno già il girato, o che stanno girando, e cercano un sound designer per la post-produzione audio.

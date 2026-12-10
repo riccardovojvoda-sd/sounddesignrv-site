@@ -1,0 +1,74 @@
+{
+ "titolo": "Audio per social e reel",
+ "indirizzo": "/servizi/audio-per-social",
+ "titolo_seo": "Audio per social, reel e video verticali | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design e mix per reel, video verticali e campagne social: suono che aggancia nei primi secondi, voce chiara anche dal telefono, volume giusto per ogni piattaforma.",
+ "sottotitolo": "Un video social si ascolta dal telefono, spesso a volume basso: il suono deve agganciare subito e la voce si deve capire dal primo secondo.",
+ "permalink": "/servizi/audio-per-social/",
+ "chiave": "servizio-audio-per-social",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Sound design breve",
+   "d": "Effetti a tempo con tagli, grafiche e testi, pensati per la durata di un reel."
+  },
+  {
+   "t": "Voce",
+   "d": "Pulizia e mix della voce, anche registrata col telefono. Voci AI dove hanno senso."
+  },
+  {
+   "t": "Musica",
+   "d": "Brani di libreria con la licenza adatta ai social, tagliati sulla durata."
+  },
+  {
+   "t": "Serie e versioni",
+   "d": "Un'identità sonora coerente su tutti i video di una campagna, con le versioni per ogni formato."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Connubia, Tavoli da vivere",
+   "ruolo": "Selezione ed editing musicale, sound design e mix stereo di una serie di reel.",
+   "slug": "connubia",
+   "url": ""
+  },
+  {
+   "nome": "Ponte 1948, Fast Food Series",
+   "ruolo": "Selezione musicale, sound design e mix stereo di tre spot.",
+   "slug": "ponte-1948-fast-food-series",
+   "url": ""
+  },
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "Voce AI, scelta musicale, montaggio del suono e mix per il web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Il mix in WAV 48 kHz 24 bit, con il volume allineato alle piattaforme.",
+  "Su richiesta, il video esportato con l'audio definitivo e le versioni per i diversi formati."
+ ],
+ "titoloPassi": "Come si lavora da remoto",
+ "passi": [
+  "Mi mandi i video, il brief e i canali di pubblicazione. Ti mando il preventivo per il singolo video o per la serie.",
+  "Ricevo i montati, anche in blocco.",
+  "Ti mando le versioni da commentare.",
+  "Consegno i file pronti da caricare."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "A che loudness consegni per Instagram e TikTok?",
+   "risposta": [
+    "Intorno a -14 LUFS. Nella guida qui sotto trovi il confronto tra le piattaforme."
+   ]
+  },
+  {
+   "domanda": "Lavori anche su video di pochi secondi?",
+   "risposta": [
+    "Sì, singoli o in serie: in un reel il suono lavora dal primo fotogramma."
+   ]
+  }
+ ]
+}
