@@ -47,6 +47,7 @@ module.exports = {
     "weldan": { genere: "corporate", ruoli: ["presa-diretta", "dialoghi"] },
     "sottopelle": { genere: "film", ruoli: ["presa-diretta", "dialoghi", "foley"] },
     "the-missing-head": { genere: "film", ruoli: ["dialoghi"] },
+    "tintoretto": { genere: "film", ruoli: ["dialoghi"] },
     "arcadia-earth": { genere: "film", ruoli: ["selezione", "voce"] },
     "cmp-real-people": { genere: "branded", ruoli: ["presa-diretta", "dialoghi"] },
     "murano-sottovuoto": { genere: "film", ruoli: ["composizione", "voce"] },
