@@ -58,6 +58,7 @@ module.exports = {
     "lainox-oracle": { genere: "branded", ruoli: [] },
     "la-petite-mort": { genere: "film", ruoli: [] },
     "remembering-the-fallen": { genere: "film", ruoli: [] },
+    "autarcie-tigers-ii": { genere: "film", ruoli: [] },
     "la-fille-de-baltimore": { genere: "film", ruoli: [] },
     "the-condition": { genere: "film", ruoli: [] },
     "valcucine-new-logica": { genere: "branded", ruoli: [] },
