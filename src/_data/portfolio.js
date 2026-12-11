@@ -59,6 +59,7 @@ module.exports = {
     "la-petite-mort": { genere: "film", ruoli: [] },
     "remembering-the-fallen": { genere: "film", ruoli: [] },
     "la-fille-de-baltimore": { genere: "film", ruoli: [] },
+    "the-condition": { genere: "film", ruoli: [] },
     "valcucine-new-logica": { genere: "branded", ruoli: [] },
     "dvo-sitland": { genere: "corporate", ruoli: [] },
     "federlegno-fla-plus": { genere: "corporate", ruoli: [] },
