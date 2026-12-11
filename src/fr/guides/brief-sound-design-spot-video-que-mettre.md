@@ -20,7 +20,7 @@ domande_faq:
   - d: "Quand faire intervenir la personne qui s'occupe du son dans un projet vidéo ?"
     r: "Quand le montage est verrouillé. Tant que le montage est en cours, on peut réfléchir à la direction et aux références, mais le travail dans la session audio commence quand le montage est figé. Si le montage change après, la session doit être réalignée (conform) et les heures nécessaires sont souvent facturées à part."
   - d: "Combien de tours de révision sont prévus pour le sound design ?"
-    r: "Deux ou trois tours sont la norme et le nombre se convient au début. Les retours les plus utiles sont écrits, par points, avec le timecode de chaque point et rassemblés par une seule personne qui réunit les commentaires de tous."
+    r: "Deux tours sont la norme et le nombre se convient au début. Les retours les plus utiles sont écrits, par points, avec le timecode de chaque point et rassemblés par une seule personne qui réunit les commentaires de tous."
   - d: "Combien de temps faut-il pour le sound design d'un spot ?"
     r: "Pour un spot ou une vidéo courte, il faut compter au moins une semaine complète, par exemple le matériel le lundi et la livraison le vendredi. Une intervention dans la journée est possible, mais l'urgence a un coût supplémentaire."
 ---
@@ -61,7 +61,7 @@ Si le montage change après la fin du sound design, la session doit être réali
 
 ## Révisions et retours
 
-Deux ou trois tours de révision sont la norme, et le nombre se convient au début. Les retours les plus utiles sont :
+Deux tours de révision sont la norme, et le nombre se convient au début. Les retours les plus utiles sont :
 
 - **écrits**, même quand on en a parlé de vive voix ;
 - **par points**, un par demande ;

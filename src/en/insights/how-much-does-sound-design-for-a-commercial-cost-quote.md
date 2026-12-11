@@ -22,7 +22,7 @@ domande_faq:
   - d: "Is the music licence included in the audio quote?"
     r: "For library music, searching and editing it to the versions is work, while the licence is a separate cost. It can be bought by whoever does the audio, who puts it on the invoice, or directly by the client, given the exact track and the type of licence."
   - d: "How many revisions are included in a sound design quote?"
-    r: "Usually three rounds, written into a clause, and an hourly rate beyond those. A change to the script after the voice has been approved counts as a round, while major changes to the edit after the audio has been delivered are new work, to be assessed separately."
+    r: "Usually two rounds, written into a clause, and an hourly rate beyond those. A change to the script after the voice has been approved counts as a round, while major changes to the edit after the audio has been delivered are new work, to be assessed separately."
 ---
 The cost of the audio for a commercial depends on what sits inside the word "audio": sometimes it is just a mix of a voice and music that already exist, sometimes it is casting and recording the voice, searching for the music, sound design, mixing and a series of versions for different channels. That is why a serious quote comes after a few details about the project, and the more complete they are, the more likely the first quote is also the final one.
 
@@ -70,7 +70,7 @@ The variable that most often changes a quote after it is first sent is the **num
 
 ## Revisions
 
-A number of included revision rounds, usually three, written into a clause, and an hourly rate beyond those. In practice they are rarely exceeded: the clause keeps requests concrete and brings the job to a close. Two points worth putting in writing: a change to the script after the voice has been approved counts as a revision round, and major changes to the edit after the audio has been delivered are new work, to be assessed separately.
+A number of included revision rounds, usually two, written into a clause, and an hourly rate beyond those. In practice they are rarely exceeded: the clause keeps requests concrete and brings the job to a close. Two points worth putting in writing: a change to the script after the voice has been approved counts as a revision round, and major changes to the edit after the audio has been delivered are new work, to be assessed separately.
 
 ## Deliverables
 

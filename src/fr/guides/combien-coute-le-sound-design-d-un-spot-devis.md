@@ -22,7 +22,7 @@ domande_faq:
   - d: "La licence de la musique est-elle incluse dans le devis audio ?"
     r: "Pour la musique de librairie, la recherche et le montage sur les versions sont du travail, tandis que la licence est un coût à part. Elle peut être achetée par la personne qui fait l'audio, qui la facture, ou directement par le client, sur indication précise du morceau et du type de licence."
   - d: "Combien de révisions sont incluses dans le devis de sound design ?"
-    r: "En général trois tours de révision, écrits dans une clause, et au-delà un tarif horaire. Une modification du texte après la validation de la voix compte comme un tour, tandis que les modifications importantes du montage après la livraison de l'audio sont un nouveau travail, à évaluer à part."
+    r: "En général deux tours de révision, écrits dans une clause, et au-delà un tarif horaire. Une modification du texte après la validation de la voix compte comme un tour, tandis que les modifications importantes du montage après la livraison de l'audio sont un nouveau travail, à évaluer à part."
 ---
 Le coût de l'audio d'un spot dépend de ce que recouvre le mot « audio » : parfois c'est seulement le mixage d'une voix et d'une musique déjà prêtes, parfois c'est le casting et l'enregistrement de la voix, la recherche de la musique, le sound design, le mixage et une série de versions pour différents canaux. C'est pourquoi un devis sérieux arrive après quelques informations sur le projet, et plus elles sont complètes, plus le premier devis a de chances d'être le définitif.
 
@@ -70,7 +70,7 @@ La variable qui change le plus souvent un devis après son premier envoi est le 
 
 ## Révisions
 
-Un nombre de tours de révision inclus, en général trois, écrit dans une clause, et au-delà un tarif horaire. Dans la pratique, on les dépasse rarement : la clause sert à garder des demandes concrètes et à clore le travail. Deux précisions utiles à mettre par écrit : une modification du texte après la validation de la voix compte comme un tour de révision, et les modifications importantes du montage après la livraison de l'audio sont un nouveau travail, à évaluer à part.
+Un nombre de tours de révision inclus, en général deux, écrit dans une clause, et au-delà un tarif horaire. Dans la pratique, on les dépasse rarement : la clause sert à garder des demandes concrètes et à clore le travail. Deux précisions utiles à mettre par écrit : une modification du texte après la validation de la voix compte comme un tour de révision, et les modifications importantes du montage après la livraison de l'audio sont un nouveau travail, à évaluer à part.
 
 ## Livraisons
 

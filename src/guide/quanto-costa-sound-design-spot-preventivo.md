@@ -22,7 +22,7 @@ domande_faq:
   - d: "La licenza della musica è inclusa nel preventivo audio?"
     r: "Per la musica di libreria la ricerca e il montaggio sulle versioni sono lavoro, mentre la licenza è un costo a parte. La può comprare chi fa l'audio, che la mette in fattura, oppure direttamente il cliente, su indicazione precisa del brano e del tipo di licenza."
   - d: "Quante revisioni sono incluse nel preventivo del sound design?"
-    r: "Di solito tre giri di revisione, scritti in una clausola, e oltre quelli una tariffa oraria. Una modifica al testo dopo l'approvazione della voce conta come un giro, mentre le modifiche importanti al montato dopo la consegna dell'audio sono un lavoro nuovo, da valutare a parte."
+    r: "Di solito due giri di revisione, scritti in una clausola, e oltre quelli una tariffa oraria. Una modifica al testo dopo l'approvazione della voce conta come un giro, mentre le modifiche importanti al montato dopo la consegna dell'audio sono un lavoro nuovo, da valutare a parte."
 ---
 Il costo dell'audio di uno spot dipende da cosa c'è dentro la voce "audio": a volte è solo un mix su voce e musica già pronte, a volte è casting e registrazione della voce, ricerca della musica, sound design, mix e una serie di versioni per canali diversi. Per questo un preventivo serio arriva dopo alcune informazioni sul progetto, e più sono complete, più il primo preventivo è anche quello definitivo.
 
@@ -70,7 +70,7 @@ La variabile che più spesso cambia un preventivo dopo il primo invio è il **nu
 
 ## Revisioni
 
-Un numero di giri di revisione inclusi, di solito tre, scritto in una clausola, e oltre quelli una tariffa oraria. Nella pratica si arriva raramente a superarli: la clausola serve a tenere le richieste concrete e a chiudere il lavoro. Due precisazioni utili da mettere per iscritto: una modifica al testo dopo l'approvazione della voce conta come un giro di revisione, e le modifiche importanti al montato dopo la consegna dell'audio sono un lavoro nuovo, da valutare a parte.
+Un numero di giri di revisione inclusi, di solito due, scritto in una clausola, e oltre quelli una tariffa oraria. Nella pratica si arriva raramente a superarli: la clausola serve a tenere le richieste concrete e a chiudere il lavoro. Due precisazioni utili da mettere per iscritto: una modifica al testo dopo l'approvazione della voce conta come un giro di revisione, e le modifiche importanti al montato dopo la consegna dell'audio sono un lavoro nuovo, da valutare a parte.
 
 ## Consegne
 

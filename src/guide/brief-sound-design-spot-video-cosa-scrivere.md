@@ -20,7 +20,7 @@ domande_faq:
   - d: "Quando coinvolgere chi fa l'audio in un progetto video?"
     r: "A montaggio chiuso. Con un montaggio ancora in lavorazione si può ragionare su direzione e riferimenti, ma il lavoro nella sessione audio parte quando il montaggio è fermo. Se il montaggio cambia dopo, la sessione va riallineata (conform) e le ore necessarie si contano spesso a parte."
   - d: "Quanti giri di revisione sono previsti per il sound design?"
-    r: "Due o tre giri sono la norma e il numero si concorda all'inizio. Il feedback più utile è scritto, per punti, con il minutaggio di ogni punto e raccolto da una sola persona che riunisce i commenti di tutti."
+    r: "Due giri sono la norma e il numero si concorda all'inizio. Il feedback più utile è scritto, per punti, con il minutaggio di ogni punto e raccolto da una sola persona che riunisce i commenti di tutti."
   - d: "Quanto tempo serve per il sound design di uno spot?"
     r: "Per uno spot o un video breve conviene considerare almeno una settimana piena, per esempio materiale il lunedì e consegna il venerdì. Un intervento in giornata si può fare, ma l'urgenza ha un costo in più."
 ---
@@ -61,7 +61,7 @@ Se il montaggio cambia dopo che il sound design è finito, la sessione va rialli
 
 ## Revisioni e feedback
 
-Due o tre giri di revisione sono la norma, e il numero si concorda all'inizio. Il feedback più utile è:
+Due giri di revisione sono la norma, e il numero si concorda all'inizio. Il feedback più utile è:
 
 - **scritto**, anche quando se ne è parlato a voce;
 - **per punti**, uno per richiesta;

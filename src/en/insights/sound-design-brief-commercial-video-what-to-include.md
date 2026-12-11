@@ -20,7 +20,7 @@ domande_faq:
   - d: "When should I bring the sound designer into a video project?"
     r: "At picture lock. While the edit is still in progress it is possible to think about direction and references, but work in the audio session begins once the edit is locked. If the edit changes afterwards, the session has to be conformed and the hours needed are often charged separately."
   - d: "How many revision rounds are there for sound design?"
-    r: "Two or three rounds are the norm, and the number is agreed at the start. The most useful feedback is written, itemized, with the timecode of each point, and collected by one person who gathers everyone's comments."
+    r: "Two rounds are the norm, and the number is agreed at the start. The most useful feedback is written, itemized, with the timecode of each point, and collected by one person who gathers everyone's comments."
   - d: "How long does sound design for a commercial take?"
     r: "For a commercial or a short video, plan on at least one full working week, for example material on Monday and delivery on Friday. A same-day job is possible, but urgency costs extra."
 ---
@@ -61,7 +61,7 @@ If the edit changes after the sound design is finished, the session has to be re
 
 ## Revisions and feedback
 
-Two or three rounds of revisions are the norm, and the number is agreed at the start. The most useful feedback is:
+Two rounds of revisions are the norm, and the number is agreed at the start. The most useful feedback is:
 
 - **written**, even when it has been discussed in person;
 - **itemized**, one point per request;
