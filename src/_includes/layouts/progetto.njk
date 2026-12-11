@@ -157,7 +157,7 @@ og_type: article
   "thumbnailUrl": sito.url + (("progetti/" + (video[0].immagine or immagine)) | imgUrlSync),
   "uploadDate": (video[0].pubblicato or page.date) | dataOraIso,
   "duration": ("PT" + video[0].durata + "S") if video[0].durata else undefined,
-  "embedUrl": ("https://www.youtube-nocookie.com/embed/" + video[0].youtube) if video[0].youtube else undefined,
+  "embedUrl": ("https://www.youtube-nocookie.com/embed/" + video[0].youtube) if video[0].youtube else (("https://player.vimeo.com/video/" + video[0].vimeo) if video[0].vimeo else undefined),
   "contentUrl": ("https://www.youtube.com/watch?v=" + video[0].youtube) if video[0].youtube else video[0].mp4,
   "genre": categoria,
   "inLanguage": l,

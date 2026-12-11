@@ -3,19 +3,21 @@
 {%- if v.immagine %}{% set posterPath = "progetti/" + v.immagine %}{% else %}{% set posterPath = poster %}{% endif -%}
 {%- set caricamento = "eager" if eager else "lazy" -%}
 {%- set tv = testi[lang or "it"].video -%}
-{%- if v.youtube -%}
+{%- if v.youtube or v.vimeo -%}
 {#- formato della scheda (24/11/2026): "verticale" (reel 9:16) o "4:3"; il riquadro prende la forma del video, così YouTube non mette bande nere -#}
-<div class="video{% if formato == 'verticale' %} video-verticale{% elif formato == '4:3' %} video-43{% endif %}" data-yt="{{ v.youtube }}" data-titolo="{{ v.titolo }}">
+<div class="video{% if formato == 'verticale' %} video-verticale{% elif formato == '4:3' %} video-43{% endif %}" {% if v.youtube %}data-yt="{{ v.youtube }}"{% else %}data-vimeo="{{ v.vimeo }}"{% endif %} data-titolo="{{ v.titolo }}">
   {% img posterPath, tv.anteprima + ": " + v.titolo, "(min-width: 60em) 55vw, 100vw", caricamento, "video-poster" %}
   <button class="video-play" type="button" aria-label="{{ tv.ascolta }}: {{ v.titolo }}">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
     <span>{{ tv.ascolta }}</span>
   </button>
   {%- if v.durata %}<span class="video-durata" aria-label="{{ tv.durata }} {{ v.durata | tempo }}">{{ v.durata | tempo }}</span>{% endif %}
-  <noscript><a href="https://www.youtube.com/watch?v={{ v.youtube }}">{{ tv.suYoutube }}: {{ v.titolo }}</a></noscript>
+  {% if v.youtube %}<noscript><a href="https://www.youtube.com/watch?v={{ v.youtube }}">{{ tv.suYoutube }}: {{ v.titolo }}</a></noscript>{% endif %}
 </div>
 {%- elif v.mp4 -%}
 <div class="video video-file">
   <video controls preload="none" playsinline poster="{% imgUrl posterPath, 1280 %}" src="{{ v.mp4 }}" title="{{ v.titolo }}"></video>
 </div>
+{%- else -%}
+<div class="video video-foto">{% img posterPath, v.titolo, "(min-width: 60em) 55vw, 100vw", caricamento, "video-poster" %}</div>
 {%- endif -%}

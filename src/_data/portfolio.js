@@ -56,6 +56,9 @@ module.exports = {
     "fca-heritage": { genere: "branded", anche: "film", // anche = secondo genere, compare in tutti e due i filtri
       ruoli: ["presa-diretta", "composizione"] },
     "lainox-oracle": { genere: "branded", ruoli: [] },
+    "la-petite-mort": { genere: "film", ruoli: [] },
+    "remembering-the-fallen": { genere: "film", ruoli: [] },
+    "la-fille-de-baltimore": { genere: "film", ruoli: [] },
     "valcucine-new-logica": { genere: "branded", ruoli: [] },
     "dvo-sitland": { genere: "corporate", ruoli: [] },
     "federlegno-fla-plus": { genere: "corporate", ruoli: [] },

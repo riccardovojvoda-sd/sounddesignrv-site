@@ -64,6 +64,22 @@
     if (box && !box.classList.contains("video-attivo")) { e.preventDefault(); avvia(box); }
   });
 
+  // Vimeo (dominio senza tracciamento, dnt=1): l'iframe si carica solo al clic
+  document.addEventListener("click", function (e) {
+    var box = e.target.closest && e.target.closest(".video[data-vimeo]");
+    if (!box || box.classList.contains("video-attivo")) return;
+    e.preventDefault();
+    var f = document.createElement("iframe");
+    f.src = "https://player.vimeo.com/video/" + box.getAttribute("data-vimeo") + "?autoplay=1&dnt=1";
+    f.title = box.getAttribute("data-titolo") || "Video";
+    f.allow = "autoplay; fullscreen; picture-in-picture";
+    f.setAttribute("allowfullscreen", "");
+    box.innerHTML = "";
+    box.appendChild(f);
+    box.classList.add("video-attivo");
+    if (window.tracciaEvento) window.tracciaEvento("video_avvio", { video: f.title });
+  });
+
   // Capitoli dello showreel: al clic si parte da quel punto (o si salta, se il video e' gia' in corso)
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("[data-capitolo]");
