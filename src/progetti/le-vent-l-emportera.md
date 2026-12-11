@@ -1,4 +1,5 @@
 ---
+soloServizi: true
 ordine: 99
 brand: LE VENT L'EMPORTERA
 titolo: Cortometraggio
@@ -6,7 +7,7 @@ frase: "Un cortometraggio di Céline Tejero."
 crediti: "Cortometraggio, 2014 | Regia: Céline Tejero | Produzione: Aiata Films"
 categoria: Cortometraggio
 ruolo: "Sound editing, sound design e mix."
-tema: jet
+tema: apricot
 immagine: le-vent-l-emportera.jpg
 video:
   - immagine: le-vent-l-emportera.jpg

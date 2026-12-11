@@ -7,7 +7,7 @@ frase: "Un veterano francese ricorda un giorno della sua vita."
 crediti: "Cortometraggio | Produzione: IMT Creative"
 categoria: Cortometraggio
 ruolo: "Sound editing."
-tema: jet
+tema: verdigris
 immagine: remembering-the-fallen.jpg
 video:
   - vimeo: "867689739"

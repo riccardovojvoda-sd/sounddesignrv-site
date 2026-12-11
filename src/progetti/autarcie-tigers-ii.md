@@ -7,7 +7,7 @@ frase: "Otto pescatori, sei giorni a settimana, giorno e notte in mare."
 crediti: "Documentario, 2014 | Regia: Naïmé Perrette"
 categoria: Documentario
 ruolo: "Sound editing."
-tema: jet
+tema: verdigris
 immagine: autarcie-tigers-ii.jpg
 video:
   - vimeo: "83390927"

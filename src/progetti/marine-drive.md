@@ -1,4 +1,5 @@
 ---
+soloServizi: true
 ordine: 99
 brand: MARINE DRIVE
 titolo: Documentario
@@ -6,7 +7,7 @@ frase: "Una famiglia tradizionale indiana a Mumbai."
 crediti: "Documentario, 2014 | Regia: Krishna Bagadiya"
 categoria: Documentario
 ruolo: "Sound editing e mix."
-tema: jet
+tema: verdigris
 immagine: marine-drive.jpg
 video:
   - vimeo: "45010876"

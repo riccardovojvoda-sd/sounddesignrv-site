@@ -7,7 +7,7 @@ frase: "Un viaggio surreale nella testa di Chantal."
 crediti: "Cortometraggio | Regia: Mavi Phillips | Produzione: Orgone Productions"
 categoria: Cortometraggio
 ruolo: "Montaggio del suono e mix."
-tema: jet
+tema: apricot
 immagine: la-petite-mort.jpg
 video:
   - vimeo: "40147910"

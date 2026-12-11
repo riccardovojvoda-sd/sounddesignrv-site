@@ -7,7 +7,7 @@ frase: "Una notte a Isla Vista, tra errori e identità sbagliate."
 crediti: "Cortometraggio, 2012 | Regia: René Caballero | Produzione: Greg Minihan | Produzione associata: René Caballero, Edoardo Vojvoda | Montaggio: Edoardo Vojvoda"
 categoria: Cortometraggio
 ruolo: "Montaggio del suono e mix."
-tema: jet
+tema: snow
 immagine: the-condition.jpg
 video:
   - youtube: xUx8FLP5DCs
