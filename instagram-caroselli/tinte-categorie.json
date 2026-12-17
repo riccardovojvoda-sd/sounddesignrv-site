@@ -128,6 +128,7 @@
     "preventivo-sound-design-spot": "S21",
     "presa-diretta-fiction": "S15",
     "sound-logo-pmi": "S14",
-    "rumore-denoise": "S19"
+    "rumore-denoise": "S19",
+    "timecode-ciak-sincrono": "S25"
   }
 }
