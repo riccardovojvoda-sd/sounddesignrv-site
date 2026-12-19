@@ -3,6 +3,8 @@ titolo: "How to enter metadata on the Zaxcom Maxx"
 titolo_seo: "How to enter metadata on the Zaxcom Maxx | Riccardo Vojvoda"
 descrizione_seo: "Steps to write scene, take and notes on the Zaxcom Maxx, use preset notes and put scene and take in the file name."
 date: 2027-01-12
+copertina: registratore-zaxcom-maxx.jpg
+copertinaAlt: "Zaxcom Maxx recorder in a sound bag, with its screen and knobs, next to a Zaxcom QRX100 receiver"
 chiave: articolo-s60-maxx
 scheda_di: articolo-s60
 categoria: Presa diretta

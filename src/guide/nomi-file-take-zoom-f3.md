@@ -3,6 +3,9 @@ titolo: "Come organizzare le take su Zoom F3"
 titolo_seo: "Come organizzare le take su Zoom F3 | Riccardo Vojvoda"
 descrizione_seo: "Come impostare nome del file e numero di take sullo Zoom F3, e cosa scrivere nel bollettino sonoro."
 date: 2027-01-12
+copertina: registratore-zoom-f3.jpg
+copertinaAlt: "Registratore Zoom F3 su fondo chiaro"
+copertinaCredito: "Foto di Ashley Pomeroy, Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), ritagliata e con contrasto regolato"
 chiave: articolo-s60-f3
 scheda_di: articolo-s60
 categoria: Presa diretta

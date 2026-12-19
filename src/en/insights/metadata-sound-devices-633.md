@@ -3,6 +3,8 @@ titolo: "How to enter metadata on the Sound Devices 633"
 titolo_seo: "How to enter metadata on the Sound Devices 633 | Riccardo Vojvoda"
 descrizione_seo: "Steps to write scene, take, notes and track names on the Sound Devices 633: Take List, scene increment, ready-made phrases and USB keyboard."
 date: 2027-01-12
+copertina: registratore-sound-devices-633.jpg
+copertinaAlt: "Sound Devices 633 mixer and recorder resting on a sound bag"
 chiave: articolo-s60-633
 scheda_di: articolo-s60
 categoria: Presa diretta

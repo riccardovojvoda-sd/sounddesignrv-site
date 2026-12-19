@@ -3,6 +3,8 @@ titolo: "Comment saisir les métadonnées sur Sound Devices 633"
 titolo_seo: "Comment saisir les métadonnées sur Sound Devices 633 | Riccardo Vojvoda"
 descrizione_seo: "Étapes pour écrire scène, prise, notes et noms des pistes sur le Sound Devices 633 : Take List, avance de la scène, phrases prêtes et clavier USB."
 date: 2027-01-12
+copertina: registratore-sound-devices-633.jpg
+copertinaAlt: "Enregistreur et mixeur Sound Devices 633 posé sur un sac son"
 chiave: articolo-s60-633
 scheda_di: articolo-s60
 categoria: Presa diretta

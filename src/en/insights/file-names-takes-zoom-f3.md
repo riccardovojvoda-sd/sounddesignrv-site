@@ -3,6 +3,9 @@ titolo: "How to organize takes on the Zoom F3"
 titolo_seo: "How to organize takes on the Zoom F3 | Riccardo Vojvoda"
 descrizione_seo: "How to set the file name and take number on the Zoom F3, and what to write in the sound report instead."
 date: 2027-01-12
+copertina: registratore-zoom-f3.jpg
+copertinaAlt: "Zoom F3 recorder on a light background"
+copertinaCredito: "Photo by Ashley Pomeroy, Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped and contrast adjusted"
 chiave: articolo-s60-f3
 scheda_di: articolo-s60
 categoria: Presa diretta

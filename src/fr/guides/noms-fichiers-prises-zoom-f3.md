@@ -3,6 +3,9 @@ titolo: "Comment organiser les prises sur Zoom F3"
 titolo_seo: "Comment organiser les prises sur Zoom F3 | Riccardo Vojvoda"
 descrizione_seo: "Comment régler le nom du fichier et le numéro de prise sur le Zoom F3, et quoi écrire dans le rapport son."
 date: 2027-01-12
+copertina: registratore-zoom-f3.jpg
+copertinaAlt: "Enregistreur Zoom F3 sur fond clair"
+copertinaCredito: "Photo de Ashley Pomeroy, Wikimedia Commons, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recadrée et contraste ajusté"
 chiave: articolo-s60-f3
 scheda_di: articolo-s60
 categoria: Presa diretta

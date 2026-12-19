@@ -3,6 +3,9 @@ titolo: "How to enter metadata on the Zoom F6"
 titolo_seo: "How to enter metadata on the Zoom F6 | Riccardo Vojvoda"
 descrizione_seo: "Steps to write scene, take, notes and track names on the Zoom F6: REC menu, take editing and shortcuts."
 date: 2027-01-12
+copertina: registratore-zoom-f6.jpg
+copertinaAlt: "Zoom F6 recorder in its bag, worn at the waist"
+copertinaCredito: "Photo by HerrOlli, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped and contrast adjusted"
 chiave: articolo-s60-f6
 scheda_di: articolo-s60
 categoria: Presa diretta

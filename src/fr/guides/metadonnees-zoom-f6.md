@@ -3,6 +3,9 @@ titolo: "Comment saisir les métadonnées sur Zoom F6"
 titolo_seo: "Comment saisir les métadonnées sur Zoom F6 | Riccardo Vojvoda"
 descrizione_seo: "Étapes pour écrire scène, prise, notes et noms des pistes sur le Zoom F6 : menu REC, modification des prises et raccourcis."
 date: 2027-01-12
+copertina: registratore-zoom-f6.jpg
+copertinaAlt: "Enregistreur Zoom F6 dans son sac, porté à la ceinture"
+copertinaCredito: "Photo de HerrOlli, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recadrée et contraste ajusté"
 chiave: articolo-s60-f6
 scheda_di: articolo-s60
 categoria: Presa diretta

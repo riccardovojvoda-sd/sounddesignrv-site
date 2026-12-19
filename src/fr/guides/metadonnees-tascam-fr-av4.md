@@ -3,6 +3,8 @@ titolo: "Comment saisir les métadonnées sur Tascam FR-AV4"
 titolo_seo: "Comment saisir les métadonnées sur Tascam FR-AV4 | Riccardo Vojvoda"
 descrizione_seo: "Étapes pour écrire projet, scène, prise, notes et noms des pistes sur le Tascam FR-AV4 depuis l'application TASCAM RECORDER CONNECT, et ce qui se passe sans elle."
 date: 2027-01-12
+copertina: registratore-tascam-fr-av4.jpg
+copertinaAlt: "Enregistreur Tascam FR-AV4 tenu en main au-dessus d'un sac avec casque et câbles"
 chiave: articolo-s60-frav4
 scheda_di: articolo-s60
 categoria: Presa diretta

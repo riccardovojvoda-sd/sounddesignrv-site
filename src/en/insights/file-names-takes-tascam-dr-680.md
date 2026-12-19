@@ -3,6 +3,8 @@ titolo: "How to organize takes on the Tascam DR-680 and DR-680MKII"
 titolo_seo: "How to organize takes on the Tascam DR-680 and DR-680MKII | Riccardo Vojvoda"
 descrizione_seo: "How to prepare and recall the three user names for takes on the Tascam DR-680 and DR-680MKII, and reset the number on scene change."
 date: 2027-01-12
+copertina: registratore-tascam-dr-680.jpg
+copertinaAlt: "Tascam DR-680 recorder on a wooden table while the power supply is being plugged in"
 chiave: articolo-s60-dr680
 scheda_di: articolo-s60
 categoria: Presa diretta

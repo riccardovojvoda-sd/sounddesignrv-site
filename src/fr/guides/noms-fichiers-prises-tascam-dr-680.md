@@ -3,6 +3,8 @@ titolo: "Comment organiser les prises sur Tascam DR-680 et DR-680MKII"
 titolo_seo: "Comment organiser les prises sur Tascam DR-680 et DR-680MKII | Riccardo Vojvoda"
 descrizione_seo: "Comment préparer et rappeler les trois noms de prises sur les Tascam DR-680 et DR-680MKII, et remettre le numéro à zéro au changement de scène."
 date: 2027-01-12
+copertina: registratore-tascam-dr-680.jpg
+copertinaAlt: "Enregistreur Tascam DR-680 sur une table en bois pendant le branchement de l'alimentation"
 chiave: articolo-s60-dr680
 scheda_di: articolo-s60
 categoria: Presa diretta

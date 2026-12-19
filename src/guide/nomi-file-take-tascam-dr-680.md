@@ -3,6 +3,8 @@ titolo: "Come organizzare le take su Tascam DR-680 e DR-680MKII"
 titolo_seo: "Come organizzare le take su Tascam DR-680 e DR-680MKII | Riccardo Vojvoda"
 descrizione_seo: "Come preparare e richiamare i tre nomi delle take sui Tascam DR-680 e DR-680MKII, e azzerare il numero a cambio scena."
 date: 2027-01-12
+copertina: registratore-tascam-dr-680.jpg
+copertinaAlt: "Registratore Tascam DR-680 su un tavolo di legno mentre viene collegato l'alimentatore"
 chiave: articolo-s60-dr680
 scheda_di: articolo-s60
 categoria: Presa diretta

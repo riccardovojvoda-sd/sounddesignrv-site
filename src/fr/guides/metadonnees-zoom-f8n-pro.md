@@ -3,6 +3,8 @@ titolo: "Comment saisir les métadonnées sur Zoom F8n Pro"
 titolo_seo: "Comment saisir les métadonnées sur Zoom F8n Pro | Riccardo Vojvoda"
 descrizione_seo: "Étapes pour écrire scène, prise, notes et noms des pistes sur le Zoom F8n Pro, avec les raccourcis de l'écran principal."
 date: 2027-01-12
+copertina: registratore-zoom-f8n-pro.jpg
+copertinaAlt: "Enregistreur Zoom F8n Pro tenu en main pendant le branchement des câbles XLR"
 chiave: articolo-s60-f8n
 scheda_di: articolo-s60
 categoria: Presa diretta

@@ -3,6 +3,8 @@ titolo: "Comment saisir les métadonnées sur Zaxcom Maxx"
 titolo_seo: "Comment saisir les métadonnées sur Zaxcom Maxx | Riccardo Vojvoda"
 descrizione_seo: "Étapes pour écrire scène, prise et notes sur le Zaxcom Maxx, utiliser des notes prêtes et mettre la scène et la prise dans le nom du fichier."
 date: 2027-01-12
+copertina: registratore-zaxcom-maxx.jpg
+copertinaAlt: "Enregistreur Zaxcom Maxx dans un sac son, avec son écran et ses molettes, à côté d'un récepteur Zaxcom QRX100"
 chiave: articolo-s60-maxx
 scheda_di: articolo-s60
 categoria: Presa diretta

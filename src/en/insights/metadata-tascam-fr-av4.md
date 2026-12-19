@@ -3,6 +3,8 @@ titolo: "How to enter metadata on the Tascam FR-AV4"
 titolo_seo: "How to enter metadata on the Tascam FR-AV4 | Riccardo Vojvoda"
 descrizione_seo: "Steps to write project, scene, take, notes and track names on the Tascam FR-AV4 from the TASCAM RECORDER CONNECT app, and what happens without the app."
 date: 2027-01-12
+copertina: registratore-tascam-fr-av4.jpg
+copertinaAlt: "Tascam FR-AV4 recorder held in one hand above a bag with headphones and cables"
 chiave: articolo-s60-frav4
 scheda_di: articolo-s60
 categoria: Presa diretta

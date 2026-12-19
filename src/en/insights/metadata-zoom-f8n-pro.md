@@ -3,6 +3,8 @@ titolo: "How to enter metadata on the Zoom F8n Pro"
 titolo_seo: "How to enter metadata on the Zoom F8n Pro | Riccardo Vojvoda"
 descrizione_seo: "Steps to write scene, take, notes and track names on the Zoom F8n Pro, with the shortcuts from the main screen."
 date: 2027-01-12
+copertina: registratore-zoom-f8n-pro.jpg
+copertinaAlt: "Zoom F8n Pro recorder held in one hand while XLR cables are being connected"
 chiave: articolo-s60-f8n
 scheda_di: articolo-s60
 categoria: Presa diretta

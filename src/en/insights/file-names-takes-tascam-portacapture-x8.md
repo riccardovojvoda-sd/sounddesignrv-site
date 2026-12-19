@@ -3,6 +3,8 @@ titolo: "How to organize takes on the Tascam Portacapture X8"
 titolo_seo: "How to organize takes on the Tascam Portacapture X8 | Riccardo Vojvoda"
 descrizione_seo: "How to customize the file name and numbering on the Tascam Portacapture X8 to find scenes and takes again."
 date: 2027-01-12
+copertina: registratore-tascam-portacapture-x8.jpg
+copertinaAlt: "Tascam Portacapture X8 recorder on a stand, with four XLR cables connected and levels on the screen"
 chiave: articolo-s60-x8
 scheda_di: articolo-s60
 categoria: Presa diretta

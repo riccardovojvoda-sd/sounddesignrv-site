@@ -3,6 +3,8 @@ titolo: "Come inserire i metadata su Zaxcom Maxx"
 titolo_seo: "Come inserire i metadata su Zaxcom Maxx | Riccardo Vojvoda"
 descrizione_seo: "Passaggi per scrivere scena, take e note sullo Zaxcom Maxx, usare le note pronte e mettere scena e take nel nome del file."
 date: 2027-01-12
+copertina: registratore-zaxcom-maxx.jpg
+copertinaAlt: "Registratore Zaxcom Maxx in borsa, con schermo e manopole, accanto a un ricevitore Zaxcom QRX100"
 chiave: articolo-s60-maxx
 scheda_di: articolo-s60
 categoria: Presa diretta
