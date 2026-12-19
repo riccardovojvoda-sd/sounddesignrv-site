@@ -4,9 +4,9 @@ parola_evidenziata: "Metadata on portable recorders"
 titolo_seo: "Metadata on portable recorders: scene, take and notes | Riccardo Vojvoda"
 descrizione_seo: "How to write scene, take, notes and track names on the portable recorders most used on set: steps for Sound Devices, Zoom, Tascam and Zaxcom."
 date: 2027-01-12
-copertina: registratore-sound-devices-mixpre-3.jpg
-copertinaAlt: "Sound Devices MixPre-3 portable recorder seen from the front, with lit knobs and REC button"
-copertinaCredito: "Photo by Jenkuh, Wikimedia Commons, CC0"
+copertina: registratori-portatili-mixpre-3-zoom-f3-tascam-dr-70d.jpg
+copertinaAlt: "Three portable recorders side by side: Sound Devices MixPre-3, Zoom F3 and Tascam DR-70D"
+copertinaCredito: "Photos by Jenkuh (CC0), Ashley Pomeroy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Erkaha ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), Wikimedia Commons, cropped and contrast adjusted"
 chiave: articolo-s60
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]

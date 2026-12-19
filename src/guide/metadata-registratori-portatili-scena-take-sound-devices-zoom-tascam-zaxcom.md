@@ -4,9 +4,9 @@ parola_evidenziata: "Metadata sui registratori portatili"
 titolo_seo: "Metadata sui registratori portatili: scena, take e note | Riccardo Vojvoda"
 descrizione_seo: "Come scrivere scena, take, note e nomi delle tracce nei registratori portatili più usati sul set: passaggi per Sound Devices, Zoom, Tascam e Zaxcom."
 date: 2027-01-12
-copertina: registratore-sound-devices-mixpre-3.jpg
-copertinaAlt: "Registratore portatile Sound Devices MixPre-3 visto di fronte, con le manopole e il tasto REC illuminati"
-copertinaCredito: "Foto di Jenkuh, Wikimedia Commons, CC0"
+copertina: registratori-portatili-mixpre-3-zoom-f3-tascam-dr-70d.jpg
+copertinaAlt: "Tre registratori portatili affiancati: Sound Devices MixPre-3, Zoom F3 e Tascam DR-70D"
+copertinaCredito: "Foto di Jenkuh (CC0), Ashley Pomeroy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Erkaha ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), Wikimedia Commons, ritagliate e con contrasto regolato"
 chiave: articolo-s60
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]

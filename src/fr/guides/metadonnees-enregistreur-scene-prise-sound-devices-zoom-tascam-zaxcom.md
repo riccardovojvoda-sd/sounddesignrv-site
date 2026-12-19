@@ -4,9 +4,9 @@ parola_evidenziata: "Métadonnées sur les enregistreurs portables"
 titolo_seo: "Métadonnées sur les enregistreurs portables : scène, prise et notes | Riccardo Vojvoda"
 descrizione_seo: "Comment écrire scène, prise, notes et noms des pistes sur les enregistreurs portables les plus utilisés en tournage : étapes pour Sound Devices, Zoom, Tascam et Zaxcom."
 date: 2027-01-12
-copertina: registratore-sound-devices-mixpre-3.jpg
-copertinaAlt: "Enregistreur portable Sound Devices MixPre-3 vu de face, avec les boutons et la touche REC éclairés"
-copertinaCredito: "Photo de Jenkuh, Wikimedia Commons, CC0"
+copertina: registratori-portatili-mixpre-3-zoom-f3-tascam-dr-70d.jpg
+copertinaAlt: "Trois enregistreurs portables côte à côte : Sound Devices MixPre-3, Zoom F3 et Tascam DR-70D"
+copertinaCredito: "Photos de Jenkuh (CC0), Ashley Pomeroy ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Erkaha ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), Wikimedia Commons, recadrées et contraste ajusté"
 chiave: articolo-s60
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]
