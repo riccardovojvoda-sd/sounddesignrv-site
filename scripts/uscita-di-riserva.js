@@ -34,7 +34,7 @@ function leggi(file) {
   const campo = (k) => (m[1].match(new RegExp(`^${k}:\\s*(.*)$`, "m")) || [])[1];
   const pulisci = (v) => (v || "").trim().replace(/^["']|["']$/g, "");
   return { file, testo, data: pulisci(campo("date")), bozza: pulisci(campo("bozza")) === "true",
-           chiave: pulisci(campo("chiave")), indice: pulisci(campo("indice")) === "true" };
+           chiave: pulisci(campo("chiave")), scheda: pulisci(campo("scheda_di")), indice: pulisci(campo("indice")) === "true" };
 }
 
 const articoli = cartelle.flatMap((c) => fs.readdirSync(c)
@@ -42,7 +42,7 @@ const articoli = cartelle.flatMap((c) => fs.readdirSync(c)
   .map((f) => leggi(path.join(c, f)))
   .filter((a) => a && a.data && !a.indice));
 // la prima cartella è quella italiana: decide cosa è pronto; le altre seguono per `chiave`
-const italiani = articoli.filter((a) => a.file.startsWith(cartelle[0] + path.sep));
+const italiani = articoli.filter((a) => !a.scheda && a.file.startsWith(cartelle[0] + path.sep));
 const pronti = italiani.filter((a) => !a.bozza);
 const giorno = (a) => a.data.slice(0, 10);
 
@@ -58,7 +58,7 @@ if (!futuri.length) {
 }
 
 const scelto = futuri[0];
-const gruppo = scelto.chiave ? articoli.filter((a) => a.chiave === scelto.chiave) : [scelto];
+const gruppo = scelto.chiave ? articoli.filter((a) => a.chiave === scelto.chiave || a.scheda === scelto.chiave) : [scelto];
 const vecchia = giorno(scelto);
 for (const a of gruppo) {
   const nuova = a.data.includes("T") ? `${oggi}T${ora}:00Z` : oggi;
