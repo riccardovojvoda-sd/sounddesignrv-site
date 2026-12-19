@@ -3,7 +3,7 @@ titolo: "AI-generated music in a commercial: legal risks and what to check befor
 parola_evidenziata: "AI-generated music"
 titolo_seo: "AI-generated music in a commercial: legal risks and checks before airing | Riccardo Vojvoda"
 descrizione_seo: "Can a track made with Suno or similar services go into a commercial? Terms of use, authorship and SIAE registration, similarity to existing songs, the AI Act and the five checks to make before airing."
-date: 2027-01-12
+date: 2027-01-26
 copertina: musica-ai-spot-televisore-onda.jpg
 copertinaAlt: "A television showing static in a dark room lit in red, between two studio speakers, with a glowing waveform breaking into pixels above the screen"
 copertinaCredito: "AI-generated image (FLUX.2)"

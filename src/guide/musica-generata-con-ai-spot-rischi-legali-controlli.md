@@ -3,7 +3,7 @@ titolo: "Musica generata con l'AI in uno spot: rischi legali e cosa controllare 
 parola_evidenziata: "Musica generata con l'AI"
 titolo_seo: "Musica generata con l'AI in uno spot: rischi legali e controlli prima della messa in onda | Riccardo Vojvoda"
 descrizione_seo: "Un brano fatto con Suno o simili può finire in uno spot? Condizioni d'uso, autore e deposito SIAE, somiglianze con brani esistenti, AI Act e i cinque controlli da fare prima della messa in onda."
-date: 2027-01-12
+date: 2027-01-26
 copertina: musica-ai-spot-televisore-onda.jpg
 copertinaAlt: "Un televisore con lo schermo a neve in una stanza buia illuminata di rosso, tra due casse da studio, con una forma d'onda luminosa che si scompone in pixel sopra lo schermo"
 copertinaCredito: "Immagine generata con l'AI (FLUX.2)"

@@ -3,7 +3,7 @@ titolo: "Musique générée par IA dans une pub : risques juridiques et contrôl
 parola_evidenziata: "Musique générée par IA"
 titolo_seo: "Musique générée par IA dans une pub : risques juridiques et contrôles avant la diffusion | Riccardo Vojvoda"
 descrizione_seo: "Un morceau fait avec Suno ou un service similaire peut-il passer dans une pub ? Conditions d'utilisation, auteur et dépôt SIAE, ressemblances avec des morceaux existants, AI Act et les cinq contrôles avant la diffusion."
-date: 2027-01-12
+date: 2027-01-26
 copertina: musica-ai-spot-televisore-onda.jpg
 copertinaAlt: "Un téléviseur affichant de la neige dans une pièce sombre éclairée de rouge, entre deux enceintes de studio, avec une forme d'onde lumineuse qui se décompose en pixels au-dessus de l'écran"
 copertinaCredito: "Image générée par IA (FLUX.2)"
