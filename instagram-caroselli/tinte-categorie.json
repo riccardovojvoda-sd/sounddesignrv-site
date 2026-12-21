@@ -77,7 +77,8 @@
       "S28",
       "S31",
       "S32",
-      "S42"
+      "S42",
+      "S55"
     ],
     "voce": [
       "S06",
@@ -129,6 +130,7 @@
     "presa-diretta-fiction": "S15",
     "sound-logo-pmi": "S14",
     "rumore-denoise": "S19",
-    "timecode-ciak-sincrono": "S25"
+    "timecode-ciak-sincrono": "S25",
+    "licenza-brano-famoso": "S55"
   }
 }
