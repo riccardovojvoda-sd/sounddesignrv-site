@@ -18,9 +18,9 @@ domande_faq:
   - d: "How do I see the original audio file name after syncing in Resolve?"
     r: "In the Media Pool in list view, in the Synced Audio column. On the timeline, turn on View > Show File Names and View > Overlay Synced Audio File Names. In the AAF from the Pro Tools preset, the audio files take the name of the synced file."
   - d: "Is Merge Clips or Synchronize better in Premiere Pro?"
-    r: "Merge Clips syncs by In Point, Out Point, Timecode or Clip Marker, and the merged clip takes the name of the video clip. For the waveform, use Clip > Synchronize in the sequence, with the Audio option: every audio clip remains the recorder file with its own name."
+    r: "Synchronize. Put video and audio in a sequence and choose Clip > Synchronize, using timecode, markers or the waveform: every audio clip remains the recorder file with its own name. Merge Clips creates a clip that takes the name of the video clip, and Premiere does not export merged clips to AAF."
   - d: "Does Final Cut Pro keep the recorder's microphone names?"
-    r: "Yes, if \"Assign iXML track names if available\" is on under Settings, Import: the channel names written by the recorder become subroles. Sync with Clip > Synchronize Clips, and get the AAF with X2Pro."
+    r: "Yes, if \"Assign iXML track names if available\" is on under Settings, Import: the channel names written by the recorder become subroles. Sync with Clip > Synchronize Clips, and get the AAF with X2Pro5."
   - d: "How do you sync production sound in Avid Media Composer?"
     r: "Select the video and audio clips in the bin and choose Clip > AutoSync, with Source Timecode, Inpoints or Waveform Analysis. The subclip gets the .sync.1 extension, and the Source File column shows the original name of the audio file."
 ---
@@ -28,7 +28,7 @@ The production sound recorder writes one file per take, often a poly WAV with on
 
 <div class="riquadro">
 
-**The short answer.** In all four programs you sync with whichever method is most convenient among timecode, slate and waveform, and you set one mono channel per microphone. DaVinci Resolve uses Auto Sync Audio, Premiere Pro Merge Clips or Synchronize, Final Cut Pro Synchronize Clips, Avid Media Composer AutoSync. Before the final AAF, a test on 2 or 3 clips shows whether the audio clips still carry the name of the recorder file.
+**The short answer.** In all four programs you sync with whichever method is most convenient among timecode, slate and waveform, and you set one mono channel per microphone. DaVinci Resolve uses Auto Sync Audio, Premiere Pro Synchronize, Final Cut Pro Synchronize Clips, Avid Media Composer AutoSync. Before the final AAF, a test on 2 or 3 clips shows whether the audio clips still carry the name of the recorder file.
 
 </div>
 
@@ -61,10 +61,10 @@ In an AAF exported with the Pro Tools preset on the Deliver page, the audio file
 ## Premiere Pro
 
 1. In the Project panel, right-click the poly WAV, Modify > Audio Channels: Mono format, one clip per channel.
-2. With timecode or a marked slate: select video and audio in the Project panel and choose Clip > Merge Clips. The sync point can be In Point, Out Point, Timecode or Clip Marker; Remove Audio from AV Clip removes the camera audio. The merged clip takes the name of the video clip and cannot be resynced.
-3. With the waveform: Merge Clips does not use it. Put video and audio in a sequence, select them, choose Clip > Synchronize with the Audio option, then Clip > Link to keep them together.
+2. Put video and audio in a sequence, select them and choose Clip > Synchronize: by timecode, by a clip marker on the slate or by waveform (Audio). Then Clip > Link to keep them together.
+3. Avoid Merge Clips, in the Project panel, if you need an AAF later: the merged clip takes the name of the video clip, and Adobe does not support merged clips in AAF export.
 
-With Synchronize, every audio clip in the sequence remains the recorder file, with its own name. Merged clips must be flattened before export (see the AAF guide below).
+With Synchronize, every audio clip in the sequence remains the recorder file, with its own name.
 
 ## Final Cut Pro
 
@@ -73,7 +73,7 @@ With Synchronize, every audio clip in the sequence remains the recorder file, wi
 3. If you untick "Hide original clips", the original files stay visible in the browser.
 4. With the clip in the timeline, in the Audio inspector, Audio Configuration section, Channels menu: Mono, so every microphone is a separate component.
 
-Clip > Open Clip shows what is inside the synchronized clip. The AAF is made with X2Pro, which turns roles into track groups.
+Clip > Open Clip shows what is inside the synchronized clip. The AAF is made with X2Pro5, which turns roles into track groups.
 
 ## Avid Media Composer
 
@@ -106,7 +106,7 @@ About to sync your footage and want to test the AAF before you start? [Write to 
 
 <ul class="fonti">
 <li>Blackmagic Design, DaVinci Resolve 21 Reference Manual, Syncing Audio and Video and Pro Tools preset (blackmagicdesign.com)</li>
-<li>Adobe, Premiere guide, Merge Clips, Synchronize and Modify Audio Channels (helpx.adobe.com)</li>
+<li>Adobe, Premiere guide, Merge Clips, Synchronize, Modify Audio Channels and AAF export (helpx.adobe.com)</li>
 <li>Apple, Final Cut Pro User Guide, Sync audio and video (support.apple.com)</li>
 <li>Apple, Final Cut Pro User Guide, audio roles from iXML and channel configuration (support.apple.com)</li>
 <li>Avid, New in Media Composer v8.10, AutoSync with Waveform Analysis (resources.avid.com)</li>
