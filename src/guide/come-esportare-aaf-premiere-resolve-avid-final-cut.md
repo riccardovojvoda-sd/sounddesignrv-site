@@ -22,7 +22,7 @@ domande_faq:
   - d: "Quanti handles servono in un AAF?"
     r: "Almeno 5 secondi, cioè 120 fotogrammi a 24 fps e 125 a 25 fps. Gli handles sono il margine delle clip prima e dopo ogni taglio, usato dal sound designer per allungare, ammorbidire o coprire un buco."
   - d: "Perché un AAF non si apre in Pro Tools?"
-    r: "La causa più frequente sono i caratteri speciali nei nomi di clip e tracce (/ < > & @ ® e le lettere accentate). Contano anche le clip nidificate, multicam o unite non appiattite, e i cambi di velocità sulle clip audio."
+    r: "La causa più frequente sono i caratteri speciali nei nomi di clip e tracce (/ < > & @ ® e le lettere accentate). Contano anche le clip nidificate o multicam non appiattite, le clip unite (merged) e i cambi di velocità sulle clip audio."
 ---
 Le impostazioni che contano sono le stesse in tutti i programmi di montaggio: audio incorporato nel file, handles di almeno 5 secondi, 48 kHz a 24 bit, effetti audio non renderizzati. Cambia solo dove stanno le voci nei menu.
 
@@ -36,7 +36,8 @@ Le impostazioni che contano sono le stesse in tutti i programmi di montaggio: au
 
 - **Duplicare la sequenza** e lavorare sulla copia: si può togliere il video e riordinare le tracce senza toccare il montaggio.
 - **Tracce ordinate**: dialoghi in alto, poi effetti, poi musiche. In Pro Tools arrivano nello stesso ordine.
-- **Clip nidificate, multicam e clip unite** (nested, multicam, merged clips): vanno appiattite prima. Nell'AAF una sequenza nidificata diventa un mixdown stereo, non le singole clip.
+- **Clip nidificate e multicam** (nested, multicam): vanno appiattite prima. Nell'AAF una sequenza nidificata diventa un mixdown stereo, non le singole clip.
+- **Clip unite** (merged clips): Premiere non le supporta nell'esportazione AAF. Vanno separate prima, rimettendo in timeline i file originali.
 - **Niente cambi di velocità** sulle clip audio: si perdono o arrivano sbagliati. Se servono, meglio renderizzarli in un file nuovo.
 - **Nomi di clip e tracce senza caratteri speciali** (`/ < > & @ ®` e le lettere accentate): sono la causa più frequente di AAF che non si aprono.
 - **Timecode di partenza** della sequenza uguale a quello del video di riferimento (per esempio 01:00:00:00).

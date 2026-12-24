@@ -22,7 +22,7 @@ domande_faq:
   - d: "How many handles does an AAF need?"
     r: "At least 5 seconds, that is 120 frames at 24 fps and 125 at 25 fps. Handles are the margin of the clips before and after each cut, used by the sound designer to lengthen, soften or cover a gap."
   - d: "Why won't my AAF open in Pro Tools?"
-    r: "The most frequent cause is special characters in clip and track names (/ < > & @ ® and accented letters). Nested, multicam or merged clips that were not flattened, and speed changes on audio clips, also matter."
+    r: "The most frequent cause is special characters in clip and track names (/ < > & @ ® and accented letters). Nested or multicam clips that were not flattened, merged clips, and speed changes on audio clips also matter."
 ---
 The settings that matter are the same in every editing software: audio embedded in the file, handles of at least 5 seconds, 48 kHz at 24 bit, audio effects not rendered. Only the place of the options in the menus changes.
 
@@ -36,7 +36,8 @@ The settings that matter are the same in every editing software: audio embedded 
 
 - **Duplicate the sequence** and work on the copy: video can be removed and tracks reordered without touching the edit.
 - **Ordered tracks**: dialogue on top, then effects, then music. They arrive in Pro Tools in the same order.
-- **Nested sequences, multicam and merged clips**: flatten them first. In the AAF a nested sequence becomes a stereo mixdown, not the individual clips.
+- **Nested sequences and multicam** (nested, multicam): flatten them first. In the AAF a nested sequence becomes a stereo mixdown, not the individual clips.
+- **Merged clips**: Premiere does not support them in AAF export. Separate them first, putting the original files back on the timeline.
 - **No speed changes** on audio clips: they get lost or arrive wrong. If they are needed, better to render them to a new file.
 - **Clip and track names without special characters** (`/ < > & @ ®` and accented letters): they are the most frequent cause of AAFs that do not open.
 - **Start timecode** of the sequence equal to that of the reference video (for example 01:00:00:00).

@@ -22,7 +22,7 @@ domande_faq:
   - d: "Combien de poignées faut-il dans un AAF ?"
     r: "Au moins 5 secondes, soit 120 images à 24 ips et 125 à 25 ips. Les poignées sont la marge des clips avant et après chaque coupe, utilisée par le sound designer pour allonger, adoucir ou couvrir un trou."
   - d: "Pourquoi un AAF ne s'ouvre-t-il pas dans Pro Tools ?"
-    r: "La cause la plus fréquente est la présence de caractères spéciaux dans les noms de clips et de pistes (/ < > & @ ® et les lettres accentuées). Comptent aussi les clips imbriqués, multicam ou fusionnés non aplatis, et les changements de vitesse sur les clips audio."
+    r: "La cause la plus fréquente est la présence de caractères spéciaux dans les noms de clips et de pistes (/ < > & @ ® et les lettres accentuées). Comptent aussi les clips imbriqués ou multicam non aplatis, les clips fusionnés (merged) et les changements de vitesse sur les clips audio."
 ---
 Les réglages qui comptent sont les mêmes dans tous les logiciels de montage : audio incorporé dans le fichier, poignées d'au moins 5 secondes, 48 kHz en 24 bits, effets audio non rendus. Seul l'emplacement des options dans les menus change.
 
@@ -36,7 +36,8 @@ Les réglages qui comptent sont les mêmes dans tous les logiciels de montage : 
 
 - **Dupliquer la séquence** et travailler sur la copie : on peut retirer la vidéo et réordonner les pistes sans toucher au montage.
 - **Pistes ordonnées** : dialogues en haut, puis effets, puis musiques. Elles arrivent dans Pro Tools dans le même ordre.
-- **Séquences imbriquées, multicam et clips fusionnés** (nested, multicam, merged clips) : il faut les aplatir avant. Dans l'AAF, une séquence imbriquée devient un mixdown stéréo, pas les clips individuels.
+- **Séquences imbriquées et multicam** (nested, multicam) : il faut les aplatir avant. Dans l'AAF, une séquence imbriquée devient un mixdown stéréo, pas les clips individuels.
+- **Clips fusionnés** (merged clips) : Premiere ne les prend pas en charge dans l'export AAF. Il faut les séparer avant, en replaçant les fichiers originaux dans la timeline.
 - **Pas de changements de vitesse** sur les clips audio : ils se perdent ou arrivent faux. S'ils sont nécessaires, mieux vaut les rendre dans un nouveau fichier.
 - **Noms de clips et de pistes sans caractères spéciaux** (`/ < > & @ ®` et les lettres accentuées) : c'est la cause la plus fréquente d'AAF qui ne s'ouvrent pas.
 - **Timecode de départ** de la séquence identique à celui de la vidéo de référence (par exemple 01:00:00:00).
