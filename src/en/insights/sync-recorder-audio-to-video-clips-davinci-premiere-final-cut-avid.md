@@ -4,6 +4,9 @@ parola_evidenziata: "Syncing recorder audio"
 titolo_seo: "Sync recorder audio to video clips and keep file names | Riccardo Vojvoda"
 descrizione_seo: "How to sync recorder audio to video clips in DaVinci Resolve, Premiere Pro, Final Cut Pro and Avid, keeping the file names all the way to the AAF."
 date: 2027-01-19
+copertina: sincronizzare-audio-timeline-premiere.jpg
+copertinaAlt: "Close-up of a Premiere Pro timeline, with the video clips on top and the audio waveforms lined up below"
+copertinaCredito: "Photo: Peter Stumpf, Unsplash"
 chiave: articolo-s57
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]

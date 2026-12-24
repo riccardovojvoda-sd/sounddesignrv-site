@@ -4,6 +4,9 @@ parola_evidenziata: "Sincronizzare l'audio"
 titolo_seo: "Sincronizzare l'audio del registratore alle clip video | Riccardo Vojvoda"
 descrizione_seo: "Come sincronizzare l'audio del registratore alle clip in DaVinci Resolve, Premiere Pro, Final Cut Pro e Avid, tenendo i nomi dei file fino all'AAF."
 date: 2027-01-19
+copertina: sincronizzare-audio-timeline-premiere.jpg
+copertinaAlt: "Timeline di Premiere Pro vista da vicino, con le clip video sopra e le forme d'onda dell'audio allineate sotto"
+copertinaCredito: "Foto: Peter Stumpf, Unsplash"
 chiave: articolo-s57
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]

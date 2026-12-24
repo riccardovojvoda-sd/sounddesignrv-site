@@ -4,6 +4,9 @@ parola_evidenziata: "Synchroniser le son"
 titolo_seo: "Synchroniser le son de l'enregistreur avec les clips vidéo | Riccardo Vojvoda"
 descrizione_seo: "Comment synchroniser le son de l'enregistreur dans DaVinci Resolve, Premiere Pro, Final Cut Pro et Avid, en gardant les noms des fichiers jusqu'à l'AAF."
 date: 2027-01-19
+copertina: sincronizzare-audio-timeline-premiere.jpg
+copertinaAlt: "Timeline de Premiere Pro en gros plan, avec les clips vidéo en haut et les formes d'onde audio alignées dessous"
+copertinaCredito: "Photo : Peter Stumpf, Unsplash"
 chiave: articolo-s57
 categoria: Presa diretta
 per_chi: ["montatore", "regista-produzione"]
