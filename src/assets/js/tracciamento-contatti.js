@@ -2,8 +2,8 @@
 // 1. Alla prima pagina della visita salva la provenienza (utm_source + utm_medium dei link corti, o il sito da cui si arriva)
 //    in sessionStorage: resta nel browser, nessun cookie, sparisce chiudendo la scheda.
 // 2. Clic su mail, telefono, WhatsApp, PDF = evento "contatto" in Analytics (solo se il visitatore ha accettato i cookie).
-// 3. La mail parte con l'oggetto già scritto ("Dal sito: <pagina> · <provenienza>") e WhatsApp con la prima frase:
-//    così si sa da dove arriva ogni contatto anche quando Analytics non lo vede.
+// 3. La mail parte con l'oggetto già scritto ("Dal sito: <pagina> · <provenienza>"): così si sa da dove arriva ogni contatto
+//    anche quando Analytics non lo vede. WhatsApp dal 24/12/2026 senza frase preimpostata (scelta di Riccardo), solo conteggio.
 (function () {
   var K = "provenienza", radice = document.documentElement;
 
@@ -50,9 +50,8 @@
     } else if (h.indexOf("tel:") === 0) {
       metodo = "telefono";
     } else if (h.indexOf("https://wa.me/") === 0) {
+      // nessuna frase preimpostata (Riccardo, 24/12/2026: chi scrive la cancellerebbe subito): solo il conteggio
       metodo = "whatsapp";
-      var frase = (a.getAttribute("data-whatsapp") || radice.getAttribute("data-whatsapp") || "") + " (" + etichetta() + ")";
-      a.setAttribute("href", h.split("?")[0] + "?text=" + encodeURIComponent(frase));
     } else if (a.hasAttribute("download") || /\.pdf($|[?#])/i.test(h)) {
       metodo = "pdf";
     }

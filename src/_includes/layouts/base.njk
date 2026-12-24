@@ -1,7 +1,7 @@
 <!doctype html>
 {%- set t = testi[lang or "it"] %}
 {%- set alternative = collections.all | traduzioni(chiave) %}
-<html lang="{{ lang or "it" }}" data-oggetto-mail="{{ t.contatto.oggetto }}" data-whatsapp="{{ t.contatto.whatsappTesto }}">
+<html lang="{{ lang or "it" }}" data-oggetto-mail="{{ t.contatto.oggetto }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
