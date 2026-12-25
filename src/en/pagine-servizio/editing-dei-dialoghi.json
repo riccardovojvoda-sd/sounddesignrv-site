@@ -1,0 +1,73 @@
+{
+ "titolo": "Dialogue editing",
+ "indirizzo": "/en/services/dialogue-editing",
+ "titolo_seo": "Dialogue editing and speech cleaning | Riccardo Vojvoda",
+ "descrizione_seo": "Dialogue editing for film, documentary and corporate video: take selection, sync, speech cleaning, continuity of tone and ambience between shots.",
+ "sottotitolo": "Voices are at the centre of almost every video: they have to be understood, and you should not hear the jump from one shot to the next.",
+ "permalink": "/en/services/dialogue-editing/",
+ "chiave": "servizio-editing-dei-dialoghi",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Organising the production sound",
+   "d": "Sync and choice of the best microphone for each line, boom or wireless."
+  },
+  {
+   "t": "Take selection",
+   "d": "Lines spoiled by a noise are replaced with those from another take."
+  },
+  {
+   "t": "Continuity",
+   "d": "Even tone and ambience between shots, with room tone under the cuts."
+  },
+  {
+   "t": "Cleaning",
+   "d": "Noises, clicks, breaths and reverb reduced with iZotope RX."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Location sound, dialogue editing, sound design, ADR and foley.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Iso Rivolta Chronicles",
+   "ruolo": "Location sound and sound design for the docu-series An Italian Garage.",
+   "slug": "iso-rivolta-chronicles",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide",
+   "ruolo": "Production sound editing for Frédéric Carpentier's short film, Palme d'Or at the Hyères Festival.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The Pro Tools session with dialogue organised for the mix, or the dialogue already mixed to picture if the mix is included."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the edit, we define the work and I send you a quote. Broadband noise reduction is normally done at the mix.",
+  "I receive the AAF with at least 5 seconds of handles per clip, all the production sound and the sound report.",
+  "I edit the dialogue, remove clicks and other defects, smooth the transitions and send you a version to listen to.",
+  "I deliver the session, or the mix if included."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Do you need all the production sound?",
+   "risposta": [
+    "Yes: alternative takes and other microphones are used to replace spoiled lines."
+   ]
+  },
+  {
+   "domanda": "How much handle is needed in the AAF?",
+   "risposta": [
+    "At least 5 seconds per clip, to work on ambiences and fades."
+   ]
+  }
+ ]
+}

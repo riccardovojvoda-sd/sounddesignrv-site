@@ -1,0 +1,74 @@
+{
+ "titolo": "Audio for social media and reels",
+ "indirizzo": "/en/services/audio-for-social-media",
+ "titolo_seo": "Audio for social media, reels and vertical video | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design and mixing for reels, vertical video and social campaigns: sound that hooks in the first seconds, clear voice on a phone too, the right level for each platform.",
+ "sottotitolo": "A social video is heard on a phone, often at low volume: the sound has to hook at once and the voice has to be clear from the first second.",
+ "permalink": "/en/services/audio-for-social-media/",
+ "chiave": "servizio-audio-per-social",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Short-form sound design",
+   "d": "Effects timed to cuts, graphics and text, designed for the length of a reel."
+  },
+  {
+   "t": "Voice",
+   "d": "Voice cleaning and mixing, even when recorded on a phone. AI voices where they make sense."
+  },
+  {
+   "t": "Music",
+   "d": "Library tracks with the right licence for social media, cut to length."
+  },
+  {
+   "t": "Series and versions",
+   "d": "A consistent sound identity across all the videos of a campaign, with versions for each format."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Connubia, Tavoli da vivere",
+   "ruolo": "Music selection and editing, sound design and stereo mix of a series of reels.",
+   "slug": "connubia",
+   "url": ""
+  },
+  {
+   "nome": "Ponte 1948, Fast Food Series",
+   "ruolo": "Music selection, sound design and stereo mix of three commercials.",
+   "slug": "ponte-1948-fast-food-series",
+   "url": ""
+  },
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "AI voice, music selection, sound editing and web mix.",
+   "slug": "adria-were-ready",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The mix in WAV 48 kHz 24 bit, with the level aligned to the platforms.",
+  "On request, the video exported with the final audio and versions for the different formats."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the videos, the brief and the channels. I send you a quote for one video or for the series.",
+  "I receive the edits, also in batches.",
+  "I send you versions to comment on.",
+  "I deliver files ready to upload."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "What loudness do you deliver for Instagram and TikTok?",
+   "risposta": [
+    "Around -14 LUFS."
+   ]
+  },
+  {
+   "domanda": "Do you work on videos a few seconds long?",
+   "risposta": [
+    "Yes, single or in series: in a reel, sound works from the first frame."
+   ]
+  }
+ ]
+}

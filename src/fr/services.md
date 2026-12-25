@@ -35,6 +35,42 @@ testaTema: apricot
 </div>
 </div>
 
+## En détail
+
+<div class="servizi-gruppi">
+<div>
+
+### Par projet
+
+<ul class="servizi-dettaglio">
+<li><a href="/fr/services/post-production-audio/">Post-production audio pour vidéos, films et spots</a></li>
+<li><a href="/fr/services/sound-design-publicitaire/">Sound design pour spots et publicité</a></li>
+<li><a href="/fr/services/sound-design-videos-d-entreprise/">Sound design pour vidéos d'entreprise</a></li>
+<li><a href="/fr/services/audio-pour-les-reseaux-sociaux/">Audio pour les réseaux sociaux et les reels</a></li>
+<li><a href="/fr/services/audio-pour-documentaires/">Audio pour documentaires</a></li>
+<li><a href="/fr/services/post-production-audio-pour-films/">Post-production audio pour courts métrages, films et séries</a></li>
+<li><a href="/fr/services/audio-immersif-installations-musees-planetariums/">Sound design pour installations, musées et planétariums</a></li>
+</ul>
+
+</div>
+<div>
+
+### Par métier
+
+<ul class="servizi-dettaglio">
+<li><a href="/fr/services/ingenieur-du-son-de-tournage/">Ingénieur du son de tournage</a></li>
+<li><a href="/fr/services/montage-des-dialogues/">Montage des dialogues</a></li>
+<li><a href="/fr/services/restauration-audio/">Restauration et nettoyage audio</a></li>
+<li><a href="/fr/services/voix-off-et-doublage/">Voix off et doublage</a></li>
+<li><a href="/fr/services/voix-ia/">Voix par intelligence artificielle</a></li>
+<li><a href="/fr/services/mixage-audio-pour-la-video/">Mixage audio pour la vidéo</a></li>
+<li><a href="/fr/services/mixage-5-1-et-7-1/">Mixage 5.1 et 7.1</a></li>
+<li><a href="/fr/services/musique-originale-pour-spots-et-videos-d-entreprise/">Musique originale pour spots et vidéos d'entreprise</a></li>
+</ul>
+
+</div>
+</div>
+
 ## Avec qui je travaille
 
 Je travaille aux côtés de réalisateurs, de sociétés de production vidéo, d'agences de communication et de vidéastes qui ont déjà leurs images, ou sont en train de les tourner, et qui ont besoin d'un sound designer pour la post-production audio.

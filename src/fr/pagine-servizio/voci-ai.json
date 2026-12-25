@@ -1,0 +1,74 @@
+{
+ "titolo": "Voix par intelligence artificielle",
+ "indirizzo": "/fr/services/voix-ia",
+ "titolo_seo": "Voix IA pour vidéos d'entreprise et formation | Riccardo Vojvoda",
+ "descrizione_seo": "Voix off avec des voix de synthèse IA pour vidéos d'entreprise, e-learning et contenus institutionnels : choix et création de la voix, prononciation, intonation et mixage à l'image.",
+ "sottotitolo": "Une voix de synthèse sonne bien quand quelqu'un la dirige : je choisis la voix, je soigne la prononciation et l'intonation et je la mixe comme une voix enregistrée.",
+ "permalink": "/fr/services/voix-ia/",
+ "chiave": "servizio-voci-ai",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Création de la voix",
+   "d": "Choix ou création de la voix adaptée à la marque et au contenu."
+  },
+  {
+   "t": "Direction",
+   "d": "Prononciation, pauses et intonation corrigées phrase par phrase."
+  },
+  {
+   "t": "Plusieurs langues",
+   "d": "La même voix en italien, anglais, français et d'autres langues."
+  },
+  {
+   "t": "Mixage",
+   "d": "La voix mixée avec la musique et les effets, au bon niveau pour la destination."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "Voix IA, choix musical, montage son et mixage web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  },
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Voix off IA pour un film immersif pour planétariums.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Casa della Comunità",
+   "ruolo": "Casting de la voix, sound design et mixage du spot TV.",
+   "slug": "casa-della-comunita",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La voix mixée sur la vidéo, en WAV 48 kHz 24 bits.",
+  "Sur demande, la voix isolée et les versions en d'autres langues."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le texte, la vidéo et quelques références.",
+  "Je vous propose 2 à 3 voix sur votre texte.",
+  "Je dirige la voix choisie et la mixe sur la vidéo.",
+  "Je recueille vos corrections et je livre."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Pour quels contenus la conseillez-vous ?",
+   "risposta": [
+    "Vidéos d'entreprise, formation et contenus institutionnels, surtout avec de nombreuses langues ou des mises à jour fréquentes."
+   ]
+  },
+  {
+   "domanda": "Peut-on utiliser le timbre de voix d'une personne réelle ?",
+   "risposta": [
+    "Oui, mais seulement avec son accord écrit."
+   ]
+  }
+ ]
+}

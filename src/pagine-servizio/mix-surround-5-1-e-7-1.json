@@ -10,7 +10,11 @@
  "comprende": [
   {
    "t": "Mix surround",
-   "d": "5.1 e 7.1, in uno studio con ascolto calibrato. \u000bSpazio sonoro: Ambienti, musica ed effetti distribuiti intorno a chi guarda, con i dialoghi sempre comprensibili."
+   "d": "5.1 e 7.1, in uno studio con ascolto calibrato."
+  },
+  {
+   "t": "Spazio sonoro",
+   "d": "Ambienti, musica ed effetti distribuiti intorno a chi guarda, con i dialoghi sempre comprensibili."
   },
   {
    "t": "Versioni",

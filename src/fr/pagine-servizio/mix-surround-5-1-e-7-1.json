@@ -1,0 +1,68 @@
+{
+ "titolo": "Mixage 5.1 et 7.1",
+ "indirizzo": "/fr/services/mixage-5-1-et-7-1",
+ "titolo_seo": "Mixage 5.1 et 7.1 pour cinéma, TV et streaming | Riccardo Vojvoda",
+ "descrizione_seo": "Mixage surround 5.1 et 7.1 pour films, documentaires, séries, installations, musées et planétariums, en studio calibré, avec les livrables exigés par les salles, chaînes et plateformes.",
+ "sottotitolo": "Le son autour du spectateur : les dialogues au centre, les ambiances et les effets dans l'espace, avec les livrables demandés par la salle, la télévision ou la plateforme.",
+ "permalink": "/fr/services/mixage-5-1-et-7-1/",
+ "chiave": "servizio-mix-surround-5-1-e-7-1",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Mixage surround",
+   "d": "5.1 et 7.1, dans un studio à l'écoute calibrée."
+  },
+  {
+   "t": "Espace sonore",
+   "d": "Ambiances, musique et effets répartis autour du spectateur, avec des dialogues toujours compréhensibles."
+  },
+  {
+   "t": "Versions",
+   "d": "Réduction stéréo à partir du mixage surround, VI et stems."
+  },
+  {
+   "t": "Normes",
+   "d": "Niveau et formats alignés sur les spécifications de la salle, de la chaîne ou de la plateforme."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Sound design 5.1, mixage 5.1 et 7.1 d'un film immersif pour planétariums, distribué aux États-Unis et en Chine.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Subdermal",
+   "ruolo": "Prise de son, montage des dialogues et sound design d'un long métrage en 5.1.",
+   "slug": "sottopelle",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage multicanal en WAV 48 kHz 24 bits, avec la réduction stéréo.",
+  "Sur demande, VI et stems."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le cahier des charges de la destination, s'il existe, et le matériel. Je vous envoie le devis.",
+  "Je reçois la session ou l'AAF.",
+  "Je mixe et vous envoie les versions à écouter, aussi en stéréo.",
+  "Pour l'écoute finale, je suis disponible en auditorium."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Pouvez-vous tirer un 5.1 d'un mixage stéréo ?",
+   "risposta": [
+    "Oui, de préférence à partir des pistes séparées. Avec la seule stéréo, on travaille par upmix, avec des résultats surprenants."
+   ]
+  },
+  {
+   "domanda": "Pour quelles sorties conseillez-vous le surround ?",
+   "risposta": [
+    "Salle, home cinéma, installations et certaines plateformes. Pour le web et les réseaux sociaux, je travaille en stéréo."
+   ]
+  }
+ ]
+}

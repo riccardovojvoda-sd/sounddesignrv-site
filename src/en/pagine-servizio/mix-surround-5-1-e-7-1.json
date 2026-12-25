@@ -1,0 +1,68 @@
+{
+ "titolo": "5.1 and 7.1 mixing",
+ "indirizzo": "/en/services/surround-mixing-5-1-7-1",
+ "titolo_seo": "5.1 and 7.1 mixing for cinema, TV and streaming | Riccardo Vojvoda",
+ "descrizione_seo": "5.1 and 7.1 surround mixing for film, documentary, series, installations, museums and planetariums, in a calibrated studio, with the deliverables required by theatres, broadcasters and platforms.",
+ "sottotitolo": "Sound around the audience: dialogue in the centre, ambiences and effects in the space, with the deliverables required by cinema, TV or platform.",
+ "permalink": "/en/services/surround-mixing-5-1-7-1/",
+ "chiave": "servizio-mix-surround-5-1-e-7-1",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Surround mix",
+   "d": "5.1 and 7.1, in a studio with calibrated monitoring."
+  },
+  {
+   "t": "Sound space",
+   "d": "Ambiences, music and effects placed around the viewer, with dialogue always clear."
+  },
+  {
+   "t": "Versions",
+   "d": "Stereo downmix from the surround mix, M&E and stems."
+  },
+  {
+   "t": "Standards",
+   "d": "Levels and formats aligned to theatre, broadcaster or platform specs."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "5.1 sound design, 5.1 and 7.1 mix of an immersive planetarium film, distributed in the United States and China.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Subdermal",
+   "ruolo": "Location sound, dialogue editing and sound design of a feature film in 5.1.",
+   "slug": "sottopelle",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The multichannel mix in WAV 48 kHz 24 bit, with the stereo downmix.",
+  "On request, M&E and stems."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the technical specs of the destination, if any, and the material. I send you a quote.",
+  "I receive the session or the AAF.",
+  "I mix and send you versions to listen to, also in stereo.",
+  "I am available in the theatre for the final listening."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Can you make a 5.1 from a stereo mix?",
+   "risposta": [
+    "Yes, ideally starting from separate tracks. From stereo only we work with upmixing, with surprising results."
+   ]
+  },
+  {
+   "domanda": "For which releases do you recommend surround?",
+   "risposta": [
+    "Theatres, home theatre, installations and some platforms. For web and social I work in stereo."
+   ]
+  }
+ ]
+}

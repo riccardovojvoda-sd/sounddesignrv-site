@@ -3,7 +3,7 @@ ordine: 21
 brand: "CASA DELLA COMUNITÀ"
 titolo: "La salute trova casa"
 frase: "La salute trova casa: i servizi sanitari vicino a dove si vive."
-crediti: "Agenzia: Giotto Enterprise | Autore: Massimo Giotto | Animazione: Giacomo Bompan"
+crediti: "Agenzia: Giotto Enterprise | Autore: Massimo Giotto | Animazione: Giacomo Bompan"
 categoria: "Spot TV"
 ruolo: "Casting della voce, sound design e mix dello spot TV."
 tema: "snow"

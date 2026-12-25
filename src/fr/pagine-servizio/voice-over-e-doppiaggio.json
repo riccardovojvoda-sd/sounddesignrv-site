@@ -1,0 +1,80 @@
+{
+ "titolo": "Voix off et doublage",
+ "indirizzo": "/fr/services/voix-off-et-doublage",
+ "titolo_seo": "Voix off, comédiens voix et doublage pour la vidéo | Riccardo Vojvoda",
+ "descrizione_seo": "Voix off et doublage pour spots, vidéos d'entreprise, documentaires et films : casting des voix, enregistrement, ADR, montage et mixage en italien, anglais et français.",
+ "sottotitolo": "La bonne voix pour votre vidéo : de la voix témoin au mixage, avec des comédiens voix professionnels avec qui je travaille depuis des années.",
+ "permalink": "/fr/services/voix-off-et-doublage/",
+ "chiave": "servizio-voice-over-e-doppiaggio",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Voix témoin",
+   "d": "Une voix provisoire sur le texte approuvé, pour juger le rythme et le ton avant d'enregistrer."
+  },
+  {
+   "t": "Casting",
+   "d": "3 à 4 comédiens voix au choix, chacun avec son devis."
+  },
+  {
+   "t": "Enregistrement et montage",
+   "d": "Enregistrement en direct ou à distance, montage et mixage de la voix sur la vidéo."
+  },
+  {
+   "t": "ADR et doublage",
+   "d": "Répliques refaites en synchronisme labial, versions en d'autres langues sur la VI."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, bruitages, montage et mixage de la narration.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "Lainox naboo",
+   "ruolo": "Choix musical, sound design, mixage de la voix et mixage stéréo.",
+   "slug": "lainox-naboo",
+   "url": ""
+  },
+  {
+   "nome": "Lainox Oracle",
+   "ruolo": "Sound design complet et mixage, version italienne avec voix off.",
+   "slug": "lainox-oracle",
+   "url": ""
+  },
+  {
+   "nome": "Razaball",
+   "ruolo": "Tout le son du spot pour la campagne Kickstarter.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La voix montée et mixée sur la vidéo, en WAV 48 kHz 24 bits.",
+  "Sur demande, la voix isolée et les versions en d'autres langues."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le texte, la vidéo et quelques références de voix.",
+  "Je prépare la voix témoin et la proposition de casting.",
+  "Nous enregistrons avec la voix choisie.",
+  "Je monte, je mixe et je livre."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Dans quelles langues ?",
+   "risposta": [
+    "Italien, anglais et français, avec une pleine maîtrise du texte. Pour d'autres langues, il faut la supervision d'une personne de langue maternelle."
+   ]
+  },
+  {
+   "domanda": "Comédien voix ou voix IA ?",
+   "risposta": [
+    "Pour les spots, je conseille un comédien ou une comédienne. Dans les contenus d'entreprise et de formation, la voix IA peut bien fonctionner."
+   ]
+  }
+ ]
+}

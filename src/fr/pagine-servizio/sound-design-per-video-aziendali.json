@@ -1,0 +1,74 @@
+{
+ "titolo": "Sound design pour vidéos d'entreprise",
+ "indirizzo": "/fr/services/sound-design-videos-d-entreprise",
+ "titolo_seo": "Sound design pour vidéos d'entreprise et de produit | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design pour vidéos d'entreprise et de produit : machines, matériaux et fabrication racontés par le son, bruitages, effets, voix et mixage pour le web, les salons et les événements.",
+ "sottotitolo": "Des machines, des matériaux et des personnes au travail : le son rend concret ce que la vidéo montre, même quand les images sont muettes.",
+ "permalink": "/fr/services/sound-design-videos-d-entreprise/",
+ "chiave": "servizio-sound-design-per-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Sound design des procédés",
+   "d": "Chaque étape de fabrication a son son, recréé avec effets et bruitages au rythme des images."
+  },
+  {
+   "t": "Images muettes",
+   "d": "Des vidéos tournées sans son, ou au son inutilisable, entièrement sonorisées en post-production."
+  },
+  {
+   "t": "Voix et musique",
+   "d": "Voix off, enregistrée ou de synthèse, et musique de bibliothèque ou originale, montées au rythme du montage."
+  },
+  {
+   "t": "Un mixage pour chaque usage",
+   "d": "Site, réseaux sociaux, salon, événement ou présentation : le bon niveau pour chaque destination."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Fitt industrial",
+   "ruolo": "Sound design, bruitages, effets et mixage stéréo d'un récit industriel.",
+   "slug": "fitt-industrial",
+   "url": ""
+  },
+  {
+   "nome": "Mediaprofili",
+   "ruolo": "Tout le son, de la prise de son au mixage, d'une vidéo d'entreprise sur la technologie des composants pour l'ameublement.",
+   "slug": "mediaprofili",
+   "url": ""
+  },
+  {
+   "nome": "Emmegi Zincature",
+   "ruolo": "Post-production audio d'une vidéo d'entreprise.",
+   "slug": "emmegi-zincature",
+   "url": ""
+  },
+  {
+   "nome": "Savio",
+   "ruolo": "Tout le son de la vidéo institutionnelle, de la prise de son au mixage.",
+   "slug": "savio",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage final en WAV 48 kHz 24 bits, au niveau de la destination.",
+  "Sur demande, les pistes séparées (stems) et la version sans voix pour les autres langues."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez les images, ou un aperçu, et nous faisons un court appel. Puis je vous envoie le devis.",
+  "Je reçois par le cloud le montage en .mov H.264 et l'AAF.",
+  "Je vous envoie la première version sur la vidéo et vous recueillez les retours de l'entreprise.",
+  "Je termine le mixage et livre les fichiers."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Travaillez-vous aussi sur des images muettes ?",
+   "risposta": [
+    "Oui : mouvements, machines et ambiances se recréent avec effets et bruitages."
+   ]
+  }
+ ]
+}

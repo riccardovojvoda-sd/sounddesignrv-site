@@ -1,0 +1,77 @@
+{
+ "titolo": "Ingénieur du son de tournage",
+ "indirizzo": "/fr/services/ingenieur-du-son-de-tournage",
+ "titolo_seo": "Ingénieur du son de tournage en Italie et à l'étranger | Riccardo Vojvoda",
+ "descrizione_seo": "Prise de son avec équipement complet pour documentaires, fiction, interviews, branded content, publicité et vidéos d'entreprise, en Italie et à l'étranger, jusqu'à 6 entrées.",
+ "sottotitolo": "Une bonne prise de son fait gagner du temps et de l'argent en post-production : les voix s'enregistrent bien sur le plateau.",
+ "permalink": "/fr/services/ingenieur-du-son-de-tournage/",
+ "chiave": "servizio-fonico-di-presa-diretta",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Enregistrement sur le plateau",
+   "d": "Perche et micros HF, jusqu'à 6 entrées simultanées."
+  },
+  {
+   "t": "Interviews",
+   "d": "Micros cachés ou apparents, selon le besoin."
+  },
+  {
+   "t": "Ambiances et sons seuls",
+   "d": "Fonds d'air et sons du lieu, utiles au montage et au sound design."
+  },
+  {
+   "t": "Rapport son",
+   "d": "Le relevé des scènes, prises et pistes, pour tout retrouver en post-production."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Prise de son sur le tournage d'un long métrage, jusqu'à la post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "An Italian Garage, The Iso Rivolta Chronicles",
+   "ruolo": "Enregistrement des interviews et des moteurs pour une série documentaire de huit épisodes.",
+   "slug": "iso-rivolta-chronicles",
+   "url": ""
+  },
+  {
+   "nome": "FCA Heritage",
+   "ruolo": "Prise de son et post-production audio complète sur les sept vidéos, musique originale sur six des sept.",
+   "slug": "fca-heritage",
+   "url": ""
+  }
+ ],
+ "kit": [
+  "Sound Devices MixPre-6 II, Sennheiser MKH 416 et Rode NTG3 sur perche Gitzo de 3,5 m avec Rycote Blimp, 3 Sennheiser EW100 G3, micros cravates DPA 4060 et Rode, Zoom F2 BT pour les micros cachés, casques Sony MDR-7506 et Sennheiser HD-25."
+ ],
+ "consegne": [
+  "Les fichiers de la prise de son en WAV 48 kHz 24 bits, avec le rapport son.",
+  "Sur demande, le montage des dialogues et le mixage."
+ ],
+ "titoloPassi": "Comment ça se passe",
+ "passi": [
+  "Vous m'envoyez les dates, les lieux et le type de tournage. Je vous envoie le devis.",
+  "Repérage ou appel pour comprendre les lieux et les cadres.",
+  "J'enregistre sur le plateau, seul ou au sein de l'équipe, en Italie et à l'étranger.",
+  "Je remets les fichiers à la fin de chaque journée."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Travaillez-vous seul ?",
+   "risposta": [
+    "Oui, seul ou au sein de l'équipe, avec perche et micros HF près de la voix."
+   ]
+  },
+  {
+   "domanda": "Travaillez-vous aussi à l'étranger ?",
+   "risposta": [
+    "Oui, en Italie et à l'étranger."
+   ]
+  }
+ ]
+}

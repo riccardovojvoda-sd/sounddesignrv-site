@@ -1,0 +1,88 @@
+{
+ "titolo": "Sound design pour spots et publicité",
+ "indirizzo": "/fr/services/sound-design-publicitaire",
+ "titolo_seo": "Sound design pour spots et publicité | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design pour spots et publicité web, réseaux sociaux, radio et télévision : effets, bruitages, son des graphismes, musique, voix et mixage au bon niveau pour chaque canal.",
+ "sottotitolo": "Le son d'un spot de 15, 30 ou 60 secondes : chaque mouvement, graphisme et coupe a le sien, avec musique et voix montées pour tenir dans le temps.",
+ "permalink": "/fr/services/sound-design-publicitaire/",
+ "chiave": "servizio-sound-design-per-spot",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Mouvements et objets",
+   "d": "Sonorisation des mouvements de caméra et du sujet, bruitages et effets, même à partir d'un montage muet."
+  },
+  {
+   "t": "Graphismes et transitions",
+   "d": "Des effets choisis sur le thème du spot, calés sur les textes, logos et coupes."
+  },
+  {
+   "t": "Musique",
+   "d": "Choix et montage de titres de bibliothèque sous licence, coupés à la durée. Musique originale si nécessaire."
+  },
+  {
+   "t": "Voix",
+   "d": "Devis et casting du comédien voix, enregistrement et montage. Voix IA quand elles ont un sens."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Ponte 1948 fast food series",
+   "ruolo": "Trois spots : choix musical, sound design et mixage stéréo, avec une identité sonore pour chaque épisode.",
+   "slug": "ponte-1948-fast-food-series",
+   "url": ""
+  },
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "Voix IA, choix musical, montage son et mixage web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  },
+  {
+   "nome": "Lainox naboo",
+   "ruolo": "Choix musical, sound design, mixage de la voix et mixage stéréo.",
+   "slug": "lainox-naboo",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage final en WAV 48 kHz 24 bits, au niveau du web, de la radio ou de la télévision.",
+  "Sur demande, les pistes séparées (stems)."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le montage, ou l'idée si le spot reste à tourner, avec le brief et quelques références. Nous faisons un court appel et je prépare le devis.",
+  "Je reçois par le cloud le montage en .mov H.264, muet ou avec le son témoin, et l'AAF.",
+  "Je vous envoie la première version sur la vidéo : vous la commentez par mail, messagerie ou appel.",
+  "Je termine le mixage et livre les fichiers."
+ ],
+ "note": [
+  "Délais indicatifs : 1 à 3 jours par vidéo, selon la disponibilité, la durée et la complexité."
+ ],
+ "domande": [
+  {
+   "domanda": "Peut-on demander un devis avant d'avoir le montage ?",
+   "risposta": [
+    "Oui : le brief, la durée et quelques projets similaires en référence suffisent. La sonorisation commence ensuite sur le montage définitif."
+   ]
+  },
+  {
+   "domanda": "À quel niveau livrez-vous ?",
+   "risposta": [
+    "Selon le canal : en référence, -23 LUFS pour la télévision et -14 LUFS pour le streaming, avec un fichier par destination."
+   ]
+  },
+  {
+   "domanda": "Travaillez-vous aussi avec des voix IA ?",
+   "risposta": [
+    "Oui. Elles conviennent mieux aux contenus d'entreprise et institutionnels, surtout en anglais. Pour les spots, je conseille un comédien ou une comédienne voix."
+   ]
+  },
+  {
+   "domanda": "Que faut-il pour un devis ?",
+   "risposta": [
+    "Les images ou un aperçu, un brief, quelques références, la durée, les canaux de diffusion et la date de livraison."
+   ]
+  }
+ ]
+}

@@ -17,7 +17,7 @@ og_type: article
 {%- set serv = ["post-produzione"] %}
 {%- for r in (ruoli_portfolio or infoP.ruoli or []) %}{% if rimandi.ruoloServizio[r] and not (rimandi.ruoloServizio[r] in serv) %}{% set _x = serv.push(rimandi.ruoloServizio[r]) %}{% endif %}{% endfor %}
 {%- if rimandi.progettoServizio[page.fileSlug] %}{% set _x = serv.push(rimandi.progettoServizio[page.fileSlug]) %}{% endif %}
-{%- set perSimili = collections.progetti_tutti if l == "it" else lista %}
+{%- set perSimili = collections["progetti_tutti_" + l] %}
 {%- set simili = perSimili | simili(page.url, gen, portfolio.progetti, 3) %}
 {%- set puntate = collections.video_reel | perSerie(serie) %}
 {%- if fuoriPortfolio %}

@@ -1,0 +1,61 @@
+{
+ "titolo": "Sound design pour installations, musées et planétariums",
+ "indirizzo": "/fr/services/audio-immersif-installations-musees-planetariums",
+ "titolo_seo": "Audio immersif pour planétariums, musées et installations | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design et mixage multicanal pour planétariums, musées, expositions et installations : paysages sonores conçus pour le lieu, de la recherche des timbres à la livraison technique.",
+ "sottotitolo": "Le son d'un espace : des paysages sonores pensés pour la salle, la coupole ou le parcours, mixés sur les enceintes réellement en place.",
+ "permalink": "/fr/services/audio-immersif-installations-musees-planetariums/",
+ "chiave": "servizio-audio-immersivo-per-installazioni-musei-e-planetari",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Paysages sonores",
+   "d": "Des sons en couches construits sur le récit et le parcours du visiteur."
+  },
+  {
+   "t": "Mixage multicanal",
+   "d": "5.1, 7.1 ou le format du système, adapté à l'acoustique du lieu."
+  },
+  {
+   "t": "Voix et musique",
+   "d": "Narration, enregistrée ou de synthèse, et musique choisie ou composée."
+  },
+  {
+   "t": "Livraison technique",
+   "d": "Les fichiers au format demandé par le planétarium, le musée ou le scénographe."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Choix musical, voix off IA, sound design 5.1, mixage 5.1 et 7.1 d'un film immersif pour planétariums, distribué aux États-Unis et en Chine.",
+   "slug": "arcadia-earth",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage au format du système, en WAV 48 kHz 24 bits, avec les versions stéréo pour la communication et les aperçus."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le projet, le plan du lieu et les caractéristiques du système audio. Je vous envoie le devis.",
+  "Je construis le paysage sonore et vous le fais écouter en studio ou en réduction stéréo.",
+  "Je mixe au format du système.",
+  "Si nécessaire, j'ajuste le mixage sur place."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Que faut-il savoir sur le système ?",
+   "risposta": [
+    "Nombre et position des enceintes, format des fichiers et caractéristiques techniques."
+   ]
+  },
+  {
+   "domanda": "Le son peut-il s'adapter à un lieu déjà aménagé ?",
+   "risposta": [
+    "Le mixage tient compte de l'acoustique du lieu et, quand c'est possible, il est ajusté sur place."
+   ]
+  }
+ ]
+}

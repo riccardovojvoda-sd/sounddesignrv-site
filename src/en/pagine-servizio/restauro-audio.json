@@ -1,0 +1,68 @@
+{
+ "titolo": "Audio restoration and cleaning",
+ "indirizzo": "/en/services/audio-restoration",
+ "titolo_seo": "Audio restoration and voice cleaning: denoise and rebuild | Riccardo Vojvoda",
+ "descrizione_seo": "Audio restoration for interviews, location sound and noisy recordings: reduction of noise, hum and reverb, spectral repair, voice reconstruction with artificial intelligence.",
+ "sottotitolo": "Background noise, hum, reverb, bumps, voices under traffic. Automatic processing alone is not enough: I analyse the material, tell you what is feasible and work by hand where needed.",
+ "permalink": "/en/services/audio-restoration/",
+ "chiave": "servizio-restauro-audio",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Noise reduction",
+   "d": "Hiss, fans, air conditioning and electrical hum, reduced up to the point beyond which the voice is damaged."
+  },
+  {
+   "t": "Reverb",
+   "d": "Room echo lowered to bring the voice back to the front."
+  },
+  {
+   "t": "Spectral repair",
+   "d": "Bumps, ringtones, footsteps and other people's voices removed sound by sound."
+  },
+  {
+   "t": "Voice reconstruction",
+   "d": "When cleaning is not enough, the voice is rebuilt with artificial intelligence, with the person's consent, keeping timbre, accent and rhythm."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Restoration material is confidential and does not appear in the portfolio.",
+   "ruolo": "",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "A test on an excerpt, with an explanation of the result that can be achieved.",
+  "The restored audio in WAV 48 kHz 24 bit, ready for the mix or already mixed to picture."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me an excerpt of the recording.",
+  "I analyse the material and run a paid test on the excerpt.",
+  "If the test convinces you, I send a quote for the whole job, with the result that can be achieved.",
+  "I restore all the material and deliver the files."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Is the test paid?",
+   "risposta": [
+    "Yes: it covers analysis and restoration of the excerpt and defines the achievable result before the quote."
+   ]
+  },
+  {
+   "domanda": "How far can noise be reduced?",
+   "risposta": [
+    "As far as the voice stays natural."
+   ]
+  },
+  {
+   "domanda": "What if the voice is buried in noise?",
+   "risposta": [
+    "We can consider reconstruction with artificial intelligence, if the text is known or other recordings of the same voice exist."
+   ]
+  }
+ ]
+}

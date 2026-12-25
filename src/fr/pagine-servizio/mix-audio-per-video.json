@@ -1,0 +1,82 @@
+{
+ "titolo": "Mixage audio pour la vidéo",
+ "indirizzo": "/fr/services/mixage-audio-pour-la-video",
+ "titolo_seo": "Mixage audio pour la vidéo : stéréo, 5.1 et 7.1 | Riccardo Vojvoda",
+ "descrizione_seo": "Mixage audio pour vidéos, spots, films et contenus sociaux : voix claire, musique et effets équilibrés, bon niveau pour le web et la télévision, stéréo, 5.1 et 7.1.",
+ "sottotitolo": "Voix, musique et effets en équilibre, au bon niveau pour le canal de diffusion de la vidéo.",
+ "permalink": "/fr/services/mixage-audio-pour-la-video/",
+ "chiave": "servizio-mix-audio-per-video",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Nettoyage de la parole",
+   "d": "Montage des dialogues et réduction des bruits et de la réverbération avant le mixage."
+  },
+  {
+   "t": "Équilibre",
+   "d": "La voix reste compréhensible, la musique et les effets ont leur place."
+  },
+  {
+   "t": "Loudness",
+   "d": "Le niveau perçu, mesuré et aligné sur la norme de la destination : par exemple -14 LUFS pour le streaming et -23 LUFS pour la télévision."
+  },
+  {
+   "t": "Stéréo et surround",
+   "d": "Mixage stéréo, 5.1 et 7.1, avec une écoute calibrée dans mon studio."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Weldan",
+   "ruolo": "Prise de son, montage des dialogues, sound design et mixage web.",
+   "slug": "weldan",
+   "url": ""
+  },
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, bruitages, montage et mixage de la narration, mixage stéréo.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "The missing head",
+   "ruolo": "Montage des dialogues, sound design et mixage stéréo de la bande-annonce.",
+   "slug": "the-missing-head",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage final en WAV 48 kHz 24 bits.",
+  "Sur demande, pistes séparées (stems), VI et mixage multicanal."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez la vidéo et me dites où elle sera diffusée. Je prépare le devis.",
+  "Je reçois le montage en .mov H.264 et l'AAF, avec les fichiers originaux des musiques.",
+  "Je mixe et vous envoie une version à écouter.",
+  "Je recueille vos retours et livre les fichiers."
+ ],
+ "note": [
+  "Pour le mixage en auditorium, je suis disponible sur place."
+ ],
+ "domande": [
+  {
+   "domanda": "À combien de LUFS livrez-vous ?",
+   "risposta": [
+    "Selon la destination : en référence, -14 LUFS pour le streaming et -23 LUFS pour la télévision."
+   ]
+  },
+  {
+   "domanda": "Peut-on travailler à partir de la seule vidéo exportée ?",
+   "risposta": [
+    "Oui, avec moins de marge qu'avec un AAF à pistes séparées."
+   ]
+  },
+  {
+   "domanda": "Et si le montage change ?",
+   "risposta": [
+    "La session audio est recalée, avec un effet sur les délais et le coût."
+   ]
+  }
+ ]
+}

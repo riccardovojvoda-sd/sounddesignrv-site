@@ -1,0 +1,81 @@
+{
+ "titolo": "Original music for commercials and corporate video",
+ "indirizzo": "/en/services/original-music-for-commercials-and-corporate-video",
+ "titolo_seo": "Original music for commercials and corporate video | Riccardo Vojvoda",
+ "descrizione_seo": "Original music composed to picture for commercials, corporate video and branded content. Or licensed library tracks. Sound design and mix quoted on request.",
+ "sottotitolo": "Composed to picture, in time with the images. Sound design and mixing can be added to the quote.",
+ "permalink": "/en/services/original-music-for-commercials-and-corporate-video/",
+ "chiave": "servizio-musica-originale-per-spot-e-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Composing to picture",
+   "d": "The music follows the cuts, the rhythm and the length of your video."
+  },
+  {
+   "t": "Sound design on request",
+   "d": "If included, effects and mix are born in the same session as the track, so each leaves room for the other."
+  },
+  {
+   "t": "Collaborations",
+   "d": "When the project calls for it, I bring in musicians I work with."
+  },
+  {
+   "t": "Licensed library",
+   "d": "If an existing track works better for the project, I find it and edit it, with the right licence for the planned channels."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Pitars",
+   "ruolo": "Sound design, music composition and web mix of a corporate video with no voice.",
+   "slug": "pitars",
+   "url": ""
+  },
+  {
+   "nome": "Alfa romeo quadrifoglio",
+   "ruolo": "Music composition, sound design and web mix.",
+   "slug": "alfa-romeo-quadrifoglio",
+   "url": ""
+  },
+  {
+   "nome": "Murano sottovuoto",
+   "ruolo": "Original music for a documentary on Murano glass, with sound design and stereo mix.",
+   "slug": "murano-sottovuoto",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The music edited to the video, WAV 48 kHz 24 bit.",
+  "If included in the quote, sound design and mix with effects and voice.",
+  "On request and by agreement, the music separate from effects and voice."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "We talk to define tone, length, channels and musical references. Then I send you a quote.",
+  "I receive the edit, even a rough one, and the references.",
+  "I propose a musical direction on the video and we develop it with your comments.",
+  "I finish the track on the final edit, mix it and deliver."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Original or library music?",
+   "risposta": [
+    "A library is faster and quality stays high. Original music makes sense when the track has to follow the edit closely or become recognisable for the brand."
+   ]
+  },
+  {
+   "domanda": "How are track licences handled?",
+   "risposta": [
+    "I find the track with the right licence for the planned channels: website, social, advertising or television."
+   ]
+  },
+  {
+   "domanda": "How are the rights to original music handled?",
+   "risposta": [
+    "Channels, territories and duration of use are written in the quote, before we start."
+   ]
+  }
+ ]
+}

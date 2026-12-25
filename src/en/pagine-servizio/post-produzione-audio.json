@@ -1,0 +1,91 @@
+{
+ "titolo": "Audio post-production for video, film and commercials",
+ "indirizzo": "/en/services/audio-post-production",
+ "titolo_seo": "Audio post-production for video, commercials and film | Riccardo Vojvoda",
+ "descrizione_seo": "Audio post-production for commercials, branded content, corporate video, documentary and film: dialogue, sound design, foley, stereo and surround mixing. Remote or on site.",
+ "sottotitolo": "I take your edit to the final master: clean dialogue, effects, music and mix, delivered in the formats the platform requires.",
+ "permalink": "/en/services/audio-post-production/",
+ "chiave": "servizio-post-produzione-audio",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialogue",
+   "d": "Production sound editing, sync, speech cleaning and restoration with iZotope RX. ADR when a line has to be redone."
+  },
+  {
+   "t": "Sound design and foley",
+   "d": "Ambiences, effects and sounds rebuilt in time with the picture: footsteps, cloth, objects, graphics and transitions."
+  },
+  {
+   "t": "Music and voice",
+   "d": "Licensed tracks or original composition. For voice-over: guide voice, casting, recording and editing."
+  },
+  {
+   "t": "Mix and delivery",
+   "d": "Stereo, 5.1 or 7.1 mix, with the level aligned to the destination: for example -14 LUFS for streaming and -23 LUFS for television."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Location sound, dialogue editing, sound design, ADR and foley, from set to post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "CDA, 50 years",
+   "ruolo": "Location sound, dialogue editing, sound design and stereo mix.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "Weldan",
+   "ruolo": "Location sound, dialogue editing, sound design and web mix, with the family's voices as the thread.",
+   "slug": "weldan",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The final mix in WAV 48 kHz 24 bit.",
+  "On request, separate stems, the version without voices for dubbing (M&E) and the 5.1 or 7.1 mix.",
+  "Files in the formats required by web, television, cinema, streaming or planetarium."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You show me the material, or a preview, and we have a short call. Then I send you a quote.",
+  "You send me via cloud the edit as .mov H.264, the AAF of the editing session, the music and any references.",
+  "I work in my studio in Pro Tools, with calibrated stereo and surround monitoring.",
+  "You send your notes by email or chat, or we talk them through on a call. Revision rounds are agreed in the quote.",
+  "You receive the final files."
+ ],
+ "note": [
+  "For location sound, theatre mixes and ADR I am available in person, in Italy and abroad.",
+  "Indicative timing: 1-2 days per video for a commercial, about a week for branded content, 1-2 weeks for a corporate video. For documentaries and films it is agreed with the director and production."
+ ],
+ "domande": [
+  {
+   "domanda": "Sound design or full post-production?",
+   "risposta": [
+    "I can take care of all the audio, from dialogue to mix, or just the sound design: ambiences, effects and foley."
+   ]
+  },
+  {
+   "domanda": "What material do you need?",
+   "risposta": [
+    "The edit as .mov H.264 with the temp audio, AAF with embedded media or in a folder, music already chosen. For documentary and fiction also all the production sound, the sound report and at least 5 seconds of handles per clip."
+   ]
+  },
+  {
+   "domanda": "Can I change the edit after work has started?",
+   "risposta": [
+    "Yes. Conforming the audio session affects timing and cost."
+   ]
+  },
+  {
+   "domanda": "What languages do you work in?",
+   "risposta": [
+    "Italian, English and French, with full command of the text."
+   ]
+  }
+ ]
+}

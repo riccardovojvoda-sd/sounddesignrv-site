@@ -1,0 +1,119 @@
+{
+ "titolo": "Post-production audio pour courts métrages, films et séries",
+ "indirizzo": "/fr/services/post-production-audio-pour-films",
+ "titolo_seo": "Post-production audio pour courts métrages et films | Riccardo Vojvoda",
+ "descrizione_seo": "Post-production audio pour courts métrages, films et séries : montage des dialogues, ADR, bruitages, sound design, mixage stéréo, 5.1 et 7.1, VI pour la distribution.",
+ "sottotitolo": "Du montage définitif à la copie pour la salle ou la plateforme : dialogues, effets, ambiances, bruitages et mixage construits sur le récit.",
+ "permalink": "/fr/services/post-production-audio-pour-films/",
+ "chiave": "servizio-post-produzione-audio-per-film",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialogues",
+   "d": "Montage du son direct, choix des prises, nettoyage et continuité entre les plans. ADR pour les répliques à refaire."
+  },
+  {
+   "t": "Bruitages et effets",
+   "d": "Pas, tissus, objets et ambiances enregistrés et montés scène par scène."
+  },
+  {
+   "t": "Sound design",
+   "d": "Le son qui construit l'espace et la tension de l'histoire."
+  },
+  {
+   "t": "Mixage et livrables",
+   "d": "Mixage stéréo, 5.1 ou 7.1, VI pour les versions doublées, fichiers pour festivals, salles et plateformes."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Prise de son, montage des dialogues, sound design, ADR et bruitages, du plateau à la post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Silvia (2017, court métrage)",
+   "ruolo": "Montage son et mixage.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La fille de Baltimore (2014, court métrage)",
+   "ruolo": "Montage son et mixage.",
+   "slug": "la-fille-de-baltimore",
+   "url": ""
+  },
+  {
+   "nome": "Remembering the Fallen (2014, court métrage)",
+   "ruolo": "Montage son.",
+   "slug": "remembering-the-fallen",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide (2013, court métrage)",
+   "ruolo": "Montage du son direct.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La petite mort (2012, court métrage)",
+   "ruolo": "Montage son et mixage.",
+   "slug": "la-petite-mort",
+   "url": ""
+  },
+  {
+   "nome": "The Condition (2012, court métrage)",
+   "ruolo": "Montage son et mixage.",
+   "slug": "the-condition",
+   "url": ""
+  },
+  {
+   "nome": "Le vent l'emportera (2014, court métrage)",
+   "ruolo": "Montage son, sound design et mixage.",
+   "slug": "le-vent-l-emportera",
+   "url": ""
+  },
+  {
+   "nome": "Flagrant délit (2014, court métrage)",
+   "ruolo": "Montage son, sound design et mixage.",
+   "slug": "flagrant-delit",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Mixage stéréo et, si prévu, 5.1 ou 7.1, en WAV 48 kHz 24 bits.",
+  "VI (musiques et effets sans les voix) et pistes séparées (stems) pour dialogues, musique et effets.",
+  "Les fichiers aux formats demandés par les festivals, le distributeur ou la plateforme."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Nous regardons le montage et parlons du son que la réalisation a en tête. Puis je vous envoie le devis.",
+  "Je reçois le montage définitif, l'AAF avec toutes les pistes audio de chaque clip et au moins 5 secondes de marge, les effets sonores provisoires, tout le son direct et le rapport son.",
+  "Je travaille scène par scène et vous envoie les versions à commenter.",
+  "Nous terminons le mixage, à distance, en studio ou en auditorium, et je prépare les livrables."
+ ],
+ "note": [
+  "Les délais sont fixés avec la réalisation et la production."
+ ],
+ "domande": [
+  {
+   "domanda": "À quelle étape intervenez-vous ?",
+   "risposta": [
+    "Même avant le tournage, pour préparer la prise de son en fonction de la post-production."
+   ]
+  },
+  {
+   "domanda": "Préparez-vous la VI ?",
+   "risposta": [
+    "Oui, pour le doublage et la vente à l'étranger. Il faut la prévoir dès le début : la reconstituer après coup est compliqué."
+   ]
+  },
+  {
+   "domanda": "Assurez-vous aussi la prise de son ?",
+   "risposta": [
+    "Oui, avec mon matériel : Sound Devices MixPre-6 II, Sennheiser MKH 416 et Rode NTG3 sur perche, micros HF Sennheiser et cravates DPA 4060."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "titolo": "Audio pour documentaires",
+ "indirizzo": "/fr/services/audio-pour-documentaires",
+ "titolo_seo": "Audio pour documentaires : prise de son et mixage | Riccardo Vojvoda",
+ "descrizione_seo": "Audio pour documentaires et séries documentaires : prise de son, nettoyage et montage des interviews, sound design, musiques, mixage stéréo et surround, VI.",
+ "sottotitolo": "Des interviews sur le terrain au mixage final : des voix compréhensibles, des ambiances crédibles et un son qui unit images, archives et graphismes.",
+ "permalink": "/fr/services/audio-pour-documentaires/",
+ "chiave": "servizio-audio-per-documentari",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Prise de son",
+   "d": "Enregistrement des interviews et des scènes sur le terrain, en Italie et à l'étranger, jusqu'à 6 entrées."
+  },
+  {
+   "t": "Dialogues",
+   "d": "Montage, nettoyage et restauration de la parole, y compris des sources différentes et des archives."
+  },
+  {
+   "t": "Sound design",
+   "d": "Ambiances, effets et bruitages en stéréo ou surround, montage des musiques et narration."
+  },
+  {
+   "t": "Mixage et versions",
+   "d": "Mixage stéréo, 5.1 ou 7.1 pour le web, le streaming, la télévision ou le cinéma, avec VI pour le doublage."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "CDA, 50 ans",
+   "ruolo": "Prise de son en usine et en cabine de conduite, montage des dialogues, sound design et mixage stéréo.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "CMP Real People",
+   "ruolo": "Tout le son de la série de portraits pour CMP, de la prise de son des interviews à la post-production et au mixage.",
+   "slug": "cmp-real-people",
+   "url": ""
+  },
+  {
+   "nome": "Murano sottovuoto",
+   "ruolo": "Documentaire sur le verre de Murano : musiques originales, sound design, casting et montage de la narration, mixage stéréo.",
+   "slug": "murano-sottovuoto",
+   "url": ""
+  },
+  {
+   "nome": "Hotel Turismo",
+   "ruolo": "Montage son et mixage du documentaire.",
+   "slug": "hotel-turismo",
+   "url": ""
+  },
+  {
+   "nome": "Popenguine",
+   "ruolo": "Post-production audio et mixage du documentaire.",
+   "slug": "popenguine",
+   "url": ""
+  },
+  {
+   "nome": "Autarcie Tiger's II",
+   "ruolo": "Montage son du documentaire.",
+   "slug": "autarcie-tigers-ii",
+   "url": ""
+  },
+  {
+   "nome": "Marine Drive (2014, documentario)",
+   "ruolo": "Montage son et mixage.",
+   "slug": "marine-drive",
+   "url": ""
+  },
+  {
+   "nome": "Tintoretto",
+   "ruolo": "Montage des dialogues du documentaire.",
+   "slug": "tintoretto",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Mixage stéréo et, si prévu, 5.1 ou 7.1, en WAV 48 kHz 24 bits.",
+  "VI (musiques et effets sans les voix) pour les versions doublées.",
+  "Niveau aligné sur la destination : web, streaming, télévision ou cinéma."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Nous regardons ensemble les images, ou des projets similaires si le documentaire reste à tourner, et je prépare le devis.",
+  "Vous m'envoyez le montage définitif, l'AAF avec au moins 5 secondes de marge par clip, tout le son direct, le rapport son, la voix témoin et les musiques.",
+  "Je nettoie les dialogues, construis le son et vous envoie les versions à commenter.",
+  "Je termine le mixage et les livrables."
+ ],
+ "note": [
+  "Les délais sont fixés avec la réalisation et la production."
+ ],
+ "domande": [
+  {
+   "domanda": "Le nettoyage des dialogues est-il compris ?",
+   "risposta": [
+    "Oui : vent, clics et autres défauts habituels de la prise de son se corrigent en post-production."
+   ]
+  },
+  {
+   "domanda": "Pouvez-vous assurer la prise de son ?",
+   "risposta": [
+    "Oui, avec mon matériel : enregistreur Sound Devices MixPre-6 II, micros canon Sennheiser et Rode, micros HF et cravates. Seul ou au sein de l'équipe."
+   ]
+  },
+  {
+   "domanda": "Fournissez-vous le rapport son ?",
+   "risposta": [
+    "Oui, quand j'assure la prise de son : scènes, prises, pistes et notes, pour retrouver vite les prises alternatives en post-production."
+   ]
+  },
+  {
+   "domanda": "Respectez-vous les cahiers des charges des chaînes et plateformes ?",
+   "risposta": [
+    "Oui, envoyez-le moi. Sans indication, les références sont -23 LUFS pour la télévision et -14 LUFS pour le streaming."
+   ]
+  }
+ ]
+}

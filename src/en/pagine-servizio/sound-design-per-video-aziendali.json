@@ -1,0 +1,74 @@
+{
+ "titolo": "Sound design for corporate video",
+ "indirizzo": "/en/services/sound-design-for-corporate-video",
+ "titolo_seo": "Sound design for corporate and product video | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design for corporate and product video: machinery, materials and processes told through sound, foley, effects, voice and mix for web, trade fairs and events.",
+ "sottotitolo": "Machines, materials and people at work: sound makes what the video shows tangible, even when the footage is silent.",
+ "permalink": "/en/services/sound-design-for-corporate-video/",
+ "chiave": "servizio-sound-design-per-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Sound design of processes",
+   "d": "Each production step has its sound, rebuilt with effects and foley in time with the picture."
+  },
+  {
+   "t": "Silent footage",
+   "d": "Video shot without audio, or with unusable audio, fully sounded in post-production."
+  },
+  {
+   "t": "Voice and music",
+   "d": "Voice-over, recorded or synthetic, and library or original music, edited to the timing of the cut."
+  },
+  {
+   "t": "A mix for every use",
+   "d": "Website, social, trade fair, event or presentation: the right level for each destination."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Fitt industrial",
+   "ruolo": "Sound design, foley, effects and stereo mix of an industrial story.",
+   "slug": "fitt-industrial",
+   "url": ""
+  },
+  {
+   "nome": "Mediaprofili",
+   "ruolo": "All the audio, from location sound to mix, for a corporate video on the technology of furniture components.",
+   "slug": "mediaprofili",
+   "url": ""
+  },
+  {
+   "nome": "Emmegi Zincature",
+   "ruolo": "Audio post-production of a corporate video.",
+   "slug": "emmegi-zincature",
+   "url": ""
+  },
+  {
+   "nome": "Savio",
+   "ruolo": "All the audio of the institutional video, from location sound to mix.",
+   "slug": "savio",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The final mix in WAV 48 kHz 24 bit, with the level aligned to the destination.",
+  "On request, separate stems and the version without voice for other languages."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the material, or a preview, and we have a short call. Then I send you a quote.",
+  "I receive via cloud the edit as .mov H.264 and the AAF.",
+  "I send you the first version on video and you collect the company's comments.",
+  "I finish the mix and deliver the files."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Do you also work on silent footage?",
+   "risposta": [
+    "Yes: movements, machinery and ambiences are rebuilt with effects and foley."
+   ]
+  }
+ ]
+}

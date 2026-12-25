@@ -1,0 +1,80 @@
+{
+ "titolo": "Voice-over and dubbing",
+ "indirizzo": "/en/services/voice-over-and-dubbing",
+ "titolo_seo": "Voice-over, voice talent and dubbing for video | Riccardo Vojvoda",
+ "descrizione_seo": "Voice-over and dubbing for commercials, corporate video, documentary and film: voice casting, recording, ADR, editing and mixing in Italian, English and French.",
+ "sottotitolo": "The right voice for your video: from the guide track to the mix, with professional voice talents I have worked with for years.",
+ "permalink": "/en/services/voice-over-and-dubbing/",
+ "chiave": "servizio-voice-over-e-doppiaggio",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Guide voice",
+   "d": "A temporary voice on the approved script, to check timing and tone before recording."
+  },
+  {
+   "t": "Casting",
+   "d": "3-4 voice talents to choose from, each with their quote."
+  },
+  {
+   "t": "Recording and editing",
+   "d": "Direct or remote recording, editing and mixing of the voice to picture."
+  },
+  {
+   "t": "ADR and dubbing",
+   "d": "Lines redone in lip sync, versions in other languages on the M&E."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, foley, narration editing and mix.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "Lainox naboo",
+   "ruolo": "Music selection, sound design, voice mix and stereo mix.",
+   "slug": "lainox-naboo",
+   "url": ""
+  },
+  {
+   "nome": "Lainox Oracle",
+   "ruolo": "Full sound design and mix, Italian version with voice-over.",
+   "slug": "lainox-oracle",
+   "url": ""
+  },
+  {
+   "nome": "Razaball",
+   "ruolo": "All the audio of the commercial for the Kickstarter campaign.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The voice edited and mixed to picture, WAV 48 kHz 24 bit.",
+  "On request, the isolated voice and versions in other languages."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the script, the video and some voice references.",
+  "I prepare the guide voice and the casting proposal.",
+  "We record with the chosen voice talent.",
+  "I edit, mix and deliver."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "In which languages?",
+   "risposta": [
+    "Italian, English and French, with full command of the text. For other languages a native speaker's supervision is needed."
+   ]
+  },
+  {
+   "domanda": "Voice talent or AI voice?",
+   "risposta": [
+    "For commercials I recommend a voice talent. In corporate and training content an AI voice can work well."
+   ]
+  }
+ ]
+}

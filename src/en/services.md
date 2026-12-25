@@ -35,6 +35,42 @@ testaTema: apricot
 </div>
 </div>
 
+## In detail
+
+<div class="servizi-gruppi">
+<div>
+
+### By project
+
+<ul class="servizi-dettaglio">
+<li><a href="/en/services/audio-post-production/">Audio post-production for video, film and commercials</a></li>
+<li><a href="/en/services/sound-design-for-commercials/">Sound design for commercials and advertising</a></li>
+<li><a href="/en/services/sound-design-for-corporate-video/">Sound design for corporate video</a></li>
+<li><a href="/en/services/audio-for-social-media/">Audio for social media and reels</a></li>
+<li><a href="/en/services/audio-for-documentaries/">Audio for documentaries</a></li>
+<li><a href="/en/services/audio-post-production-for-film/">Audio post-production for short films, features and series</a></li>
+<li><a href="/en/services/immersive-audio-installations-museums-planetariums/">Sound design for installations, museums and planetariums</a></li>
+</ul>
+
+</div>
+<div>
+
+### By type of work
+
+<ul class="servizi-dettaglio">
+<li><a href="/en/services/location-sound-recordist/">Location sound recordist</a></li>
+<li><a href="/en/services/dialogue-editing/">Dialogue editing</a></li>
+<li><a href="/en/services/audio-restoration/">Audio restoration and cleaning</a></li>
+<li><a href="/en/services/voice-over-and-dubbing/">Voice-over and dubbing</a></li>
+<li><a href="/en/services/ai-voices/">AI voices</a></li>
+<li><a href="/en/services/audio-mixing-for-video/">Audio mixing for video</a></li>
+<li><a href="/en/services/surround-mixing-5-1-7-1/">5.1 and 7.1 mixing</a></li>
+<li><a href="/en/services/original-music-for-commercials-and-corporate-video/">Original music for commercials and corporate video</a></li>
+</ul>
+
+</div>
+</div>
+
 ## Who I work with
 
 I work alongside directors, video production companies, communication agencies and filmmakers who already have their footage, or are shooting it, and need a sound designer for audio post-production.

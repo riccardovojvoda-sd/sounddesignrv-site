@@ -1,0 +1,119 @@
+{
+ "titolo": "Audio for documentaries",
+ "indirizzo": "/en/services/audio-for-documentaries",
+ "titolo_seo": "Documentary audio: location sound and mixing | Riccardo Vojvoda",
+ "descrizione_seo": "Audio for documentaries and doc series: location sound, interview cleaning and editing, sound design, music, stereo and surround mixing, M&E.",
+ "sottotitolo": "From field interviews to the final mix: clear voices, believable ambiences and a sound that holds together footage, archives and graphics.",
+ "permalink": "/en/services/audio-for-documentaries/",
+ "chiave": "servizio-audio-per-documentari",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Location sound",
+   "d": "Recording interviews and scenes in the field, in Italy and abroad, up to 6 inputs."
+  },
+  {
+   "t": "Dialogue",
+   "d": "Editing, cleaning and restoration of speech, including material from different sources and archives."
+  },
+  {
+   "t": "Sound design",
+   "d": "Ambiences, effects and foley in stereo or surround, music editing and narration."
+  },
+  {
+   "t": "Mix and versions",
+   "d": "Stereo, 5.1 or 7.1 mix for web, streaming, television or cinema, with M&E for dubbing."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "CDA, 50 years",
+   "ruolo": "Location sound in the factory and in the driver's cab, dialogue editing, sound design and stereo mix.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "CMP Real People",
+   "ruolo": "All the audio for CMP's series of portraits, from interview recording to post-production and mix.",
+   "slug": "cmp-real-people",
+   "url": ""
+  },
+  {
+   "nome": "Murano sottovuoto",
+   "ruolo": "Documentary on Murano glass: original music, sound design, narrator casting and editing, stereo mix.",
+   "slug": "murano-sottovuoto",
+   "url": ""
+  },
+  {
+   "nome": "Hotel Turismo",
+   "ruolo": "Sound editing and mix of the documentary.",
+   "slug": "hotel-turismo",
+   "url": ""
+  },
+  {
+   "nome": "Popenguine",
+   "ruolo": "Audio post-production and mix of the documentary.",
+   "slug": "popenguine",
+   "url": ""
+  },
+  {
+   "nome": "Autarcie Tiger's II",
+   "ruolo": "Sound editing of the documentary.",
+   "slug": "autarcie-tigers-ii",
+   "url": ""
+  },
+  {
+   "nome": "Marine Drive (2014, documentario)",
+   "ruolo": "Sound editing and mix.",
+   "slug": "marine-drive",
+   "url": ""
+  },
+  {
+   "nome": "Tintoretto",
+   "ruolo": "Dialogue editing of the documentary.",
+   "slug": "tintoretto",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Stereo mix and, if required, 5.1 or 7.1, WAV 48 kHz 24 bit.",
+  "M&E (music and effects without voices) for dubbed versions.",
+  "Level aligned to the destination: web, streaming, television or cinema."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "We look at the material together, or at similar projects if the documentary is not shot yet, and I prepare a quote.",
+  "You send me the locked edit, the AAF with at least 5 seconds of handles per clip, all the production sound, the sound report, the guide voice and the music.",
+  "I clean the dialogue, build the sound and send you versions to comment on.",
+  "I finish the mix and the deliverables."
+ ],
+ "note": [
+  "Timing is agreed with the director and production."
+ ],
+ "domande": [
+  {
+   "domanda": "Is dialogue cleaning included?",
+   "risposta": [
+    "Yes: wind, clicks and the other typical location sound problems are fixed in post-production."
+   ]
+  },
+  {
+   "domanda": "Can you record the location sound yourself?",
+   "risposta": [
+    "Yes, with my kit: Sound Devices MixPre-6 II recorder, Sennheiser and Rode shotgun microphones, wireless and lavalier mics. On my own or within the crew."
+   ]
+  },
+  {
+   "domanda": "Do you provide a sound report?",
+   "risposta": [
+    "Yes, when I record the location sound: scenes, takes, tracks and notes, to find alternative takes quickly in post."
+   ]
+  },
+  {
+   "domanda": "Do you follow broadcaster and platform specs?",
+   "risposta": [
+    "Yes, send me the specs. Without indications, the references are -23 LUFS for television and -14 LUFS for streaming."
+   ]
+  }
+ ]
+}

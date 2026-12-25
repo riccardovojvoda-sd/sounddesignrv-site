@@ -1,32 +1,40 @@
 ---
 layout: layouts/base.njk
 ---
-{#- Pagina di un servizio (solo italiano). I dati stanno in src/pagine-servizio/<nome>.json, generati dal Google Doc dei testi
+{#- Pagina di un servizio (IT in src/pagine-servizio, EN e FR in src/en|fr/pagine-servizio). I dati stanno in src/pagine-servizio/<nome>.json, generati dal Google Doc dei testi
     con scripts/genera-pagine-servizio.py: cosa comprende, lavori, consegne, come si lavora, domande frequenti (anche come dati strutturati). -#}
-{%- set l = "it" %}
+{%- set l = lang or "it" %}
+{%- set tx = {
+  it: { preventivo: "Chiedi un preventivo", comprende: "Cosa comprende", lavori: "Lavori", portfolio: "Vai al portfolio", kit: "Il kit", ricevi: "Cosa ricevi", faq: "Domande frequenti", altri: "Altri servizi" },
+  en: { preventivo: "Ask for a quote", comprende: "What it includes", lavori: "Work", portfolio: "Go to the portfolio", kit: "The kit", ricevi: "What you get", faq: "Frequently asked questions", altri: "Other services" },
+  fr: { preventivo: "Demander un devis", comprende: "Ce que comprend le service", lavori: "Projets", portfolio: "Voir le portfolio", kit: "Le matériel", ricevi: "Ce que vous recevez", faq: "Questions fréquentes", altri: "Autres services" }
+}[l] %}
+{%- set u = testi[l].url %}
+{%- set nomeServizi = testi[l].menu.servizi %}
+{%- set elencoServizi = serviziElenco if l == "it" else serviziElencoLingue[l] %}
 <script>if(!location.hash){var d=document.documentElement;d.style.scrollBehavior="auto";history.scrollRestoration="manual";var su=function(){window.scrollTo(0,0)};su();document.addEventListener("DOMContentLoaded",su);window.addEventListener("load",function(){su();setTimeout(function(){su();d.style.scrollBehavior=""},150)});window.addEventListener("pageshow",su)}</script>
 <article class="pagina pagina-servizio tema-snow">
   <header class="pagina-testa {{ testaTema | slugTema }}">
     <div class="contenitore">
-      <p class="etichetta"><a href="/servizi/">Servizi</a></p>
+      <p class="etichetta"><a href="{{ u.servizi }}">{{ nomeServizi }}</a></p>
       <h1>{{ titolo }}</h1>
       <p class="pagina-sottotitolo">{{ sottotitolo }}</p>
     </div>
   </header>
   <div class="contenitore pagina-corpo prosa">
-    <p><a class="bottone" href="/contatti/">Chiedi un preventivo</a></p>
-    <h2>Cosa comprende</h2>
+    <p><a class="bottone" href="{{ u.contatti }}">{{ tx.preventivo }}</a></p>
+    <h2>{{ tx.comprende }}</h2>
     <div class="griglia-schede">
       {%- for c in comprende %}
       <div class="scheda-box"><h3>{{ c.t }}</h3><p>{{ c.d }}</p></div>
       {%- endfor %}
     </div>
-    <h2>Lavori</h2>
+    <h2>{{ tx.lavori }}</h2>
     <ul class="griglia-progetti servizio-lavori">
       {%- asyncEach w in lavori %}
       {%- ifAsync w.slug %}
       <li>
-        {%- set p = collections.progetti_tutti | perSlug(w.slug) %}
+        {%- set p = collections["progetti_tutti_" + l] | perSlug(w.slug) %}
         {% include "parti/carta-progetto.njk" %}
         <p class="servizio-ruolo"><strong>{{ w.nome }}</strong>{% if w.ruolo %}: {{ w.ruolo }}{% endif %}</p>
       </li>
@@ -38,12 +46,12 @@ layout: layouts/base.njk
       <li>{% if w.url %}<a href="{{ w.url }}" target="_blank" rel="noopener"><strong>{{ w.nome }}</strong></a>{% else %}<strong>{{ w.nome }}</strong>{% endif %}{% if w.ruolo %}: {{ w.ruolo }}{% endif %}</li>
       {%- endif %}{% endfor %}
     </ul>
-    <p><a href="/portfolio/">Vai al portfolio</a></p>
+    <p><a href="{{ u.portfolio }}">{{ tx.portfolio }}</a></p>
     {%- if kit %}
-    <h2>Il kit</h2>
+    <h2>{{ tx.kit }}</h2>
     {%- for k in kit %}<p>{{ k }}</p>{% endfor %}
     {%- endif %}
-    <h2>Cosa ricevi</h2>
+    <h2>{{ tx.ricevi }}</h2>
     <ul>
       {%- for c in consegne %}<li>{{ c }}</li>{% endfor %}
     </ul>
@@ -52,15 +60,15 @@ layout: layouts/base.njk
       {%- for c in passi %}<li>{{ c }}</li>{% endfor %}
     </ol>
     {%- for n in note %}<p>{{ n }}</p>{% endfor %}
-    <h2>Domande frequenti</h2>
+    <h2>{{ tx.faq }}</h2>
     <div class="faq-elenco">
       {%- for f in domande %}
       <details name="faq"{% if loop.first %} open{% endif %}><summary>{{ f.domanda }}</summary>{% for r in f.risposta %}<p>{{ r }}</p>{% endfor %}</details>
       {%- endfor %}
     </div>
-    <h2>Altri servizi</h2>
+    <h2>{{ tx.altri }}</h2>
     <ul class="servizi-dettaglio">
-      {%- for a in serviziElenco %}{% if a.url != page.url %}<li><a href="{{ a.url }}">{{ a.titolo }}</a></li>{% endif %}{% endfor %}
+      {%- for a in elencoServizi %}{% if a.url != page.url %}<li><a href="{{ a.url }}">{{ a.titolo }}</a></li>{% endif %}{% endfor %}
     </ul>
   </div>
 </article>
@@ -70,7 +78,7 @@ layout: layouts/base.njk
     { "@type": "Service", "name": titolo, "description": descrizione_seo, "url": sito.url + page.url, "areaServed": "IT",
       "provider": { "@type": "Person", "name": "Riccardo Vojvoda", "url": sito.url } },
     { "@type": "BreadcrumbList", "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Servizi", "item": sito.url + "/servizi/" },
+      { "@type": "ListItem", "position": 1, "name": nomeServizi, "item": sito.url + u.servizi },
       { "@type": "ListItem", "position": 2, "name": titolo, "item": sito.url + page.url } ] },
     { "@type": "FAQPage", "mainEntity": domande | faqSchema }
   ]

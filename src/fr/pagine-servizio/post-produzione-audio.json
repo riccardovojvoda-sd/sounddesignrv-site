@@ -1,0 +1,91 @@
+{
+ "titolo": "Post-production audio pour vidéos, films et spots",
+ "indirizzo": "/fr/services/post-production-audio",
+ "titolo_seo": "Post-production audio pour vidéos, spots et films | Riccardo Vojvoda",
+ "descrizione_seo": "Post-production audio pour spots, branded content, vidéos d'entreprise, documentaires et films : dialogues, sound design, bruitages, mixage stéréo et surround. À distance ou sur place.",
+ "sottotitolo": "Je mène votre montage jusqu'au master final : dialogues propres, effets, musique et mixage, livrés aux formats demandés par la plateforme.",
+ "permalink": "/fr/services/post-production-audio/",
+ "chiave": "servizio-post-produzione-audio",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialogues",
+   "d": "Montage du son direct, synchronisation, nettoyage et restauration de la parole avec iZotope RX. ADR quand une réplique est à refaire."
+  },
+  {
+   "t": "Sound design et bruitages",
+   "d": "Ambiances, effets et bruits refaits au rythme des images : pas, tissus, objets, graphismes et transitions."
+  },
+  {
+   "t": "Musique et voix",
+   "d": "Titres sous licence ou composition originale. Pour la voix off : voix témoin, casting, enregistrement et montage."
+  },
+  {
+   "t": "Mixage et livraison",
+   "d": "Mixage stéréo, 5.1 ou 7.1, au niveau de la destination : par exemple -14 LUFS pour le streaming et -23 LUFS pour la télévision."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Prise de son, montage des dialogues, sound design, ADR et bruitages, du plateau à la post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "CDA, 50 ans",
+   "ruolo": "Prise de son, montage des dialogues, sound design et mixage stéréo.",
+   "slug": "cda-50-il-viaggio",
+   "url": ""
+  },
+  {
+   "nome": "Weldan",
+   "ruolo": "Prise de son, montage des dialogues, sound design et mixage web, avec les voix de la famille comme fil conducteur.",
+   "slug": "weldan",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage final en WAV 48 kHz 24 bits.",
+  "Sur demande, les pistes séparées (stems), la version sans les voix pour le doublage (VI) et le mixage 5.1 ou 7.1.",
+  "Les fichiers aux formats demandés par le web, la télévision, le cinéma, le streaming ou le planétarium."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous me montrez les images, ou un aperçu, et nous faisons un court appel. Puis je vous envoie le devis.",
+  "Vous m'envoyez par le cloud le montage en .mov H.264, l'AAF de la session de montage, les musiques et les éventuelles références.",
+  "Je travaille dans mon studio sur Pro Tools, avec une écoute calibrée en stéréo et surround.",
+  "Vous m'écrivez vos corrections par mail ou par messagerie, ou nous en parlons au téléphone. Le nombre d'allers-retours est fixé au devis.",
+  "Vous recevez les fichiers finaux."
+ ],
+ "note": [
+  "Pour la prise de son, le mixage en auditorium et l'ADR, je me déplace, en Italie et à l'étranger.",
+  "Délais indicatifs : 1 à 2 jours par vidéo pour un spot, environ une semaine pour un branded content, 1 à 2 semaines pour une vidéo d'entreprise. Pour les documentaires et les films, ils sont fixés avec la réalisation et la production."
+ ],
+ "domande": [
+  {
+   "domanda": "Sound design ou post-production complète ?",
+   "risposta": [
+    "Je peux m'occuper de tout le son, des dialogues au mixage, ou seulement du sound design : ambiances, effets et bruitages."
+   ]
+  },
+  {
+   "domanda": "De quels éléments avez-vous besoin ?",
+   "risposta": [
+    "Le montage en .mov H.264 avec le son témoin, l'AAF avec les médias intégrés ou dans un dossier, les musiques déjà choisies. Pour le documentaire et la fiction, aussi tout le son direct, le rapport son et au moins 5 secondes de marge par clip."
+   ]
+  },
+  {
+   "domanda": "Puis-je modifier le montage une fois le travail commencé ?",
+   "risposta": [
+    "Oui. Le recalage de la session audio a un effet sur les délais et le coût."
+   ]
+  },
+  {
+   "domanda": "Dans quelles langues travaillez-vous ?",
+   "risposta": [
+    "En italien, anglais et français, avec une pleine maîtrise du texte."
+   ]
+  }
+ ]
+}

@@ -33,7 +33,11 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("progetti_tutti", (api) => api.getFilteredByTag("progetti").sort(perOrdine));
   eleventyConfig.addCollection("progetti", (api) => api.getFilteredByTag("progetti").filter(inPortfolio).sort(perOrdine));
   eleventyConfig.addCollection("progetti_it", (api) => api.getFilteredByTag("progetti").filter(inPortfolio).sort(perOrdine));
-  for (const l of ["en", "fr", "es"]) eleventyConfig.addCollection("progetti_" + l, (api) => api.getFilteredByTag("progetti_" + l).sort(perOrdine));
+  eleventyConfig.addCollection("progetti_tutti_it", (api) => api.getFilteredByTag("progetti").sort(perOrdine));
+  for (const l of ["en", "fr", "es"]) {
+    eleventyConfig.addCollection("progetti_" + l, (api) => api.getFilteredByTag("progetti_" + l).filter(inPortfolio).sort(perOrdine));
+    eleventyConfig.addCollection("progetti_tutti_" + l, (api) => api.getFilteredByTag("progetti_" + l).sort(perOrdine));
+  }
   // Pagine dei video completi dei reel (src/video/, fuori dal portfolio): in ordine di serie e puntata
   eleventyConfig.addCollection("video_reel", (api) => api.getFilteredByTag("video_reel").sort(perOrdine));
   // Approfondimenti (it) e Insights (en), dal più recente. Bozze e date future restano fuori: vedi lib/articoli.js

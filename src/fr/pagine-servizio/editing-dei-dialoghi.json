@@ -1,0 +1,73 @@
+{
+ "titolo": "Montage des dialogues",
+ "indirizzo": "/fr/services/montage-des-dialogues",
+ "titolo_seo": "Montage des dialogues et nettoyage de la voix | Riccardo Vojvoda",
+ "descrizione_seo": "Montage des dialogues pour films, documentaires et vidéos d'entreprise : choix des prises, synchronisation, nettoyage de la parole, continuité de ton et d'ambiance entre les plans.",
+ "sottotitolo": "Les voix sont au centre de presque toutes les vidéos : on doit les comprendre, et le passage d'un plan à l'autre ne doit pas s'entendre.",
+ "permalink": "/fr/services/montage-des-dialogues/",
+ "chiave": "servizio-editing-dei-dialoghi",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Organisation du son direct",
+   "d": "Synchronisation et choix du meilleur micro pour chaque réplique, perche ou HF."
+  },
+  {
+   "t": "Choix des prises",
+   "d": "Les répliques abîmées par un bruit sont remplacées par celles d'une autre prise."
+  },
+  {
+   "t": "Continuité",
+   "d": "Ton et ambiance homogènes entre les plans, avec des fonds d'air sous les coupes."
+  },
+  {
+   "t": "Nettoyage",
+   "d": "Bruits, claquements, respirations et réverbération réduits avec iZotope RX."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Prise de son, montage des dialogues, sound design, ADR et bruitages.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Iso Rivolta Chronicles",
+   "ruolo": "Prise de son et sound design de la série documentaire An Italian Garage.",
+   "slug": "iso-rivolta-chronicles",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide",
+   "ruolo": "Montage du son direct du court métrage de Frédéric Carpentier, Palme d'or au Festival de Hyères.",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La session Pro Tools avec les dialogues organisés pour le mixage, ou les dialogues déjà mixés à l'image si le mixage est prévu."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez le montage, nous définissons l'intervention et je vous envoie le devis. La réduction du bruit de fond à large bande se fait en général au mixage.",
+  "Je reçois l'AAF avec au moins 5 secondes de marge par clip, tout le son direct et le rapport son.",
+  "Je monte les dialogues, retire clics et autres défauts, fluidifie les raccords et vous envoie la version à écouter.",
+  "Je livre la session, ou le mixage s'il est prévu."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Faut-il tout le son direct ?",
+   "risposta": [
+    "Oui : les prises alternatives et les autres micros servent à remplacer les répliques abîmées."
+   ]
+  },
+  {
+   "domanda": "Quelle marge faut-il dans l'AAF ?",
+   "risposta": [
+    "Au moins 5 secondes par clip, pour travailler les ambiances et les fondus."
+   ]
+  }
+ ]
+}

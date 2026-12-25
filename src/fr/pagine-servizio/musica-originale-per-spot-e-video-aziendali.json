@@ -1,0 +1,81 @@
+{
+ "titolo": "Musique originale pour spots et vidéos d'entreprise",
+ "indirizzo": "/fr/services/musique-originale-pour-spots-et-videos-d-entreprise",
+ "titolo_seo": "Musique originale pour spots et vidéos d'entreprise | Riccardo Vojvoda",
+ "descrizione_seo": "Musique originale composée à l'image pour spots, vidéos d'entreprise et branded content. Ou titres de bibliothèque sous licence. Sound design et mixage sur devis.",
+ "sottotitolo": "Composée à l'image, au rythme du montage. Le sound design et le mixage s'ajoutent sur devis.",
+ "permalink": "/fr/services/musique-originale-pour-spots-et-videos-d-entreprise/",
+ "chiave": "servizio-musica-originale-per-spot-e-video-aziendali",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Composition à l'image",
+   "d": "La musique suit les coupes, le rythme et la durée de votre vidéo."
+  },
+  {
+   "t": "Sound design sur devis",
+   "d": "S'ils sont prévus, effets et mixage naissent dans la même session que le morceau, pour que chacun laisse de la place à l'autre."
+  },
+  {
+   "t": "Collaborations",
+   "d": "Quand le projet le demande, je fais appel à des musiciens avec qui je travaille."
+  },
+  {
+   "t": "Bibliothèque sous licence",
+   "d": "Si un titre existant convient mieux au projet, je le cherche et le monte, avec la licence adaptée aux canaux prévus."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Pitars",
+   "ruolo": "Sound design, composition musicale et mixage web d'une vidéo d'entreprise sans voix.",
+   "slug": "pitars",
+   "url": ""
+  },
+  {
+   "nome": "Alfa romeo quadrifoglio",
+   "ruolo": "Composition musicale, sound design et mixage web.",
+   "slug": "alfa-romeo-quadrifoglio",
+   "url": ""
+  },
+  {
+   "nome": "Murano sottovuoto",
+   "ruolo": "Musiques originales pour un documentaire sur le verre de Murano, avec sound design et mixage stéréo.",
+   "slug": "murano-sottovuoto",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "La musique montée sur la vidéo, en WAV 48 kHz 24 bits.",
+  "S'ils sont prévus au devis, le sound design et le mixage avec effets et voix.",
+  "Sur demande et après accord, la musique séparée des effets et de la voix."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Nous échangeons pour définir le ton, la durée, les canaux de diffusion et les références musicales. Puis je vous envoie le devis.",
+  "Je reçois le montage, même provisoire, et les références.",
+  "Je vous propose une direction musicale sur la vidéo et nous la développons avec vos retours.",
+  "Je termine le morceau sur le montage définitif, je le mixe et le livre."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Musique originale ou de bibliothèque ?",
+   "risposta": [
+    "La bibliothèque est plus rapide et la qualité reste élevée. La musique originale a du sens quand le morceau doit suivre le montage de près ou devenir reconnaissable pour la marque."
+   ]
+  },
+  {
+   "domanda": "Comment sont gérées les licences des titres ?",
+   "risposta": [
+    "Je cherche le titre avec la licence adaptée aux canaux prévus : site, réseaux sociaux, publicité ou télévision."
+   ]
+  },
+  {
+   "domanda": "Comment sont réglés les droits de la musique originale ?",
+   "risposta": [
+    "Canaux, territoires et durée d'utilisation sont inscrits au devis, avant de commencer."
+   ]
+  }
+ ]
+}

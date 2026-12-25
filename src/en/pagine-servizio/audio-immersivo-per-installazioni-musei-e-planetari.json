@@ -1,0 +1,61 @@
+{
+ "titolo": "Sound design for installations, museums and planetariums",
+ "indirizzo": "/en/services/immersive-audio-installations-museums-planetariums",
+ "titolo_seo": "Immersive audio for planetariums, museums and installations | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design and multichannel mixing for planetariums, museums, exhibitions and installations: soundscapes made for the space, from timbral research to technical delivery.",
+ "sottotitolo": "The sound of a space: soundscapes designed for the room, the dome or the visitor's path, mixed on the speakers that are actually there.",
+ "permalink": "/en/services/immersive-audio-installations-museums-planetariums/",
+ "chiave": "servizio-audio-immersivo-per-installazioni-musei-e-planetari",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Soundscapes",
+   "d": "Layered sound built on the story and on the visitor's path."
+  },
+  {
+   "t": "Multichannel mix",
+   "d": "5.1, 7.1 or the format of the system, adapted to the acoustics of the space."
+  },
+  {
+   "t": "Voice and music",
+   "d": "Narration, recorded or synthetic, and selected or composed music."
+  },
+  {
+   "t": "Technical delivery",
+   "d": "Files in the format required by the planetarium, museum or exhibition builder."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "Music selection, AI voice-over, 5.1 sound design, 5.1 and 7.1 mix of an immersive planetarium film, distributed in the United States and China.",
+   "slug": "arcadia-earth",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The mix in the system's format, WAV 48 kHz 24 bit, with stereo versions for promotion and previews."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the project, the floor plan and the specs of the audio system. I send you a quote.",
+  "I build the soundscape and let you hear it in the studio or as a stereo reduction.",
+  "I mix in the system's format.",
+  "Where needed, I fine-tune the mix on site."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "What do you need to know about the system?",
+   "risposta": [
+    "Number and position of the speakers, file format and technical specifications."
+   ]
+  },
+  {
+   "domanda": "Can the sound be adapted to a space that is already set up?",
+   "risposta": [
+    "The mix takes the acoustics of the venue into account and, where possible, is fine-tuned on site."
+   ]
+  }
+ ]
+}

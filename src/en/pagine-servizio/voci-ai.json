@@ -1,0 +1,74 @@
+{
+ "titolo": "AI voices",
+ "indirizzo": "/en/services/ai-voices",
+ "titolo_seo": "AI voices for corporate video and training | Riccardo Vojvoda",
+ "descrizione_seo": "Voice-over with synthetic AI voices for corporate video, e-learning and institutional content: voice choice and design, pronunciation, intonation and mix to picture.",
+ "sottotitolo": "A synthetic voice sounds good when someone directs it: I choose the voice, take care of pronunciation and intonation and mix it like a recorded voice.",
+ "permalink": "/en/services/ai-voices/",
+ "chiave": "servizio-voci-ai",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Voice design",
+   "d": "Choosing or designing the voice that suits the brand and the content."
+  },
+  {
+   "t": "Direction",
+   "d": "Pronunciation, pauses and intonation corrected sentence by sentence."
+  },
+  {
+   "t": "Multiple languages",
+   "d": "The same voice in Italian, English, French and other languages."
+  },
+  {
+   "t": "Mix",
+   "d": "The voice mixed with music and effects, at the right level for the destination."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "AI voice, music selection, sound editing and web mix.",
+   "slug": "adria-were-ready",
+   "url": ""
+  },
+  {
+   "nome": "Arcadia earth",
+   "ruolo": "AI voice-over for an immersive planetarium film.",
+   "slug": "arcadia-earth",
+   "url": ""
+  },
+  {
+   "nome": "Casa della Comunità",
+   "ruolo": "Voice casting, sound design and mix of the TV commercial.",
+   "slug": "casa-della-comunita",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The voice mixed to picture, WAV 48 kHz 24 bit.",
+  "On request, the isolated voice and versions in other languages."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the script, the video and some references.",
+  "I propose 2-3 voices on your script.",
+  "I direct the chosen voice and mix it to picture.",
+  "I collect your notes and deliver."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "For what content do you recommend it?",
+   "risposta": [
+    "Corporate video, training and institutional content, especially with many languages or frequent updates."
+   ]
+  },
+  {
+   "domanda": "Can the voice of a real person be used?",
+   "risposta": [
+    "Yes, but only with their written consent."
+   ]
+  }
+ ]
+}

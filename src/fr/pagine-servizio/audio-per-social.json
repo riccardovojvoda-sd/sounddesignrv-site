@@ -1,0 +1,74 @@
+{
+ "titolo": "Audio pour les réseaux sociaux et les reels",
+ "indirizzo": "/fr/services/audio-pour-les-reseaux-sociaux",
+ "titolo_seo": "Audio pour réseaux sociaux, reels et vidéos verticales | Riccardo Vojvoda",
+ "descrizione_seo": "Sound design et mixage pour reels, vidéos verticales et campagnes sociales : un son qui accroche dès les premières secondes, une voix claire même au téléphone, le bon niveau pour chaque plateforme.",
+ "sottotitolo": "Une vidéo sociale s'écoute au téléphone, souvent à faible volume : le son doit accrocher tout de suite et la voix se comprendre dès la première seconde.",
+ "permalink": "/fr/services/audio-pour-les-reseaux-sociaux/",
+ "chiave": "servizio-audio-per-social",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Sound design court",
+   "d": "Des effets calés sur les coupes, les graphismes et les textes, pensés pour la durée d'un reel."
+  },
+  {
+   "t": "Voix",
+   "d": "Nettoyage et mixage de la voix, même enregistrée au téléphone. Voix IA quand elles ont un sens."
+  },
+  {
+   "t": "Musique",
+   "d": "Des titres de bibliothèque avec la licence adaptée aux réseaux sociaux, coupés à la durée."
+  },
+  {
+   "t": "Séries et versions",
+   "d": "Une identité sonore cohérente sur toutes les vidéos d'une campagne, avec les versions pour chaque format."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Connubia, Tavoli da vivere",
+   "ruolo": "Choix et montage musical, sound design et mixage stéréo d'une série de reels.",
+   "slug": "connubia",
+   "url": ""
+  },
+  {
+   "nome": "Ponte 1948, Fast Food Series",
+   "ruolo": "Choix musical, sound design et mixage stéréo de trois spots.",
+   "slug": "ponte-1948-fast-food-series",
+   "url": ""
+  },
+  {
+   "nome": "Adria, We're ready",
+   "ruolo": "Voix IA, choix musical, montage son et mixage web.",
+   "slug": "adria-were-ready",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Le mixage en WAV 48 kHz 24 bits, au niveau des plateformes.",
+  "Sur demande, la vidéo exportée avec le son définitif et les versions pour les différents formats."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez les vidéos, le brief et les canaux de diffusion. Je vous envoie le devis pour une vidéo ou pour la série.",
+  "Je reçois les montages, même par lots.",
+  "Je vous envoie les versions à commenter.",
+  "Je livre des fichiers prêts à publier."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "À quel niveau livrez-vous pour Instagram et TikTok ?",
+   "risposta": [
+    "Autour de -14 LUFS."
+   ]
+  },
+  {
+   "domanda": "Travaillez-vous sur des vidéos de quelques secondes ?",
+   "risposta": [
+    "Oui, seules ou en série : dans un reel, le son travaille dès la première image."
+   ]
+  }
+ ]
+}

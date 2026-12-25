@@ -1,0 +1,82 @@
+{
+ "titolo": "Audio mixing for video",
+ "indirizzo": "/en/services/audio-mixing-for-video",
+ "titolo_seo": "Audio mixing for video: stereo, 5.1 and 7.1 | Riccardo Vojvoda",
+ "descrizione_seo": "Audio mixing for video, commercials, film and social content: clear voice, balanced music and effects, correct level for web and TV, stereo, 5.1 and 7.1.",
+ "sottotitolo": "Voice, music and effects in balance, at the right level for the channel where the video will be released.",
+ "permalink": "/en/services/audio-mixing-for-video/",
+ "chiave": "servizio-mix-audio-per-video",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Speech cleaning",
+   "d": "Dialogue editing and reduction of noise and reverb before the mix."
+  },
+  {
+   "t": "Balance",
+   "d": "The voice stays clear, music and effects have their space."
+  },
+  {
+   "t": "Loudness",
+   "d": "Perceived level, measured and aligned to the destination standard: for example -14 LUFS for streaming and -23 LUFS for television."
+  },
+  {
+   "t": "Stereo and surround",
+   "d": "Stereo, 5.1 and 7.1 mixes, on calibrated monitoring in my studio."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Weldan",
+   "ruolo": "Location sound, dialogue editing, sound design and web mix.",
+   "slug": "weldan",
+   "url": ""
+  },
+  {
+   "nome": "Ballantyne raw diamond",
+   "ruolo": "Sound design, foley, narration editing and mix, stereo mix.",
+   "slug": "ballantyne-raw-diamond",
+   "url": ""
+  },
+  {
+   "nome": "The missing head",
+   "ruolo": "Dialogue editing, sound design and stereo mix of the trailer.",
+   "slug": "the-missing-head",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "The final mix in WAV 48 kHz 24 bit.",
+  "On request, stems, M&E and multichannel mix."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "You send me the video and tell me where it will be released. I prepare a quote.",
+  "I receive the edit as .mov H.264 and the AAF, with the original music files.",
+  "I mix and send you a version to listen to.",
+  "I collect your notes and deliver the files."
+ ],
+ "note": [
+  "I am available to attend mixes in a dubbing theatre."
+ ],
+ "domande": [
+  {
+   "domanda": "How many LUFS do you deliver?",
+   "risposta": [
+    "It depends on the destination: as a reference, -14 LUFS for streaming and -23 LUFS for television."
+   ]
+  },
+  {
+   "domanda": "Can you work from the exported video only?",
+   "risposta": [
+    "Yes, with less room to intervene than with an AAF with separate tracks."
+   ]
+  },
+  {
+   "domanda": "What if the edit changes?",
+   "risposta": [
+    "The audio session is conformed again, with an effect on timing and cost."
+   ]
+  }
+ ]
+}

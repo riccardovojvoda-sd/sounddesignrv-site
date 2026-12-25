@@ -1,0 +1,77 @@
+{
+ "titolo": "Location sound recordist",
+ "indirizzo": "/en/services/location-sound-recordist",
+ "titolo_seo": "Location sound recordist in Italy and abroad | Riccardo Vojvoda",
+ "descrizione_seo": "Location sound recordist with a full kit for documentaries, fiction, interviews, branded content, commercials and corporate video, in Italy and abroad, up to 6 inputs.",
+ "sottotitolo": "Good location sound saves time and money in post-production: voices should be recorded well on set.",
+ "permalink": "/en/services/location-sound-recordist/",
+ "chiave": "servizio-fonico-di-presa-diretta",
+ "testaTema": "apricot",
+ "comprende": [
+  {
+   "t": "Recording on set",
+   "d": "Boom and wireless mics, up to 6 simultaneous inputs."
+  },
+  {
+   "t": "Interviews",
+   "d": "Hidden or visible microphones, as needed."
+  },
+  {
+   "t": "Ambiences and wild takes",
+   "d": "Room tone and sounds of the place, useful for editing and sound design."
+  },
+  {
+   "t": "Sound report",
+   "d": "The log of scenes, takes and tracks, to find everything in post-production."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Location sound on the set of a feature film, through to post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "An Italian Garage, The Iso Rivolta Chronicles",
+   "ruolo": "Recording interviews and engines for an eight-episode docu-series.",
+   "slug": "iso-rivolta-chronicles",
+   "url": ""
+  },
+  {
+   "nome": "FCA Heritage",
+   "ruolo": "Location sound and full audio post-production on all seven videos, original music on six of the seven.",
+   "slug": "fca-heritage",
+   "url": ""
+  }
+ ],
+ "kit": [
+  "Sound Devices MixPre-6 II, Sennheiser MKH 416 and Rode NTG3 on a 3.5 m Gitzo boom pole with Rycote Blimp, 3 Sennheiser EW100 G3, DPA 4060 and Rode lavaliers, Zoom F2 BT for plant mics, Sony MDR-7506 and Sennheiser HD-25 headphones."
+ ],
+ "consegne": [
+  "The production sound files in WAV 48 kHz 24 bit, with the sound report.",
+  "On request, dialogue editing and mix."
+ ],
+ "titoloPassi": "How it works",
+ "passi": [
+  "You send me dates, locations and type of shoot. I send you a quote.",
+  "Site visit or call to understand the spaces and the shots.",
+  "I record on set, on my own or within the crew, in Italy and abroad.",
+  "I hand over the files at the end of each day."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "Do you record on your own?",
+   "risposta": [
+    "Yes, on my own or within the crew, with boom and wireless mics close to the voice."
+   ]
+  },
+  {
+   "domanda": "Do you also work abroad?",
+   "risposta": [
+    "Yes, in Italy and abroad."
+   ]
+  }
+ ]
+}

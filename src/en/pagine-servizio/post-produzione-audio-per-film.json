@@ -1,0 +1,119 @@
+{
+ "titolo": "Audio post-production for short films, features and series",
+ "indirizzo": "/en/services/audio-post-production-for-film",
+ "titolo_seo": "Audio post-production for short and feature films | Riccardo Vojvoda",
+ "descrizione_seo": "Audio post-production for short films, features and series: dialogue editing, ADR, foley, sound design, stereo, 5.1 and 7.1 mixing, M&E for distribution.",
+ "sottotitolo": "From locked picture to the master for theatres or platforms: dialogue, effects, ambiences, foley and mix built around the story.",
+ "permalink": "/en/services/audio-post-production-for-film/",
+ "chiave": "servizio-post-produzione-audio-per-film",
+ "testaTema": "flax",
+ "comprende": [
+  {
+   "t": "Dialogue",
+   "d": "Production sound editing, take selection, cleaning and continuity between shots. ADR for lines to be redone."
+  },
+  {
+   "t": "Foley and effects",
+   "d": "Footsteps, cloth, objects and ambiences recorded and edited scene by scene."
+  },
+  {
+   "t": "Sound design",
+   "d": "The sound that builds the space and the tension of the story."
+  },
+  {
+   "t": "Mix and deliverables",
+   "d": "Stereo, 5.1 or 7.1 mix, M&E for dubbed versions, files for festivals, theatres and platforms."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Subdermal",
+   "ruolo": "Location sound, dialogue editing, sound design, ADR and foley, from set to post-production.",
+   "slug": "sottopelle",
+   "url": ""
+  },
+  {
+   "nome": "Silvia (2017, short film)",
+   "ruolo": "Sound editing and mix.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La fille de Baltimore (2014, short film)",
+   "ruolo": "Sound editing and mix.",
+   "slug": "la-fille-de-baltimore",
+   "url": ""
+  },
+  {
+   "nome": "Remembering the Fallen (2014, short film)",
+   "ruolo": "Sound editing.",
+   "slug": "remembering-the-fallen",
+   "url": ""
+  },
+  {
+   "nome": "A cheval dans une maison vide (2013, short film)",
+   "ruolo": "Production sound editing.",
+   "slug": "",
+   "url": ""
+  },
+  {
+   "nome": "La petite mort (2012, short film)",
+   "ruolo": "Sound editing and mix.",
+   "slug": "la-petite-mort",
+   "url": ""
+  },
+  {
+   "nome": "The Condition (2012, short film)",
+   "ruolo": "Sound editing and mix.",
+   "slug": "the-condition",
+   "url": ""
+  },
+  {
+   "nome": "Le vent l'emportera (2014, short film)",
+   "ruolo": "Sound editing, sound design and mix.",
+   "slug": "le-vent-l-emportera",
+   "url": ""
+  },
+  {
+   "nome": "Flagrant délit (2014, short film)",
+   "ruolo": "Sound editing, sound design and mix.",
+   "slug": "flagrant-delit",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Stereo mix and, if required, 5.1 or 7.1, WAV 48 kHz 24 bit.",
+  "M&E (music and effects without voices) and separate stems for dialogue, music and effects.",
+  "Files in the formats required by festivals, distributor or platform."
+ ],
+ "titoloPassi": "How we work remotely",
+ "passi": [
+  "We watch the edit and talk about the sound the director has in mind. Then I send you a quote.",
+  "I receive the locked edit, the AAF with all the audio tracks of each clip and at least 5 seconds of handles, the temp sound effects, all the production sound and the sound report.",
+  "I work scene by scene and send you versions to comment on.",
+  "We finish the mix, remotely, in the studio or in a theatre, and I prepare the deliverables."
+ ],
+ "note": [
+  "Timing is agreed with the director and production."
+ ],
+ "domande": [
+  {
+   "domanda": "At what stage do you join a project?",
+   "risposta": [
+    "Even before shooting, to plan the location sound with post-production in mind."
+   ]
+  },
+  {
+   "domanda": "Do you prepare the M&E?",
+   "risposta": [
+    "Yes, for dubbing and international sales. It should be planned from the start: rebuilding it later is complicated."
+   ]
+  },
+  {
+   "domanda": "Do you also record location sound?",
+   "risposta": [
+    "Yes, with my kit: Sound Devices MixPre-6 II, Sennheiser MKH 416 and Rode NTG3 on a boom, Sennheiser wireless mics and DPA 4060 lavaliers."
+   ]
+  }
+ ]
+}

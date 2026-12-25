@@ -1,0 +1,68 @@
+{
+ "titolo": "Restauration et nettoyage audio",
+ "indirizzo": "/fr/services/restauration-audio",
+ "titolo_seo": "Restauration audio et nettoyage de la voix | Riccardo Vojvoda",
+ "descrizione_seo": "Restauration audio d'interviews, de son direct et d'enregistrements bruités : réduction du bruit, des ronflements et de la réverbération, retouche spectrale, reconstruction de la voix par intelligence artificielle.",
+ "sottotitolo": "Bruit de fond, ronflements, réverbération, chocs, voix noyées dans la circulation. Les traitements automatiques ne suffisent pas : j'analyse le matériel, je vous dis ce qui est faisable et je travaille à la main là où il le faut.",
+ "permalink": "/fr/services/restauration-audio/",
+ "chiave": "servizio-restauro-audio",
+ "testaTema": "verdigris",
+ "comprende": [
+  {
+   "t": "Réduction du bruit",
+   "d": "Souffle, ventilateurs, climatisation et ronflements électriques, atténués jusqu'à la limite au-delà de laquelle la voix s'abîme."
+  },
+  {
+   "t": "Réverbération",
+   "d": "L'écho de la pièce réduit pour ramener la voix au premier plan."
+  },
+  {
+   "t": "Retouche spectrale",
+   "d": "Chocs, sonneries, pas et voix d'autres personnes retirés son par son."
+  },
+  {
+   "t": "Reconstruction de la voix",
+   "d": "Quand le nettoyage ne suffit pas, la voix est reconstruite par intelligence artificielle, avec l'accord de la personne, en gardant timbre, accent et cadence."
+  }
+ ],
+ "lavori": [
+  {
+   "nome": "Le matériel à restaurer est confidentiel et n'apparaît pas dans le portfolio.",
+   "ruolo": "",
+   "slug": "",
+   "url": ""
+  }
+ ],
+ "consegne": [
+  "Un essai sur un extrait, avec l'explication du résultat possible.",
+  "L'audio restauré en WAV 48 kHz 24 bits, prêt pour le mixage ou déjà mixé sur la vidéo."
+ ],
+ "titoloPassi": "Comment se passe le travail à distance",
+ "passi": [
+  "Vous m'envoyez un extrait de l'enregistrement.",
+  "J'analyse le matériel et je fais un essai payant sur l'extrait.",
+  "Si l'essai vous convainc, je vous envoie le devis pour l'ensemble, avec le résultat possible.",
+  "Je restaure tout le matériel et livre les fichiers."
+ ],
+ "note": [],
+ "domande": [
+  {
+   "domanda": "L'essai est-il payant ?",
+   "risposta": [
+    "Oui : il comprend l'analyse et la restauration de l'extrait et définit le résultat possible avant le devis."
+   ]
+  },
+  {
+   "domanda": "Jusqu'où peut-on réduire le bruit ?",
+   "risposta": [
+    "Tant que la voix reste naturelle."
+   ]
+  },
+  {
+   "domanda": "Et si la voix est couverte par le bruit ?",
+   "risposta": [
+    "On peut envisager la reconstruction par intelligence artificielle, si le texte est connu ou s'il existe d'autres enregistrements de la même voix."
+   ]
+  }
+ ]
+}

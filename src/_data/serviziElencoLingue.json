@@ -1,0 +1,156 @@
+{
+ "en": [
+  {
+   "slug": "post-produzione-audio",
+   "titolo": "Audio post-production for video, film and commercials",
+   "url": "/en/services/audio-post-production/"
+  },
+  {
+   "slug": "sound-design-per-spot",
+   "titolo": "Sound design for commercials and advertising",
+   "url": "/en/services/sound-design-for-commercials/"
+  },
+  {
+   "slug": "musica-originale-per-spot-e-video-aziendali",
+   "titolo": "Original music for commercials and corporate video",
+   "url": "/en/services/original-music-for-commercials-and-corporate-video/"
+  },
+  {
+   "slug": "audio-per-documentari",
+   "titolo": "Audio for documentaries",
+   "url": "/en/services/audio-for-documentaries/"
+  },
+  {
+   "slug": "mix-audio-per-video",
+   "titolo": "Audio mixing for video",
+   "url": "/en/services/audio-mixing-for-video/"
+  },
+  {
+   "slug": "sound-design-per-video-aziendali",
+   "titolo": "Sound design for corporate video",
+   "url": "/en/services/sound-design-for-corporate-video/"
+  },
+  {
+   "slug": "post-produzione-audio-per-film",
+   "titolo": "Audio post-production for short films, features and series",
+   "url": "/en/services/audio-post-production-for-film/"
+  },
+  {
+   "slug": "audio-per-social",
+   "titolo": "Audio for social media and reels",
+   "url": "/en/services/audio-for-social-media/"
+  },
+  {
+   "slug": "restauro-audio",
+   "titolo": "Audio restoration and cleaning",
+   "url": "/en/services/audio-restoration/"
+  },
+  {
+   "slug": "editing-dei-dialoghi",
+   "titolo": "Dialogue editing",
+   "url": "/en/services/dialogue-editing/"
+  },
+  {
+   "slug": "voice-over-e-doppiaggio",
+   "titolo": "Voice-over and dubbing",
+   "url": "/en/services/voice-over-and-dubbing/"
+  },
+  {
+   "slug": "mix-surround-5-1-e-7-1",
+   "titolo": "5.1 and 7.1 mixing",
+   "url": "/en/services/surround-mixing-5-1-7-1/"
+  },
+  {
+   "slug": "voci-ai",
+   "titolo": "AI voices",
+   "url": "/en/services/ai-voices/"
+  },
+  {
+   "slug": "fonico-di-presa-diretta",
+   "titolo": "Location sound recordist",
+   "url": "/en/services/location-sound-recordist/"
+  },
+  {
+   "slug": "audio-immersivo-per-installazioni-musei-e-planetari",
+   "titolo": "Sound design for installations, museums and planetariums",
+   "url": "/en/services/immersive-audio-installations-museums-planetariums/"
+  }
+ ],
+ "fr": [
+  {
+   "slug": "post-produzione-audio",
+   "titolo": "Post-production audio pour vidéos, films et spots",
+   "url": "/fr/services/post-production-audio/"
+  },
+  {
+   "slug": "sound-design-per-spot",
+   "titolo": "Sound design pour spots et publicité",
+   "url": "/fr/services/sound-design-publicitaire/"
+  },
+  {
+   "slug": "musica-originale-per-spot-e-video-aziendali",
+   "titolo": "Musique originale pour spots et vidéos d'entreprise",
+   "url": "/fr/services/musique-originale-pour-spots-et-videos-d-entreprise/"
+  },
+  {
+   "slug": "audio-per-documentari",
+   "titolo": "Audio pour documentaires",
+   "url": "/fr/services/audio-pour-documentaires/"
+  },
+  {
+   "slug": "mix-audio-per-video",
+   "titolo": "Mixage audio pour la vidéo",
+   "url": "/fr/services/mixage-audio-pour-la-video/"
+  },
+  {
+   "slug": "sound-design-per-video-aziendali",
+   "titolo": "Sound design pour vidéos d'entreprise",
+   "url": "/fr/services/sound-design-videos-d-entreprise/"
+  },
+  {
+   "slug": "post-produzione-audio-per-film",
+   "titolo": "Post-production audio pour courts métrages, films et séries",
+   "url": "/fr/services/post-production-audio-pour-films/"
+  },
+  {
+   "slug": "audio-per-social",
+   "titolo": "Audio pour les réseaux sociaux et les reels",
+   "url": "/fr/services/audio-pour-les-reseaux-sociaux/"
+  },
+  {
+   "slug": "restauro-audio",
+   "titolo": "Restauration et nettoyage audio",
+   "url": "/fr/services/restauration-audio/"
+  },
+  {
+   "slug": "editing-dei-dialoghi",
+   "titolo": "Montage des dialogues",
+   "url": "/fr/services/montage-des-dialogues/"
+  },
+  {
+   "slug": "voice-over-e-doppiaggio",
+   "titolo": "Voix off et doublage",
+   "url": "/fr/services/voix-off-et-doublage/"
+  },
+  {
+   "slug": "mix-surround-5-1-e-7-1",
+   "titolo": "Mixage 5.1 et 7.1",
+   "url": "/fr/services/mixage-5-1-et-7-1/"
+  },
+  {
+   "slug": "voci-ai",
+   "titolo": "Voix par intelligence artificielle",
+   "url": "/fr/services/voix-ia/"
+  },
+  {
+   "slug": "fonico-di-presa-diretta",
+   "titolo": "Ingénieur du son de tournage",
+   "url": "/fr/services/ingenieur-du-son-de-tournage/"
+  },
+  {
+   "slug": "audio-immersivo-per-installazioni-musei-e-planetari",
+   "titolo": "Sound design pour installations, musées et planétariums",
+   "url": "/fr/services/audio-immersif-installations-musees-planetariums/"
+  }
+ ]
+}
