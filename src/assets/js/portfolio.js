@@ -18,10 +18,13 @@
   function haRuolo(li, r) { return !r || (" " + li.dataset.ruoli + " ").indexOf(" " + r + " ") >= 0; }
   function haGenere(li, g) { return !g || (" " + li.dataset.genere + " ").indexOf(" " + g + " ") > -1; }
 
+  function inVista(li, g) { return haGenere(li, g) && (!!g || !li.hasAttribute("data-extra")); }
+  var selezione = document.querySelector("[data-selezione]");
+
   function applica(cambiaGenere) {
     var n = 0;
     voci.forEach(function (li) {
-      var ok = haGenere(li, stato.genere) && haRuolo(li, stato.ruolo);
+      var ok = inVista(li, stato.genere) && haRuolo(li, stato.ruolo);
       li.hidden = !ok;
       if (ok) n++;
     });
@@ -35,7 +38,7 @@
         if (b.tagName === "BUTTON") b.setAttribute("aria-pressed", attivo);
         else if (attivo) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
         var quanti = voci.filter(function (li) {
-          return chi === "genere" ? haGenere(li, v) && haRuolo(li, stato.ruolo) : haRuolo(li, v) && haGenere(li, stato.genere);
+          return chi === "genere" ? inVista(li, v) && haRuolo(li, stato.ruolo) : haRuolo(li, v) && inVista(li, stato.genere);
         }).length;
         var num = b.querySelector(".chip-n");
         if (num) num.textContent = quanti;
@@ -44,6 +47,7 @@
     });
     conta.textContent = n === 1 ? conta.dataset.uno : conta.dataset.molti.replace("{n}", n);
     vuoto.hidden = n > 0;
+    if (selezione) selezione.textContent = stato.genere ? selezione.dataset.genere : selezione.dataset.tutti;
     azzera.hidden = !(stato.genere || stato.ruolo);
 
     var chipGenere = box.querySelector("[data-gruppo=genere] .chip[data-v='" + stato.genere + "']");

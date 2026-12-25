@@ -94,7 +94,7 @@ module.exports = {
       nota: "Sound design e mix in tutti i progetti.",
       conta: "{n} progetti", conta1: "1 progetto", nessuno: "Nessun progetto con questa combinazione.", azzera: "Azzera i filtri",
       video: "video", inEvidenza: "Progetti in evidenza", tuttiI: "Vai al portfolio",
-      selezione: "Ho lasciato fuori i lavori simili tra loro o meno rappresentativi.", selezioneLink: "Se ti serve un esempio più vicino al tuo progetto, scrivimi."
+      selezione: "Una selezione dei lavori: scegliendo un genere ne vedi altri.", selezioneGenere: "Una selezione dei lavori di questo genere.", selezioneLink: "Se ti serve un esempio più vicino al tuo progetto, scrivimi."
     },
     en: {
       url: "/en/portfolio/", titolo: "Portfolio", occhiello: "Selected work",
@@ -105,7 +105,7 @@ module.exports = {
       nota: "Sound design and mixing on every project.",
       conta: "{n} projects", conta1: "1 project", nessuno: "No project matches this combination.", azzera: "Clear filters",
       video: "videos", inEvidenza: "Featured projects", tuttiI: "Go to the portfolio",
-      selezione: "I have left out work that repeats itself or shows less of how I work.", selezioneLink: "If you need an example closer to your project, get in touch."
+      selezione: "A selection of work: pick a genre to see more.", selezioneGenere: "A selection of my work in this genre.", selezioneLink: "If you need an example closer to your project, get in touch."
     },
     fr: {
       url: "/fr/portfolio/", titolo: "Portfolio", occhiello: "Projets choisis",
@@ -116,7 +116,7 @@ module.exports = {
       nota: "Sound design et mixage sur tous les projets.",
       conta: "{n} projets", conta1: "1 projet", nessuno: "Aucun projet ne correspond à cette combinaison.", azzera: "Effacer les filtres",
       video: "vidéos", inEvidenza: "Projets à la une", tuttiI: "Voir le portfolio",
-      selezione: "J'ai écarté les projets trop proches entre eux ou moins représentatifs.", selezioneLink: "Si vous cherchez un exemple plus proche de votre projet, écrivez-moi."
+      selezione: "Une sélection de projets : choisissez un genre pour en voir d’autres.", selezioneGenere: "Une sélection de projets de ce genre.", selezioneLink: "Si vous cherchez un exemple plus proche de votre projet, écrivez-moi."
     }
   }
 };
