@@ -1,7 +1,6 @@
 // Rimandi dentro le schede progetto e le pagine video (dal 21/10/2026): chi arriva da un video deve trovare
 // servizi, guide, contatti e altri lavori senza tornare al menu.
 // Per genere: la domanda del riquadro contatto e il "profilo" con cui lib/correlati.js sceglie le guide.
-// Servizi: le ancore dei quattro riquadri "Cosa faccio" in servizi.md (uguali nelle tre lingue).
 module.exports = {
   generi: {
     spot: {
@@ -21,13 +20,31 @@ module.exports = {
       it: "Chiudiamo insieme l'audio del tuo film", en: "Let's finish your film's sound together", fr: "Finalisons ensemble le son de votre film"
     }
   },
+  // Ogni collegamento porta alla pagina di servizio dettagliata, col suo nome (25/12/2026). Qui sotto: nome della pagina (slug IT).
   servizi: {
-    "post-produzione": { it: "Post-produzione audio completa", en: "Full audio post-production", fr: "Post-production audio complète" },
-    "presa-diretta": { it: "Fonica di presa diretta", en: "Location sound recording", fr: "Prise de son directe" },
-    "installazioni": { it: "Sound design per installazioni e planetari", en: "Sound design for installations and planetariums", fr: "Sound design pour installations et planétariums" },
-    "voce": { it: "Voce: speaker, voice over, voci AI", en: "Voice: voice-over, casting, AI voices", fr: "Voix : voix off, casting, voix IA" },
-    // quinto riquadro di Servizi, approvato da Riccardo il 13/11/2026
-    "musica": { it: "Musica: composizione e ricerca musicale", en: "Music: composition and music supervision", fr: "Musique : composition et recherche musicale" }
+    "presa-diretta": "fonico-di-presa-diretta",
+    "installazioni": "audio-immersivo-per-installazioni-musei-e-planetari",
+    "voce": "voice-over-e-doppiaggio",
+    "musica": "musica-originale-per-spot-e-video-aziendali"
+  },
+  // il primo collegamento ("post-produzione", sempre presente) dipende dal tipo di lavoro
+  postPerGenere: {
+    spot: "sound-design-per-spot", branded: "post-produzione-audio",
+    corporate: "sound-design-per-video-aziendali", film: "post-produzione-audio-per-film"
+  },
+  // eccezioni per singolo lavoro: i documentari, e Arcadia che ha già la pagina delle installazioni
+  postPerProgetto: {
+    "arcadia-earth": "post-produzione-audio",
+    "autarcie-tigers-ii": "audio-per-documentari",
+    "cda-50-il-viaggio": "audio-per-documentari",
+    "fca-heritage": "audio-per-documentari",
+    "hotel-turismo": "audio-per-documentari",
+    "iso-rivolta-chronicles": "audio-per-documentari",
+    "marine-drive": "audio-per-documentari",
+    "murano-sottovuoto": "audio-per-documentari",
+    "popenguine": "audio-per-documentari",
+    "the-missing-head": "audio-per-documentari",
+    "tintoretto": "audio-per-documentari"
   },
   // ruolo del portfolio -> riquadro di Servizi (la post-produzione c'è sempre)
   ruoloServizio: { "presa-diretta": "presa-diretta", voce: "voce", composizione: "musica", selezione: "musica" },

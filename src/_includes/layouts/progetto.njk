@@ -90,7 +90,10 @@ og_type: article
         <p class="scheda-servizi-titolo">{{ tr.servizi }}</p>
         <ul>
           {%- for s in serv %}
-          <li><a href="{{ t.url.servizi }}#{{ s }}">{{ rimandi.servizi[s][l] }}</a></li>
+          {%- if s == "post-produzione" %}{% set pagina = rimandi.postPerProgetto[page.fileSlug] or rimandi.postPerGenere[gen] or "post-produzione-audio" %}{% else %}{% set pagina = rimandi.servizi[s] %}{% endif %}
+          {%- for v in (serviziElenco if l == "it" else serviziElencoLingue[l]) %}{% if v.slug == pagina %}
+          <li><a href="{{ v.url }}">{{ v.titolo }}</a></li>
+          {%- endif %}{% endfor %}
           {%- endfor %}
         </ul>
       </div>
