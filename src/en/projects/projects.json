@@ -1,6 +1,12 @@
 {
   "layout": "layouts/progetto.njk",
-  "tags": ["progetti_en"],
+  "tags": [
+    "progetti_en"
+  ],
   "permalink": "/en/projects/{{ page.fileSlug }}/",
-  "eleventyComputed": { "chiave": "progetto-{{ page.fileSlug }}" }
+  "eleventyComputed": {
+    "chiave": "progetto-{{ page.fileSlug }}",
+    "titolo_seo": "{{ brand | safe }}: {{ titolo | safe }} | Sound Design RV",
+    "descrizione_seo": "{{ brand | safe }}, {{ categoria | safe }}. {{ ruolo | safe }}"
+  }
 }
