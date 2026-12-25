@@ -8,7 +8,7 @@ crediti: "Corporate video | Production: CROMO"
 categoria: "Corporate video"
 ruolo: "Music selection and editing - sound design - voice-over casting - stereo mix - Italian and English versions"
 tema: apricot
-immagine: dvo-sitland.jpg
+immagine: dvo-sitland-guanto.jpg
 video:
   - youtube: _j6lOAyTnyU
     pubblicato: 2025-11-10T03:40:19-08:00

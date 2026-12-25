@@ -8,7 +8,7 @@ crediti: "Vidéo d'entreprise | Production : CROMO"
 categoria: "Vidéo d'entreprise"
 ruolo: "Choix et montage musical - sound design - casting voix off - mixage stéréo - versions italienne et anglaise"
 tema: apricot
-immagine: dvo-sitland.jpg
+immagine: dvo-sitland-guanto.jpg
 video:
   - youtube: _j6lOAyTnyU
     pubblicato: 2025-11-10T03:40:19-08:00
