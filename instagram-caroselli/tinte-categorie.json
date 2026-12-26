@@ -97,7 +97,8 @@
       "S15",
       "S25",
       "S46",
-      "S47"
+      "S47",
+      "S59"
     ],
     "sounddesign": [
       "S11",
@@ -131,6 +132,7 @@
     "sound-logo-pmi": "S14",
     "rumore-denoise": "S19",
     "timecode-ciak-sincrono": "S25",
-    "licenza-brano-famoso": "S55"
+    "licenza-brano-famoso": "S55",
+    "take-audio-set-montaggio": "S59"
   }
 }
