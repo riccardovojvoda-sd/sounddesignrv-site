@@ -8,7 +8,7 @@ crediti: "Video di prodotto | Committente: Lainox"
 categoria: Branded content
 ruolo: "Sound design completo e mix, versione italiana con voice over."
 tema: flax
-immagine: lainox-oracle.jpg
+immagine: lainox-oracle-pilota.jpg
 video:
   - youtube: AbCh3bkep60
     titolo: "Lainox Oracle, versione italiana"

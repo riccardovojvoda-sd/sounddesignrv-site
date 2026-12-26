@@ -8,7 +8,7 @@ crediti: "Vidéo de produit | Commanditaire : Lainox"
 categoria: "Branded content"
 ruolo: "Sound design complet et mixage, version italienne avec voix off."
 tema: flax
-immagine: lainox-oracle.jpg
+immagine: lainox-oracle-pilota.jpg
 video:
   - youtube: AbCh3bkep60
     titolo: "Lainox Oracle, versione italiana"

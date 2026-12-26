@@ -8,7 +8,7 @@ crediti: "Product video | Client: Lainox"
 categoria: "Branded content"
 ruolo: "Full sound design and mix, Italian version with voice-over."
 tema: flax
-immagine: lainox-oracle.jpg
+immagine: lainox-oracle-pilota.jpg
 video:
   - youtube: AbCh3bkep60
     titolo: "Lainox Oracle, versione italiana"
