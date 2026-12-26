@@ -8,7 +8,7 @@ crediti: "Video corporate | Agenzia: Mattia Balsamini | Produzione: CROMO"
 categoria: "Video corporate"
 ruolo: "Sound design - mix stereo"
 tema: jet
-immagine: federlegno-fla-plus.jpg
+immagine: federlegno-saldatore.jpg
 video:
   - youtube: OYEDIgbGJg4
     pubblicato: 2025-01-27T02:12:04-08:00
