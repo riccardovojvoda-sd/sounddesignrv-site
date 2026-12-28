@@ -2,8 +2,9 @@
 titolo: "A quanti LUFS va consegnato un video? Instagram, YouTube, TV e cinema a confronto"
 parola_evidenziata: "LUFS"
 titolo_seo: "A quanti LUFS va consegnato un video? Instagram, YouTube, TV e cinema | Riccardo Vojvoda"
-descrizione_seo: "I livelli di loudness per ogni destinazione di un video: -14 LUFS per YouTube e social, -23 LUFS per la TV europea (EBU R128), -24 LUFS in Italia (AGCOM), -27 LKFS dialoghi per Netflix, sala calibrata al cinema. Con il true peak e cosa fanno le piattaforme al file."
+descrizione_seo: "I livelli di loudness per ogni destinazione di un video: -14 LUFS per YouTube e social, -23 LUFS per la TV europea (EBU R128), spesso -24 LUFS in Italia, -27 LKFS dialoghi per Netflix, sala calibrata al cinema. Con il true peak e cosa fanno le piattaforme al file."
 date: 2026-09-24
+aggiornato: 2026-12-28
 copertina: lufs-video-loudness-resolve.jpg
 copertinaAlt: "Loudness meter con il preset YouTube: loudness integrata a -14 LUFS e true peak a -1,7 dBTP"
 copertinaCredito: "Schermata: Fairlight, DaVinci Resolve"
@@ -16,7 +17,7 @@ domande_faq:
   - d: "A quanti LUFS va consegnato un video per YouTube, Instagram e TikTok?"
     r: "A -14 LUFS di loudness integrata, con i picchi a -1 dBTP. YouTube abbassa i video più forti e non alza quelli più deboli. Meta e TikTok non pubblicano un valore ufficiale, ma le misure si raggruppano intorno a -14 LUFS."
   - d: "A quanti LUFS va consegnato uno spot per la TV italiana?"
-    r: "A -24 LUFS di loudness integrata, tolleranza ±0,5 LU, true peak massimo -2 dBTP, come prevede la delibera AGCOM 219/09/CSP. Il riferimento europeo EBU R128 chiede -23 LUFS e -1 dBTP; per gli spot la loudness a breve termine non deve superare -18 LUFS."
+    r: "Di solito a -24 LUFS di loudness integrata, tolleranza ±0,5 LU, true peak massimo -2 dBTP. Il valore esatto lo dà la scheda tecnica dell'emittente. Il riferimento europeo EBU R128 chiede -23 LUFS e -1 dBTP; per gli spot la loudness a breve termine non deve superare -18 LUFS."
   - d: "Quanti LKFS chiede Netflix?"
     r: "-27 LKFS ±2 misurati sui soli dialoghi, con true peak massimo -2 dBTP. Amazon Prime Video chiede -24 LKFS ±2 sul programma intero."
   - d: "Esiste un livello in LUFS per il cinema?"
@@ -28,7 +29,7 @@ Il LUFS (Loudness Unit Full Scale) misura quanto forte si sente un programma nel
 
 <div class="riquadro">
 
-**La risposta in breve.** YouTube e social -14 LUFS / -1 dBTP · web e fiere -16 / -14 · TV europea -23 LUFS / -1 dBTP con short-term massimo -18 per gli spot · TV italiana -24 LUFS / -2 dBTP (AGCOM) · Netflix -27 LKFS sui dialoghi / -2 dBTP · cinema sala calibrata, trailer Leq(m) 85.
+**La risposta in breve.** YouTube e social -14 LUFS / -1 dBTP · web e fiere -16 / -14 · TV europea -23 LUFS / -1 dBTP con short-term massimo -18 per gli spot · TV italiana di solito -24 LUFS / -2 dBTP, decide l'emittente · Netflix -27 LKFS sui dialoghi / -2 dBTP · cinema sala calibrata, trailer Leq(m) 85.
 
 </div>
 
@@ -40,7 +41,7 @@ Il LUFS (Loudness Unit Full Scale) misura quanto forte si sente un programma nel
 | Instagram, Facebook, TikTok | -14 LUFS (stima) | -1 dBTP | nessun valore ufficiale |
 | Sito web, fiera, presentazione | -16 / -14 LUFS | -1 dBTP | prassi |
 | TV e spot TV in Europa | -23 LUFS (±0,5 LU) | -1 dBTP | EBU R128 |
-| TV e spot TV in Italia | -24 LUFS (±0,5 LU) | -2 dBTP | AGCOM 219/09/CSP |
+| TV e spot TV in Italia | di solito -24 LUFS (±0,5 LU) | -2 dBTP | Scheda tecnica dell'emittente |
 | TV USA | -24 LKFS | -2 dBTP | ATSC A/85 |
 | Netflix | -27 LKFS (±2) sui dialoghi | -2 dBTP | Netflix |
 | Podcast (Apple) | -16 LUFS | -1 dBTP | Apple |
@@ -66,7 +67,7 @@ Non c'è normalizzazione: il file si sente esattamente come è stato consegnato.
 
 In Europa le emittenti applicano la raccomandazione **EBU R128**: loudness integrata **-23 LUFS**, tolleranza ±0,5 LU (±1 LU per il live), true peak massimo **-1 dBTP**. Per gli spot e i contenuti brevi vale anche il limite della loudness a breve termine (short-term) a **-18 LUFS**, così uno spot non può risultare più forte del programma in cui è inserito. Il file fuori tolleranza viene rifiutato o rinormalizzato dalla messa in onda, e nel secondo caso il risultato non lo controlla nessuno.
 
-**In Italia** vale la delibera **AGCOM 219/09/CSP**, nata proprio per il volume degli spot: stessa misura (ITU-R BS.1770), ma loudness integrata **-24 LUFS**, tolleranza ±0,5 LU, true peak massimo **-2 dBTP**. È il riferimento delle emittenti italiane, RAI compresa: un master per la TV italiana va consegnato a -24, non a -23.
+**In Italia** c'è la delibera **AGCOM 219/09/CSP**, nata proprio per il volume degli spot. Misura la loudness secondo ITU-R BS.1770 e confronta ogni spot con il livello medio del canale nei cinque giorni precedenti, senza fissare un valore in LUFS. Il numero di consegna lo dà la scheda tecnica dell'emittente o di chi distribuisce lo spot: di solito **-24 LUFS**, tolleranza ±0,5 LU, true peak massimo **-2 dBTP**, ma può valere anche il -23 europeo. La scheda va chiesta prima di chiudere il mix.
 
 Ogni emittente ha le sue specifiche di consegna (formato, tracce, layout audio): meglio chiederle prima di mixare, non dopo.
 
@@ -96,6 +97,7 @@ Basta il file finale e la lista delle destinazioni. La misura di loudness integr
 
 <ul class="fonti">
 <li>AGCOM, delibera 219/09/CSP (agcom.it)</li>
+<li>XR Global, specifiche e requisiti di trasmissione per l'Italia (helpcenter.xr.global)</li>
 <li>EBU R 128 v5.0, "Loudness normalisation and permitted maximum level of audio signals" e supplemento s2 sui contenuti brevi (tech.ebu.ch)</li>
 <li>ATSC A/85, "Techniques for Establishing and Maintaining Audio Loudness for Digital Television"</li>
 <li>Netflix Partner Help Center, "Sound Mix Specifications and Best Practices"</li>

@@ -4,6 +4,7 @@ parola_evidenziata: "preventivo"
 titolo_seo: "Quanto costa il sound design di uno spot? Le variabili del preventivo | Riccardo Vojvoda"
 descrizione_seo: "Cosa entra nel preventivo audio di uno spot: tipo di video, destinazioni e versioni, materiale di partenza, voce, musica e licenze, sound design, mix per TV, radio e web, revisioni. Le informazioni da mandare per avere un preventivo preciso al primo giro."
 date: 2026-11-17
+aggiornato: 2026-12-28
 copertina: preventivo-bilancia-cuffie-fogli.jpg
 copertinaAlt: "Bilancia d'ottone su una scrivania di studio: da una parte una cuffia, dall'altra una pila di fogli"
 copertinaCredito: ""
@@ -74,7 +75,7 @@ Un numero di giri di revisione inclusi, di solito due, scritto in una clausola, 
 
 ## Consegne
 
-Ogni canale ha le sue specifiche. Per la TV italiana la delibera AGCOM 219/09/CSP chiede -24 LUFS con true peak a -2 dBTP; per la radio di solito basta un master unico, con versioni dedicate se un'emittente chiede specifiche diverse; web e social hanno valori ancora diversi. Tutti i livelli sono nella [guida ai LUFS per destinazione](/guide/a-quanti-lufs-consegnare-un-video-instagram-youtube-tv-cinema/). Sapere fin dall'inizio dove andrà lo spot evita mix rifatti dopo.
+Ogni canale ha le sue specifiche. Per la TV italiana di solito si consegna a -24 LUFS con true peak a -2 dBTP, e il valore esatto lo dà la scheda dell'emittente; per la radio di solito basta un master unico, con versioni dedicate se un'emittente chiede specifiche diverse; web e social hanno valori ancora diversi. Tutti i livelli sono nella [guida ai LUFS per destinazione](/guide/a-quanti-lufs-consegnare-un-video-instagram-youtube-tv-cinema/). Sapere fin dall'inizio dove andrà lo spot evita mix rifatti dopo.
 
 ## Cosa aggiunge il sound design
 
@@ -89,7 +90,7 @@ Per un preventivo sul tuo spot, [scrivimi](/contatti/) con il video o con il bri
 ## Fonti
 
 <ul class="fonti">
-<li>AGCOM, delibera 219/09/CSP sul volume dei messaggi pubblicitari (agcom.it)</li>
+<li>XR Global, specifiche e requisiti di trasmissione per l'Italia (helpcenter.xr.global)</li>
 <li>EBU, raccomandazione R 128 sulla normalizzazione della loudness (tech.ebu.ch)</li>
 <li>Artlist, termini della licenza e coperture per TV, radio e web (artlist.io)</li>
 <li>Epidemic Sound, piani e coperture delle licenze per la pubblicità (epidemicsound.com)</li>

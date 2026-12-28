@@ -3,7 +3,7 @@ titolo: "Audio stems for video: what they are and why to always ask for them"
 parola_evidenziata: "Audio stems"
 titolo_seo: "Audio stems for video: what they are, which to ask for and how to use them | Riccardo Vojvoda"
 descrizione_seo: "What the audio stems of a video are, which ones get delivered (voice, music, effects, M&E), how they are prepared, and how to put them back together with the right gain and limiter. And why to ask for them in the brief."
-date: 2027-02-09
+date: 2027-02-02
 copertina: stem-audio-tre-gruppi-colorati.jpg
 copertinaAlt: "Three groups of thin rods, teal, orange and red, in a white room seen from above, with one person standing among the rows"
 copertinaCredito: "AI-generated image (FLUX.2)"

@@ -3,7 +3,7 @@ titolo: "Stem audio per il video: cosa sono e perché chiederli sempre alla cons
 parola_evidenziata: "Stem audio"
 titolo_seo: "Stem audio per il video: cosa sono, quali chiedere e come usarli | Riccardo Vojvoda"
 descrizione_seo: "Cosa sono gli stem audio di un video, quali si consegnano (voce, musica, effetti, M&E), come si preparano e come rimetterli insieme con il guadagno e il limiter giusti. E perché chiederli già nel brief."
-date: 2027-02-09
+date: 2027-02-02
 copertina: stem-audio-tre-gruppi-colorati.jpg
 copertinaAlt: "Tre gruppi di aste sottili, verde acqua, arancio e rosso, in una stanza bianca vista dall'alto, con una persona in piedi tra le file"
 copertinaCredito: "Immagine generata con l'AI (FLUX.2)"

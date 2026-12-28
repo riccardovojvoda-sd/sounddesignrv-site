@@ -3,7 +3,7 @@ titolo: "Stems audio pour la vidéo : ce que c'est et pourquoi toujours les dema
 parola_evidenziata: "Stems audio"
 titolo_seo: "Stems audio pour la vidéo : ce que c'est, lesquels demander et comment les utiliser | Riccardo Vojvoda"
 descrizione_seo: "Ce que sont les stems audio d'une vidéo, lesquels sont livrés (voix, musique, effets, M&E), comment ils se préparent et comment les réassembler avec le bon gain et le bon limiteur. Et pourquoi les demander dès le brief."
-date: 2027-02-09
+date: 2027-02-02
 copertina: stem-audio-tre-gruppi-colorati.jpg
 copertinaAlt: "Trois groupes de tiges fines, turquoise, orange et rouge, dans une pièce blanche vue d'en haut, avec une personne debout entre les rangées"
 copertinaCredito: "Image générée par IA (FLUX.2)"

@@ -4,6 +4,7 @@ parola_evidenziata: "devis"
 titolo_seo: "Combien coûte le sound design d'un spot ? Les variables du devis | Riccardo Vojvoda"
 descrizione_seo: "Ce qui entre dans le devis audio d'un spot : type de vidéo, diffusion et versions, matériel de départ, voix, musique et licences, sound design, mixage pour la TV, la radio et le web, révisions. Les informations à envoyer pour un devis précis du premier coup."
 date: 2026-11-17
+aggiornato: 2026-12-28
 copertina: preventivo-bilancia-cuffie-fogli.jpg
 copertinaAlt: "Une balance en laiton sur un bureau de studio : d'un côté un casque, de l'autre une pile de feuilles"
 copertinaCredito: ""
@@ -74,7 +75,7 @@ Un nombre de tours de révision inclus, en général deux, écrit dans une claus
 
 ## Livraisons
 
-Chaque canal a ses spécifications. Pour la TV italienne, la délibération AGCOM 219/09/CSP demande -24 LUFS avec un true peak à -2 dBTP ; pour la radio, un master unique suffit en général, avec des versions dédiées si une station demande des spécifications différentes ; le web et les réseaux sociaux ont encore d'autres valeurs. Tous les niveaux sont dans le [guide sur les LUFS par diffusion](/fr/guides/a-combien-de-lufs-livrer-une-video-instagram-youtube-tv-cinema/). Savoir dès le départ où ira le spot évite de refaire des mixages ensuite.
+Chaque canal a ses spécifications. Pour la TV italienne, on livre en général à -24 LUFS avec un true peak à -2 dBTP, et la valeur exacte figure dans la fiche de la chaîne ; pour la radio, un master unique suffit en général, avec des versions dédiées si une station demande des spécifications différentes ; le web et les réseaux sociaux ont encore d'autres valeurs. Tous les niveaux sont dans le [guide sur les LUFS par diffusion](/fr/guides/a-combien-de-lufs-livrer-une-video-instagram-youtube-tv-cinema/). Savoir dès le départ où ira le spot évite de refaire des mixages ensuite.
 
 ## Ce qu'apporte le sound design
 
@@ -89,7 +90,7 @@ Pour un devis sur votre spot, [écrivez-moi](/fr/contact/) avec la vidéo ou le 
 ## Sources
 
 <ul class="fonti">
-<li>AGCOM, délibération 219/09/CSP sur le volume des messages publicitaires (agcom.it)</li>
+<li>XR Global, spécifications de diffusion pour l'Italie (helpcenter.xr.global)</li>
 <li>EBU, recommandation R 128 sur la normalisation de la loudness (tech.ebu.ch)</li>
 <li>Artlist, conditions de licence et couvertures pour la TV, la radio et le web (artlist.io)</li>
 <li>Epidemic Sound, offres et couvertures des licences pour la publicité (epidemicsound.com)</li>

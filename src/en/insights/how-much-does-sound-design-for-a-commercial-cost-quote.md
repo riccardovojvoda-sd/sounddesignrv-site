@@ -4,6 +4,7 @@ parola_evidenziata: "quote"
 titolo_seo: "How much does sound design for a commercial cost? The variables behind the quote | Riccardo Vojvoda"
 descrizione_seo: "What goes into the audio quote for a commercial: type of video, destinations and versions, starting material, voice, music and licences, sound design, mix for TV, radio and web, revisions. The information to send for an accurate quote on the first round."
 date: 2026-11-17
+aggiornato: 2026-12-28
 copertina: preventivo-bilancia-cuffie-fogli.jpg
 copertinaAlt: "A brass scale on a studio desk: headphones on one side, a stack of papers on the other"
 copertinaCredito: ""
@@ -74,7 +75,7 @@ A number of included revision rounds, usually two, written into a clause, and an
 
 ## Deliverables
 
-Each channel has its own specs. For Italian TV, AGCOM resolution 219/09/CSP requires -24 LUFS with true peak at -2 dBTP; for radio a single master is usually enough, with dedicated versions if a station asks for different specs; web and social media have different values again. All the levels are in the [guide to LUFS by destination](/en/insights/what-lufs-to-deliver-a-video-instagram-youtube-tv-cinema/). Knowing from the start where the commercial will go avoids redoing mixes later.
+Each channel has its own specs. For Italian TV, delivery is usually at -24 LUFS with true peak at -2 dBTP, and the exact value is in the broadcaster's specs; for radio a single master is usually enough, with dedicated versions if a station asks for different specs; web and social media have different values again. All the levels are in the [guide to LUFS by destination](/en/insights/what-lufs-to-deliver-a-video-instagram-youtube-tv-cinema/). Knowing from the start where the commercial will go avoids redoing mixes later.
 
 ## What sound design adds
 
@@ -89,7 +90,7 @@ For a quote on your commercial, [write to me](/en/contact/) with the video or th
 ## Sources
 
 <ul class="fonti">
-<li>AGCOM, resolution 219/09/CSP on the loudness of advertising (agcom.it)</li>
+<li>XR Global, Italy broadcast specifications and requirements (helpcenter.xr.global)</li>
 <li>EBU, recommendation R 128 on loudness normalisation (tech.ebu.ch)</li>
 <li>Artlist, licence terms and coverage for TV, radio and web (artlist.io)</li>
 <li>Epidemic Sound, plans and licence coverage for advertising (epidemicsound.com)</li>
