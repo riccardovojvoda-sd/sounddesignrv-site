@@ -98,7 +98,9 @@
       "S25",
       "S46",
       "S47",
-      "S59"
+      "S59",
+      "S57",
+      "S60"
     ],
     "sounddesign": [
       "S11",
@@ -133,6 +135,11 @@
     "rumore-denoise": "S19",
     "timecode-ciak-sincrono": "S25",
     "licenza-brano-famoso": "S55",
-    "take-audio-set-montaggio": "S59"
+    "take-audio-set-montaggio": "S59",
+    "metadata-registratore": "S60",
+    "sincronizzare-audio-clip": "S57",
+    "musica-ai-spot": "S17",
+    "stem-audio-video": "S29",
+    "spot-tante-versioni": "S20"
   }
 }
