@@ -1,0 +1,40 @@
+{
+ "cartella": "metadata-registratore",
+ "pref": "metadata",
+ "nomecover": "Guida_Metadata",
+ "foto": "registratori-portatili-mixpre-3-zoom-f3-tascam-dr-70d.jpg",
+ "etichetta": "Guide · Presa diretta",
+ "titolo": "Scena e take scritte nel file audio",
+ "parola_url": "metadata",
+ "foto_x": 50,
+ "slide": [
+  {
+   "titolo": "Cosa sono i metadata",
+   "testo": "Informazioni scritte <b>dentro il file audio</b>: scena, take, note, nome di ogni traccia. Viaggiano con lui fino in post produzione."
+  },
+  {
+   "titolo": "Quali servono in post",
+   "testo": "La <b>scena</b> come sul ciak, il numero di <b>take</b>, le <b>note</b> e il <b>nome delle tracce</b>.",
+   "muto": "Boom, Lav Anna, Lav Marco."
+  },
+  {
+   "titolo": "Quando si scrivono",
+   "testo": "La scena si imposta <b>per la take successiva</b>, a registratore fermo. Poi il numero cresce da solo.",
+   "muto": "Le note subito dopo lo stop, finché si ricordano."
+  },
+  {
+   "titolo": "Se scrive solo il nome",
+   "testo": "Su Zoom F3, Portacapture X8 e i Tascam DR si lavora sul <b>nome del file</b>. Il resto va nel <b>bollettino sonoro</b>."
+  },
+  {
+   "titolo": "La take di prova",
+   "testo": "Prima delle riprese: <b>una take</b>, poi al computer per vedere se i campi ci sono.",
+   "muto": "Meglio registrare in WAV."
+  }
+ ],
+ "cta": {
+  "titolo": "I passaggi per 10 registratori",
+  "riga": "Sound Devices, Zoom, Tascam e Zaxcom. Link nelle storie."
+ },
+ "foto_scala": 128
+}
