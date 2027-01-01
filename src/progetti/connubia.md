@@ -34,5 +34,11 @@ video:
     titolo: "Gemini"
     immagine: connubia-gemini.jpg
     descrizione: "Una giornata di lavoro che diventa una serata di sushi con le amiche."
+  - youtube: K4h7rtomLK8
+    pubblicato: 2026-12-31T12:00:00+01:00
+    durata: 58
+    titolo: "Frac"
+    immagine: connubia-frac.jpg
+    descrizione: "Un tè aspettando gli amici, poi il tavolo si allunga: carte, dama e aperitivo."
 ---
 Una serie di reel per Connubia girati dall'alto, sempre sullo stesso tavolo: la scena si riempie e si svuota mentre la giornata cambia. Il suono segue ogni oggetto che entra in campo (piatti, bicchieri, l'allunga che si apre), sopra musiche scelte e montate sulla durata di ogni video.

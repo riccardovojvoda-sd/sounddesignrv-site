@@ -34,5 +34,11 @@ video:
     titolo: "Gemini"
     immagine: connubia-gemini.jpg
     descrizione: "A working day that turns into a sushi night with friends."
+  - youtube: K4h7rtomLK8
+    pubblicato: 2026-12-31T12:00:00+01:00
+    durata: 58
+    titolo: "Frac"
+    immagine: connubia-frac.jpg
+    descrizione: "Tea while waiting for friends, then the table extends: cards, draughts and aperitivo."
 ---
 A series of reels for Connubia shot from above, always on the same table: the scene fills and empties as the day changes. The sound follows every object that enters the frame (plates, glasses, the extension opening up), over music chosen and edited to the length of each video.
