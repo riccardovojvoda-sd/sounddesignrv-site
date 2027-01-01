@@ -37,7 +37,7 @@ I metadata sono le informazioni scritte dentro il file audio: scena, numero di t
 - **Scena:** la stessa scritta sul ciak.
 - **Take:** il numero che cresce a ogni registrazione.
 - **Note:** "aereo sul finale", "buona la seconda metà", "suono d'ambiente".
-- **Nome della traccia:** Boom, Radio Anna, Radio Marco.
+- **Nome della traccia:** Boom, Lav Anna, Lav Marco.
 
 ## Dove finiscono: BEXT e iXML
 

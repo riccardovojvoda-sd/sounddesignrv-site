@@ -37,7 +37,7 @@ Metadata is the information written inside the audio file: scene, take number, n
 - **Scene:** the same one written on the slate.
 - **Take:** the number that goes up with every recording.
 - **Notes:** "plane at the end", "second half is good", "room tone".
-- **Track name:** Boom, Radio Anna, Radio Marco.
+- **Track name:** Boom, Lav Anna, Lav Marco.
 
 ## Where it goes: BEXT and iXML
 
