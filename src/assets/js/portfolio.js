@@ -16,7 +16,8 @@
   var stato = { genere: box.dataset.genere || "", ruolo: "" };
 
   function haRuolo(li, r) { return !r || (" " + li.dataset.ruoli + " ").indexOf(" " + r + " ") >= 0; }
-  function haGenere(li, g) { return !g || (" " + li.dataset.genere + " ").indexOf(" " + g + " ") > -1; }
+  // "" = Selezione (senza i lavori data-extra), "tutti" = tutti i lavori
+  function haGenere(li, g) { return !g || g === "tutti" || (" " + li.dataset.genere + " ").indexOf(" " + g + " ") > -1; }
 
   function inVista(li, g) { return haGenere(li, g) && (!!g || !li.hasAttribute("data-extra")); }
   var selezione = document.querySelector("[data-selezione]");
@@ -47,8 +48,8 @@
     });
     conta.textContent = n === 1 ? conta.dataset.uno : conta.dataset.molti.replace("{n}", n);
     vuoto.hidden = n > 0;
-    if (selezione) selezione.textContent = stato.genere ? selezione.dataset.genere : selezione.dataset.tutti;
-    azzera.hidden = !(stato.genere || stato.ruolo);
+    if (selezione) selezione.textContent = stato.genere === "tutti" ? "" : stato.genere ? selezione.dataset.genere : selezione.dataset.tutti;
+    azzera.hidden = !((stato.genere && stato.genere !== "tutti") || stato.ruolo);
 
     var chipGenere = box.querySelector("[data-gruppo=genere] .chip[data-v='" + stato.genere + "']");
     var url = chipGenere.getAttribute("href") + (stato.ruolo ? "?ruolo=" + stato.ruolo : "");
@@ -78,7 +79,7 @@
     stato[chi] = b.dataset.v;
     applica(chi === "genere");
   });
-  azzera.addEventListener("click", function () { stato = { genere: "", ruolo: "" }; applica(true); });
+  azzera.addEventListener("click", function () { stato = { genere: stato.genere === "tutti" ? "tutti" : "", ruolo: "" }; applica(true); });
 
   var r = new URLSearchParams(location.search).get("ruolo") || "";
   stato.ruolo = ruoliValidi.indexOf(r) >= 0 ? r : "";

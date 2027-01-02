@@ -15,7 +15,7 @@ eleventyExcludeFromCollections: true
 
 ## Pagine
 - [Home]({{ sito.url }}/): showreel 2026, progetti in evidenza e anteprima delle altre pagine
-- [Portfolio]({{ sito.url }}/portfolio/): tutti i {{ collections.progetti.length }} progetti con video, filtrabili per genere ({% for g in portfolio.generi %}[{{ g.it.nome | safe }}]({{ sito.url }}/portfolio/{{ g.it.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) e per ruolo
+- [Portfolio]({{ sito.url }}/portfolio/): {{ collections.progetti.length }} progetti scelti con video ([tutti i {{ collections.progetti_tutti.length }}]({{ sito.url }}/portfolio/tutti/)), filtrabili per genere ({% for g in portfolio.generi %}[{{ g.it.nome | safe }}]({{ sito.url }}/portfolio/{{ g.it.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) e per ruolo
 - [Servizi]({{ sito.url }}/servizi/)
 - [Chi sono]({{ sito.url }}/chi-sono/)
 - [FAQ]({{ sito.url }}/faq/): cosa include la post-produzione audio, cosa consegnare (AAF, handles, bollettino sonoro), tempi per formato, revisioni, formati, preventivo, voice over, voci AI
@@ -39,7 +39,7 @@ Risposte pratiche per chi produce video, una domanda precisa per pagina. Testo i
 ## English version
 Every page also exists in English, same structure, with hreflang links between the language versions.
 - [Home]({{ sito.url }}/en/)
-- [Portfolio]({{ sito.url }}/en/portfolio/): all projects, filterable by genre ({% for g in portfolio.generi %}[{{ g.en.nome | safe }}]({{ sito.url }}/en/portfolio/{{ g.en.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) and by role
+- [Portfolio]({{ sito.url }}/en/portfolio/): selected projects ([all projects]({{ sito.url }}/en/portfolio/all/)), filterable by genre ({% for g in portfolio.generi %}[{{ g.en.nome | safe }}]({{ sito.url }}/en/portfolio/{{ g.en.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) and by role
 - [Services]({{ sito.url }}/en/services/)
 - [About]({{ sito.url }}/en/about/)
 - [FAQ]({{ sito.url }}/en/faq/): what audio post-production includes, what to deliver (AAF, handles, sound report), turnaround by format, revisions, formats, quotes, voice over, AI voices
@@ -54,7 +54,7 @@ Every page also exists in English, same structure, with hreflang links between t
 ## Version française
 Chaque page existe aussi en français, même structure, avec des liens hreflang entre les versions.
 - [Accueil]({{ sito.url }}/fr/)
-- [Portfolio]({{ sito.url }}/fr/portfolio/) : tous les projets, filtrables par genre ({% for g in portfolio.generi %}[{{ g.fr.nome | safe }}]({{ sito.url }}/fr/portfolio/{{ g.fr.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) et par rôle
+- [Portfolio]({{ sito.url }}/fr/portfolio/) : projets choisis ([tous les projets]({{ sito.url }}/fr/portfolio/tous/)), filtrables par genre ({% for g in portfolio.generi %}[{{ g.fr.nome | safe }}]({{ sito.url }}/fr/portfolio/{{ g.fr.slug }}/){% if not loop.last %}, {% endif %}{% endfor %}) et par rôle
 - [Services]({{ sito.url }}/fr/services/)
 - [À propos]({{ sito.url }}/fr/a-propos/)
 - [FAQ]({{ sito.url }}/fr/faq/) : ce que comprend la post-production audio, quoi livrer (AAF, poignées, rapport son), délais par format, corrections, formats, devis, voix off, voix IA

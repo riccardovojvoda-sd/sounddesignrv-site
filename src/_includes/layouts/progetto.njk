@@ -121,7 +121,7 @@ og_type: article
   <section class="rimandi contenitore" aria-labelledby="simili-titolo">
     <div class="rimandi-testa">
       <h2 id="simili-titolo" class="etichetta">{{ tr.simili }}</h2>
-      <a class="link-freccia" href="{{ t.url.portfolio }}">{{ t.scheda.tutti }}</a>
+      <a class="link-freccia" href="{{ t.url.portfolio }}{{ portfolio.paginaTutti[l].slug }}/">{{ t.scheda.tutti }}</a>
     </div>
     <ul class="griglia-progetti">
       {%- asyncEach p in simili %}
@@ -147,7 +147,7 @@ og_type: article
   {%- if vic and vic.prec %}
   <nav class="scheda-nav contenitore" aria-label="{{ t.scheda.altri }}">
     <a rel="prev" href="{{ vic.prec.url }}"><small>{{ t.scheda.precedente }}</small> {{ vic.prec.data.brand }}</a>
-    <a class="scheda-nav-tutti" href="{{ t.url.portfolio }}">{{ t.scheda.tutti }}</a>
+    <a class="scheda-nav-tutti" href="{{ t.url.portfolio }}{{ portfolio.paginaTutti[l].slug }}/">{{ t.scheda.tutti }}</a>
     <a rel="next" href="{{ vic.succ.url }}"><small>{{ t.scheda.successivo }}</small> {{ vic.succ.data.brand }}</a>
   </nav>
   {%- endif %}

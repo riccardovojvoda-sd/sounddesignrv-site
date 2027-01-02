@@ -1,7 +1,7 @@
 // Portfolio filtrabile (deciso il 19/10/2026): genere e ruoli di ogni progetto, uguali nelle tre lingue.
 // La chiave di `progetti` è il nome del file del progetto (src/progetti/<chiave>.md, uguale in en/ e fr/).
 // Sound design e mix ci sono in tutti i progetti: non sono un filtro, li dice la nota sopra la griglia.
-// Un progetto nuovo va aggiunto qui, altrimenti compare solo sotto "Tutti".
+// Un progetto nuovo va aggiunto qui, altrimenti compare solo in "Selezione" e "Tutti".
 module.exports = {
   generi: [
     { chiave: "spot",
@@ -53,7 +53,7 @@ module.exports = {
     "murano-sottovuoto": { genere: "film", ruoli: ["composizione", "voce"] },
     "iso-rivolta-chronicles": { genere: "film", ruoli: ["presa-diretta", "composizione"] },
     "casa-della-comunita": { genere: "spot", ruoli: ["voce"] },
-    // Fuori dal portfolio (soloServizi): servono solo a "Lavori simili"
+    // Con soloServizi nella scheda: fuori da "Selezione", si vedono in "Tutti" e nel loro genere
     "fca-heritage": { genere: "branded", anche: "film", // anche = secondo genere, compare in tutti e due i filtri
       ruoli: ["presa-diretta", "composizione"] },
     "lainox-oracle": { genere: "branded", ruoli: [] },
@@ -90,36 +90,42 @@ module.exports = {
       titolo_seo: "Portfolio sound design e post-produzione audio | Riccardo Vojvoda",
       titolo_seo_genere: "{genere}: portfolio sound design e audio post | Riccardo Vojvoda",
       descrizione: "Sound design, mix e post-produzione audio per spot, branded content, video corporate, film, documentari e installazioni immersive. Scegli un genere o un ruolo per vedere solo quei lavori.",
-      genere: "Genere", ruolo: "Ruolo", tutti: "Tutti", tutte: "Tutti",
+      genere: "Genere", ruolo: "Ruolo", scelti: "Selezione", tutti: "Tutti", tutte: "Tutti",
       nota: "Sound design e mix in tutti i progetti.",
       conta: "{n} progetti", conta1: "1 progetto", nessuno: "Nessun progetto con questa combinazione.", azzera: "Azzera i filtri",
       video: "video", inEvidenza: "Progetti in evidenza", tuttiI: "Vai al portfolio",
-      selezione: "Una selezione dei lavori: scegliendo un genere ne vedi altri.", selezioneGenere: "Una selezione dei lavori di questo genere.", selezioneLink: "Se ti serve un esempio più vicino al tuo progetto, scrivimi."
+      selezione: "Una selezione dei lavori: gli altri sono in “Tutti”.", selezioneGenere: "Una selezione dei lavori di questo genere.", selezioneLink: "Se ti serve un esempio più vicino al tuo progetto, scrivimi."
     },
     en: {
       url: "/en/portfolio/", titolo: "Portfolio", occhiello: "Selected work",
       titolo_seo: "Sound design and audio post-production portfolio | Riccardo Vojvoda",
       titolo_seo_genere: "{genere}: sound design and audio post portfolio | Riccardo Vojvoda",
       descrizione: "Sound design, mixing and audio post-production for commercials, branded content, corporate video, film, documentary and immersive installations. Pick a genre or a role to see only that work.",
-      genere: "Genre", ruolo: "Role", tutti: "All", tutte: "All",
+      genere: "Genre", ruolo: "Role", scelti: "Selection", tutti: "All", tutte: "All",
       nota: "Sound design and mixing on every project.",
       conta: "{n} projects", conta1: "1 project", nessuno: "No project matches this combination.", azzera: "Clear filters",
       video: "videos", inEvidenza: "Featured projects", tuttiI: "Go to the portfolio",
-      selezione: "A selection of work: pick a genre to see more.", selezioneGenere: "A selection of my work in this genre.", selezioneLink: "If you need an example closer to your project, get in touch."
+      selezione: "A selection of work: the rest is under “All”.", selezioneGenere: "A selection of my work in this genre.", selezioneLink: "If you need an example closer to your project, get in touch."
     },
     fr: {
       url: "/fr/portfolio/", titolo: "Portfolio", occhiello: "Projets choisis",
       titolo_seo: "Portfolio sound design et post-production audio | Riccardo Vojvoda",
       titolo_seo_genere: "{genere} : portfolio sound design et post-production audio | Riccardo Vojvoda",
       descrizione: "Sound design, mixage et post-production audio pour la publicité, le branded content, la vidéo d'entreprise, le cinéma, le documentaire et les installations immersives. Choisissez un genre ou un rôle pour ne voir que ces projets.",
-      genere: "Genre", ruolo: "Rôle", tutti: "Tous", tutte: "Tous",
+      genere: "Genre", ruolo: "Rôle", scelti: "Sélection", tutti: "Tous", tutte: "Tous",
       nota: "Sound design et mixage sur tous les projets.",
       conta: "{n} projets", conta1: "1 projet", nessuno: "Aucun projet ne correspond à cette combinaison.", azzera: "Effacer les filtres",
       video: "vidéos", inEvidenza: "Projets à la une", tuttiI: "Voir le portfolio",
-      selezione: "Une sélection de projets : choisissez un genre pour en voir d’autres.", selezioneGenere: "Une sélection de projets de ce genre.", selezioneLink: "Si vous cherchez un exemple plus proche de votre projet, écrivez-moi."
+      selezione: "Une sélection de projets : les autres sont dans « Tous ».", selezioneGenere: "Une sélection de projets de ce genre.", selezioneLink: "Si vous cherchez un exemple plus proche de votre projet, écrivez-moi."
     }
   }
 };
 
-// Pagine generate (src/portfolio.njk e le versioni en/fr): la prima è "Tutti", poi una per genere
-module.exports.pagine = [{ chiave: "" }, ...module.exports.generi];
+// Pagina "Tutti" (02/01/2027): tutti i lavori, anche quelli con soloServizi. Non è un genere, quindi sta fuori da `generi`.
+module.exports.paginaTutti = { chiave: "tutti",
+  it: { nome: "Tutti i lavori", slug: "tutti", descrizione: "Tutti i lavori del portfolio: spot, branded content, video corporate, film, documentari e installazioni immersive, con sound design, mix e post-produzione audio." },
+  en: { nome: "All projects", slug: "all", descrizione: "Every project in the portfolio: commercials, branded content, corporate video, film, documentary and immersive installations, with sound design, mixing and audio post-production." },
+  fr: { nome: "Tous les projets", slug: "tous", descrizione: "Tous les projets du portfolio : publicité, branded content, vidéo d'entreprise, cinéma, documentaire et installations immersives, avec sound design, mixage et post-production audio." } };
+
+// Pagine generate (src/portfolio.njk e le versioni en/fr): la prima è "Selezione", poi "Tutti" e una per genere
+module.exports.pagine = [{ chiave: "" }, module.exports.paginaTutti, ...module.exports.generi];
