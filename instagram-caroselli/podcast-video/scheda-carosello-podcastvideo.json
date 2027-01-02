@@ -38,5 +38,6 @@
   "titolo": "Collegamenti, tracce, cuffie e ospiti",
   "riga": "Stai preparando un podcast video? Scrivimi."
  },
- "foto_x": 85
+ "foto_x": 77,
+ "css_extra": ".cop .etichetta{color:#F3EFE9;text-shadow:0 0 6px rgba(14,34,22,.95),0 0 18px rgba(14,34,22,.95),0 0 30px rgba(14,34,22,.8)}"
 }

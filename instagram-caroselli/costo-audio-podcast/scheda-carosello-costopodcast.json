@@ -37,5 +37,6 @@
   "titolo": "Tutte le voci di spesa, una per una",
   "riga": "Hai un podcast in programma? Scrivimi."
  },
- "foto_x": 95
+ "foto_x": 95,
+ "css_extra": ".cop .etichetta{color:#F3EFE9;text-shadow:0 0 6px rgba(50,14,22,.95),0 0 18px rgba(50,14,22,.95),0 0 30px rgba(50,14,22,.8)}"
 }
