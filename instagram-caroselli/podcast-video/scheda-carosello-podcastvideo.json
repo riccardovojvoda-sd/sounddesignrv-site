@@ -1,0 +1,42 @@
+{
+ "cartella": "podcast-video",
+ "pref": "podcastvideo",
+ "nomecover": "Guida_Podcast_Video",
+ "foto": "podcast-video-due-persone-microfoni-camera.jpg",
+ "etichetta": "Guide · Presa diretta",
+ "titolo": "Podcast video: una macchina o due?",
+ "parola_url": "podcast",
+ "slide": [
+  {
+   "titolo": "Una macchina sola",
+   "testo": "Il RØDECaster Video tiene <b>due microfoni XLR</b> e <b>quattro camere HDMI</b>. Può cambiare camera da solo, in base a chi parla.",
+   "muto": "Va bene con una o due voci e una persona in regia."
+  },
+  {
+   "titolo": "Due macchine",
+   "testo": "Con tre o quattro microfoni a filo uso <b>un mixer per le voci</b> e <b>una regia per le immagini</b>.",
+   "muto": "Per esempio RØDECaster Pro II e ATEM Mini Pro ISO."
+  },
+  {
+   "titolo": "Una traccia per voce",
+   "testo": "Registro ogni voce <b>sulla sua traccia</b>. In post correggo una persona <b>senza toccare le altre</b>."
+  },
+  {
+   "titolo": "Il sincrono",
+   "testo": "Alcune camere mandano l'immagine in ritardo. <b>Batti le mani</b> davanti alle camere, riguarda la clip e <b>regola il ritardo</b> nell'ATEM."
+  },
+  {
+   "titolo": "L'ospite a distanza",
+   "testo": "L'ospite deve sentire <b>tutti tranne se stesso</b>. Sui RØDECaster la funzione si chiama <b>mix-minus</b>."
+  },
+  {
+   "titolo": "Il microfono",
+   "testo": "Un microfono dinamico <b>vicino alla bocca</b> raccoglie poca stanza. Fuori inquadratura serve <b>una stanza silenziosa e trattata</b>."
+  }
+ ],
+ "cta": {
+  "titolo": "Collegamenti, tracce, cuffie e ospiti",
+  "riga": "Stai preparando un podcast video? Scrivimi."
+ },
+ "foto_x": 85
+}

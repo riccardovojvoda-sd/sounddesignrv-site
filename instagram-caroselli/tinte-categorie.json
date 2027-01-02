@@ -86,7 +86,6 @@
       "S16",
       "S18",
       "S19",
-      "S23",
       "S30",
       "S35",
       "S43",
@@ -100,7 +99,8 @@
       "S47",
       "S59",
       "S57",
-      "S60"
+      "S60",
+      "S58"
     ],
     "sounddesign": [
       "S11",
@@ -115,7 +115,8 @@
       "S07",
       "S08",
       "S21",
-      "S26"
+      "S26",
+      "S23"
     ]
   },
   "cartelle": {
@@ -140,6 +141,8 @@
     "sincronizzare-audio-clip": "S57",
     "musica-ai-spot": "S17",
     "stem-audio-video": "S29",
-    "spot-tante-versioni": "S20"
+    "spot-tante-versioni": "S20",
+    "podcast-video": "S58",
+    "costo-audio-podcast": "S23"
   }
 }

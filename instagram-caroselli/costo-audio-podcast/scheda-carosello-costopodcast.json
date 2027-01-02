@@ -1,0 +1,41 @@
+{
+ "cartella": "costo-audio-podcast",
+ "pref": "costopodcast",
+ "nomecover": "Guida_Costo_Podcast",
+ "foto": "costi-audio-podcast-due-poltrone-microfoni-sospesi.jpg",
+ "etichetta": "Guide · Brief",
+ "titolo": "Quanto costa l'audio di un podcast?",
+ "parola_url": "costi",
+ "slide": [
+  {
+   "titolo": "Dipende dal formato",
+   "testo": "Una conversazione in una stanza fissa <b>costa poco a puntata</b>. Un podcast narrativo, con musica e suoni, chiede <b>più ore a episodio</b>."
+  },
+  {
+   "titolo": "Si paga una volta",
+   "testo": "La <b>stanza</b>, i <b>microfoni</b>, una prova con le voci vere, il <b>modello</b> di montaggio e di mix."
+  },
+  {
+   "titolo": "Si paga a episodio",
+   "testo": "Registrazione, montaggio, <b>pulizia delle voci</b>, musica, <b>mix e consegna</b>."
+  },
+  {
+   "titolo": "Prima la stanza",
+   "testo": "Tappeti, tende, librerie piene e pannelli cambiano il suono <b>più di un microfono costoso</b>."
+  },
+  {
+   "titolo": "Dove si risparmia",
+   "testo": "Registra <b>più episodi nella stessa giornata</b> e arriva con una <b>scaletta</b>: c'è meno da tagliare.",
+   "muto": "Sigla e stacchi restano uguali per tutta la serie."
+  },
+  {
+   "titolo": "Per un preventivo",
+   "testo": "Scrivi <b>formato, voci, durata</b> e numero degli episodi. Aggiungi <b>qualche foto della stanza</b>."
+  }
+ ],
+ "cta": {
+  "titolo": "Tutte le voci di spesa, una per una",
+  "riga": "Hai un podcast in programma? Scrivimi."
+ },
+ "foto_x": 95
+}
